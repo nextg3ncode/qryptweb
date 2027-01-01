@@ -1,1 +1,108 @@
-W3ZlcnNpb25zXQphZ3AgPSAiOS4xLjEiCmNvcmVLdHggPSAiMS4xOC4wIgpqdW5pdCA9ICI0LjEzLjIiCmp1bml0VmVyc2lvbiA9ICIxLjMuMCIKZXNwcmVzc29Db3JlID0gIjMuNy4wIgpsaWZlY3ljbGVSdW50aW1lS3R4ID0gIjIuOC43IgpsaWZlY3ljbGVWaWV3bW9kZWxDb21wb3NlID0gIjIuOC43IgpsaWZlY3ljbGVSdW50aW1lQ29tcG9zZSA9ICIyLjguNyIKYWN0aXZpdHlDb21wb3NlID0gIjEuMTAuMSIKa290bGluID0gIjIuNC4yMSIKY29tcG9zZUJvbSA9ICIyMDI2LjA2LjAxIgpnb29nbGVEZXZ0b29sc0tzcCA9ICIyLjMuMTQiCm5hdmlnYXRpb25Db21wb3NlID0gIjIuOC45Igpyb29tUnVudGltZSA9ICIyLjcuMCIKcm9vbUt0eCA9ICIyLjcuMCIKcm9vbUNvbXBpbGVyID0gIjIuNy4wIgprb3RsaW54Q29yb3V0aW5lc1Rlc3QgPSAiMS4xMC4yIgpjb3JlID0gIjEuNi4xIgpydW5uZXIgPSAiMS42LjIiCmNvaWxDb21wb3NlID0gIjIuNy4wIgpyZXRyb2ZpdCA9ICIyLjEyLjAiCmNvbnZlcnRlck1vc2hpID0gIjIuMTIuMCIKa290bGlueENvcm91dGluZXNBbmRyb2lkID0gIjEuMTAuMiIKa290bGlueENvcm91dGluZXNDb3JlID0gIjEuMTAuMiIKYWNjb21wYW5pc3RQZXJtaXNzaW9ucyA9ICIwLjM3LjMiCnBsYXlTZXJ2aWNlc0xvY2F0aW9uID0gIjIxLjMuMCIKY2FtZXJhQ2FtZXJhMiA9ICIxLjUuMCIKY2FtZXJhTGlmZWN5Y2xlID0gIjEuNS4wIgpjYW1lcmFWaWV3ID0gIjEuNS4wIgpjYW1lcmFDb3JlID0gIjEuNS4wIgpsb2dnaW5nSW50ZXJjZXB0b3IgPSAiNC4xMC4wIgpva2h0dHAgPSAiNC4xMC4wIgptb3NoaUtvdGxpbiA9ICIxLjE1LjIiCm1vc2hpS290bGluQ29kZWdlbiA9ICIxLjE1LjIiCmRhdGFzdG9yZVByZWZlcmVuY2VzID0gIjEuMS43Igpyb2JvbGVjdHJpYyA9ICI0LjE2LjEiCmZpcmViYXNlQm9tID0gIjM1LjEuMCIKc2VjcmV0c0dyYWRsZVBsdWdpbiA9ICIyLjAuMSIKZ29vZ2xlU2VydmljZXMgPSAiNC41LjAiCmNyZWRlbnRpYWxzID0gIjEuNS4wIgpnb29nbGVpZCA9ICIxLjEuMSIKa290bGluQmlwMzkgPSAiMS4wLjkiCndlYmtpdCA9ICIxLjEyLjEiCgoKW2xpYnJhcmllc10KYW5kcm9pZHgtY29yZS1rdHggPSB7IGdyb3VwID0gImFuZHJvaWR4LmNvcmUiLCBuYW1lID0gImNvcmUta3R4IiwgdmVyc2lvbi5yZWYgPSAiY29yZUt0eCIgfQpqdW5pdCA9IHsgZ3JvdXAgPSAianVuaXQiLCBuYW1lID0gImp1bml0IiwgdmVyc2lvbi5yZWYgPSAianVuaXQiIH0KYW5kcm9pZHgtanVuaXQgPSB7IGdyb3VwID0gImFuZHJvaWR4LnRlc3QuZXh0IiwgbmFtZSA9ICJqdW5pdCIsIHZlcnNpb24ucmVmID0gImp1bml0VmVyc2lvbiIgfQphbmRyb2lkeC1lc3ByZXNzby1jb3JlID0geyBncm91cCA9ICJhbmRyb2lkeC50ZXN0LmVzcHJlc3NvIiwgbmFtZSA9ICJlc3ByZXNzby1jb3JlIiwgdmVyc2lvbi5yZWYgPSAiZXNwcmVzc29Db3JlIiB9CmFuZHJvaWR4LWxpZmVjeWNsZS1ydW50aW1lLWt0eCA9IHsgZ3JvdXAgPSAiYW5kcm9pZHgubGlmZWN5Y2xlIiwgbmFtZSA9ICJsaWZlY3ljbGUtcnVudGltZS1rdHgiLCB2ZXJzaW9uLnJlZiA9ICJsaWZlY3ljbGVSdW50aW1lS3R4IiB9CmFuZHJvaWR4LWxpZmVjeWNsZS12aWV3bW9kZWwtY29tcG9zZSA9IHsgZ3JvdXAgPSAiYW5kcm9pZHgubGlmZWN5Y2xlIiwgbmFtZSA9ICJsaWZlY3ljbGUtdmlld21vZGVsLWNvbXBvc2UiLCB2ZXJzaW9uLnJlZiA9ICJsaWZlY3ljbGVWaWV3bW9kZWxDb21wb3NlIiB9CmFuZHJvaWR4LWxpZmVjeWNsZS1ydW50aW1lLWNvbXBvc2UgPSB7IGdyb3VwID0gImFuZHJvaWR4LmxpZmVjeWNsZSIsIG5hbWUgPSAibGlmZWN5Y2xlLXJ1bnRpbWUtY29tcG9zZSIsIHZlcnNpb24ucmVmID0gImxpZmVjeWNsZVJ1bnRpbWVDb21wb3NlIiB9CmFuZHJvaWR4LWFjdGl2aXR5LWNvbXBvc2UgPSB7IGdyb3VwID0gImFuZHJvaWR4LmFjdGl2aXR5IiwgbmFtZSA9ICJhY3Rpdml0eS1jb21wb3NlIiwgdmVyc2lvbi5yZWYgPSAiYWN0aXZpdHlDb21wb3NlIiB9CmFuZHJvaWR4LWNvbXBvc2UtYm9tID0geyBncm91cCA9ICJhbmRyb2lkeC5jb21wb3NlIiwgbmFtZSA9ICJjb21wb3NlLWJvbSIsIHZlcnNpb24ucmVmID0gImNvbXBvc2VCb20iIH0KYW5kcm9pZHgtY29tcG9zZS11aSA9IHsgZ3JvdXAgPSAiYW5kcm9pZHguY29tcG9zZS51aSIsIG5hbWUgPSAidWkiIH0KYW5kcm9pZHgtY29tcG9zZS11aS1ncmFwaGljcyA9IHsgZ3JvdXAgPSAiYW5kcm9pZHguY29tcG9zZS51aSIsIG5hbWUgPSAidWktZ3JhcGhpY3MiIH0KYW5kcm9pZHgtY29tcG9zZS11aS10b29saW5nID0geyBncm91cCA9ICJhbmRyb2lkeC5jb21wb3NlLnVpIiwgbmFtZSA9ICJ1aS10b29saW5nIiB9CmFuZHJvaWR4LWNvbXBvc2UtdWktdG9vbGluZy1wcmV2aWV3ID0geyBncm91cCA9ICJhbmRyb2lkeC5jb21wb3NlLnVpIiwgbmFtZSA9ICJ1aS10b29saW5nLXByZXZpZXciIH0KYW5kcm9pZHgtY29tcG9zZS11aS10ZXN0LW1hbmlmZXN0ID0geyBncm91cCA9ICJhbmRyb2lkeC5jb21wb3NlLnVpIiwgbmFtZSA9ICJ1aS10ZXN0LW1hbmlmZXN0IiB9CmFuZHJvaWR4LWNvbXBvc2UtdWktdGVzdC1qdW5pdDQgPSB7IGdyb3VwID0gImFuZHJvaWR4LmNvbXBvc2UudWkiLCBuYW1lID0gInVpLXRlc3QtanVuaXQ0IiB9CmFuZHJvaWR4LW5hdmlnYXRpb24tY29tcG9zZSA9IHsgZ3JvdXAgPSAiYW5kcm9pZHgubmF2aWdhdGlvbiIsIG5hbWUgPSAibmF2aWdhdGlvbi1jb21wb3NlIiwgdmVyc2lvbi5yZWYgPSAibmF2aWdhdGlvbkNvbXBvc2UiIH0KYW5kcm9pZHgtcm9vbS1ydW50aW1lID0geyBncm91cCA9ICJhbmRyb2lkeC5yb29tIiwgbmFtZSA9ICJyb29tLXJ1bnRpbWUiLCB2ZXJzaW9uLnJlZiA9ICJyb29tUnVudGltZSIgfQphbmRyb2lkeC1yb29tLWt0eCA9IHsgZ3JvdXAgPSAiYW5kcm9pZHgucm9vbSIsIG5hbWUgPSAicm9vbS1rdHgiLCB2ZXJzaW9uLnJlZiA9ICJyb29tS3R4IiB9CmFuZHJvaWR4LXJvb20tY29tcGlsZXIgPSB7IGdyb3VwID0gImFuZHJvaWR4LnJvb20iLCBuYW1lID0gInJvb20tY29tcGlsZXIiLCB2ZXJzaW9uLnJlZiA9ICJyb29tQ29tcGlsZXIiIH0Ka290bGlueC1jb3JvdXRpbmVzLXRlc3QgPSB7IGdyb3VwID0gIm9yZy5qZXRicmFpbnMua290bGlueCIsIG5hbWUgPSAia290bGlueC1jb3JvdXRpbmVzLXRlc3QiLCB2ZXJzaW9uLnJlZiA9ICJrb3RsaW54Q29yb3V0aW5lc1Rlc3QiIH0KYW5kcm9pZHgtY29yZSA9IHsgZ3JvdXAgPSAiYW5kcm9pZHgudGVzdCIsIG5hbWUgPSAiY29yZSIsIHZlcnNpb24ucmVmID0gImNvcmUiIH0KYW5kcm9pZHgtcnVubmVyID0geyBncm91cCA9ICJhbmRyb2lkeC50ZXN0IiwgbmFtZSA9ICJydW5uZXIiLCB2ZXJzaW9uLnJlZiA9ICJydW5uZXIiIH0KYW5kcm9pZHgtY29tcG9zZS1tYXRlcmlhbDMgPSB7IGdyb3VwID0gImFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzIiwgbmFtZSA9ICJtYXRlcmlhbDMiIH0KYW5kcm9pZHgtY29tcG9zZS1tYXRlcmlhbC1pY29ucy1jb3JlID0geyBncm91cCA9ICJhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsIiwgbmFtZSA9ICJtYXRlcmlhbC1pY29ucy1jb3JlIiB9CmFuZHJvaWR4LWNvbXBvc2UtbWF0ZXJpYWwtaWNvbnMtZXh0ZW5kZWQgPSB7IGdyb3VwID0gImFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwiLCBuYW1lID0gIm1hdGVyaWFsLWljb25zLWV4dGVuZGVkIiB9CmNvaWwtY29tcG9zZSA9IHsgZ3JvdXAgPSAiaW8uY29pbC1rdCIsIG5hbWUgPSAiY29pbC1jb21wb3NlIiwgdmVyc2lvbi5yZWYgPSAiY29pbENvbXBvc2UiIH0KcmV0cm9maXQgPSB7IGdyb3VwID0gImNvbS5zcXVhcmV1cC5yZXRyb2ZpdDIiLCBuYW1lID0gInJldHJvZml0IiwgdmVyc2lvbi5yZWYgPSAicmV0cm9maXQiIH0KY29udmVydGVyLW1vc2hpID0geyBncm91cCA9ICJjb20uc3F1YXJldXAucmV0cm9maXQyIiwgbmFtZSA9ICJjb252ZXJ0ZXItbW9zaGkiLCB2ZXJzaW9uLnJlZiA9ICJjb252ZXJ0ZXJNb3NoaSIgfQprb3RsaW54LWNvcm91dGluZXMtYW5kcm9pZCA9IHsgZ3JvdXAgPSAib3JnLmpldGJyYWlucy5rb3RsaW54IiwgbmFtZSA9ICJrb3RsaW54LWNvcm91dGluZXMtYW5kcm9pZCIsIHZlcnNpb24ucmVmID0gImtvdGxpbnhDb3JvdXRpbmVzQW5kcm9pZCIgfQprb3RsaW54LWNvcm91dGluZXMtY29yZSA9IHsgZ3JvdXAgPSAib3JnLmpldGJyYWlucy5rb3RsaW54IiwgbmFtZSA9ICJrb3RsaW54LWNvcm91dGluZXMtY29yZSIsIHZlcnNpb24ucmVmID0gImtvdGxpbnhDb3JvdXRpbmVzQ29yZSIgfQphY2NvbXBhbmlzdC1wZXJtaXNzaW9ucyA9IHsgZ3JvdXAgPSAiY29tLmdvb2dsZS5hY2NvbXBhbmlzdCIsIG5hbWUgPSAiYWNjb21wYW5pc3QtcGVybWlzc2lvbnMiLCB2ZXJzaW9uLnJlZiA9ICJhY2NvbXBhbmlzdFBlcm1pc3Npb25zIiB9CnBsYXktc2VydmljZXMtbG9jYXRpb24gPSB7IGdyb3VwID0gImNvbS5nb29nbGUuYW5kcm9pZC5nbXMiLCBuYW1lID0gInBsYXktc2VydmljZXMtbG9jYXRpb24iLCB2ZXJzaW9uLnJlZiA9ICJwbGF5U2VydmljZXNMb2NhdGlvbiIgfQphbmRyb2lkeC1jYW1lcmEtY2FtZXJhMiA9IHsgZ3JvdXAgPSAiYW5kcm9pZHguY2FtZXJhIiwgbmFtZSA9ICJjYW1lcmEtY2FtZXJhMiIsIHZlcnNpb24ucmVmID0gImNhbWVyYUNhbWVyYTIiIH0KYW5kcm9pZHgtY2FtZXJhLWxpZmVjeWNsZSA9IHsgZ3JvdXAgPSAiYW5kcm9pZHguY2FtZXJhIiwgbmFtZSA9ICJjYW1lcmEtbGlmZWN5Y2xlIiwgdmVyc2lvbi5yZWYgPSAiY2FtZXJhTGlmZWN5Y2xlIiB9CmFuZHJvaWR4LWNhbWVyYS12aWV3ID0geyBncm91cCA9ICJhbmRyb2lkeC5jYW1lcmEiLCBuYW1lID0gImNhbWVyYS12aWV3IiwgdmVyc2lvbi5yZWYgPSAiY2FtZXJhVmlldyIgfQphbmRyb2lkeC1jYW1lcmEtY29yZSA9IHsgZ3JvdXAgPSAiYW5kcm9pZHguY2FtZXJhIiwgbmFtZSA9ICJjYW1lcmEtY29yZSIsIHZlcnNpb24ucmVmID0gImNhbWVyYUNvcmUiIH0KbG9nZ2luZy1pbnRlcmNlcHRvciA9IHsgZ3JvdXAgPSAiY29tLnNxdWFyZXVwLm9raHR0cDMiLCBuYW1lID0gImxvZ2dpbmctaW50ZXJjZXB0b3IiLCB2ZXJzaW9uLnJlZiA9ICJsb2dnaW5nSW50ZXJjZXB0b3IiIH0Kb2todHRwID0geyBncm91cCA9ICJjb20uc3F1YXJldXAub2todHRwMyIsIG5hbWUgPSAib2todHRwIiwgdmVyc2lvbi5yZWYgPSAib2todHRwIiB9Cm1vc2hpLWtvdGxpbiA9IHsgZ3JvdXAgPSAiY29tLnNxdWFyZXVwLm1vc2hpIiwgbmFtZSA9ICJtb3NoaS1rb3RsaW4iLCB2ZXJzaW9uLnJlZiA9ICJtb3NoaUtvdGxpbiIgfQptb3NoaS1rb3RsaW4tY29kZWdlbiA9IHsgZ3JvdXAgPSAiY29tLnNxdWFyZXVwLm1vc2hpIiwgbmFtZSA9ICJtb3NoaS1rb3RsaW4tY29kZWdlbiIsIHZlcnNpb24ucmVmID0gIm1vc2hpS290bGluQ29kZWdlbiIgfQphbmRyb2lkeC1kYXRhc3RvcmUtcHJlZmVyZW5jZXMgPSB7IGdyb3VwID0gImFuZHJvaWR4LmRhdGFzdG9yZSIsIG5hbWUgPSAiZGF0YXN0b3JlLXByZWZlcmVuY2VzIiwgdmVyc2lvbi5yZWYgPSAiZGF0YXN0b3JlUHJlZmVyZW5jZXMiIH0Kcm9ib2xlY3RyaWMgPSB7IGdyb3VwID0gIm9yZy5yb2JvbGVjdHJpYyIsIG5hbWUgPSAicm9ib2xlY3RyaWMiLCB2ZXJzaW9uLnJlZiA9ICJyb2JvbGVjdHJpYyIgfQpmaXJlYmFzZS1ib20gPSB7IGdyb3VwID0gImNvbS5nb29nbGUuZmlyZWJhc2UiLCBuYW1lID0gImZpcmViYXNlLWJvbSIsIHZlcnNpb24ucmVmID0gImZpcmViYXNlQm9tIiB9CmZpcmViYXNlLWFpID0geyBncm91cCA9ICJjb20uZ29vZ2xlLmZpcmViYXNlIiwgbmFtZSA9ICJmaXJlYmFzZS1haSIgfQpmaXJlYmFzZS1hcHBjaGVjay1yZWNhcHRjaGEgPSB7IGdyb3VwID0gImNvbS5nb29nbGUuZmlyZWJhc2UiLCBuYW1lID0gImZpcmViYXNlLWFwcGNoZWNrLXJlY2FwdGNoYSIgfQpmaXJlYmFzZS1hcHBjaGVjay1kZWJ1ZyA9IHsgZ3JvdXAgPSAiY29tLmdvb2dsZS5maXJlYmFzZSIsIG5hbWUgPSAiZmlyZWJhc2UtYXBwY2hlY2stZGVidWciIH0KZmlyZWJhc2UtZmlyZXN0b3JlID0geyBncm91cCA9ICJjb20uZ29vZ2xlLmZpcmViYXNlIiwgbmFtZSA9ICJmaXJlYmFzZS1maXJlc3RvcmUiIH0KZmlyZWJhc2UtYXV0aCA9IHsgZ3JvdXAgPSAiY29tLmdvb2dsZS5maXJlYmFzZSIsIG5hbWUgPSAiZmlyZWJhc2UtYXV0aCIgfQphbmRyb2lkeC1jcmVkZW50aWFscyA9IHsgZ3JvdXAgPSAiYW5kcm9pZHguY3JlZGVudGlhbHMiLCBuYW1lID0gImNyZWRlbnRpYWxzIiwgdmVyc2lvbi5yZWYgPSAiY3JlZGVudGlhbHMiIH0KYW5kcm9pZHgtY3JlZGVudGlhbHMtcGxheS1zZXJ2aWNlcyA9IHsgZ3JvdXAgPSAiYW5kcm9pZHguY3JlZGVudGlhbHMiLCBuYW1lID0gImNyZWRlbnRpYWxzLXBsYXktc2VydmljZXMtYXV0aCIsIHZlcnNpb24ucmVmID0gImNyZWRlbnRpYWxzIiB9Cmdvb2dsZWlkID0geyBncm91cCA9ICJjb20uZ29vZ2xlLmFuZHJvaWQubGlicmFyaWVzLmlkZW50aXR5Lmdvb2dsZWlkIiwgbmFtZSA9ICJnb29nbGVpZCIsIHZlcnNpb24ucmVmID0gImdvb2dsZWlkIiB9CmtvdGxpbi1iaXAzOSA9IHsgZ3JvdXAgPSAiY2FzaC56LmVjYy5hbmRyb2lkIiwgbmFtZSA9ICJrb3RsaW4tYmlwMzkiLCB2ZXJzaW9uLnJlZiA9ICJrb3RsaW5CaXAzOSIgfQphbmRyb2lkeC13ZWJraXQgPSB7IGdyb3VwID0gImFuZHJvaWR4LndlYmtpdCIsIG5hbWUgPSAid2Via2l0IiwgdmVyc2lvbi5yZWYgPSAid2Via2l0IiB9CgoKW3BsdWdpbnNdCmFuZHJvaWQtYXBwbGljYXRpb24gPSB7IGlkID0gImNvbS5hbmRyb2lkLmFwcGxpY2F0aW9uIiwgdmVyc2lvbi5yZWYgPSAiYWdwIiB9CmtvdGxpbi1jb21wb3NlID0geyBpZCA9ICJvcmcuamV0YnJhaW5zLmtvdGxpbi5wbHVnaW4uY29tcG9zZSIsIHZlcnNpb24ucmVmID0gImtvdGxpbiIgfQpnb29nbGUtZGV2dG9vbHMta3NwID0geyBpZCA9ICJjb20uZ29vZ2xlLmRldnRvb2xzLmtzcCIsIHZlcnNpb24ucmVmID0gImdvb2dsZURldnRvb2xzS3NwIiB9CnNlY3JldHMgPSB7IGlkID0gImNvbS5nb29nbGUuYW5kcm9pZC5saWJyYXJpZXMubWFwc3BsYXRmb3JtLnNlY3JldHMtZ3JhZGxlLXBsdWdpbiIsIHZlcnNpb24ucmVmID0gInNlY3JldHNHcmFkbGVQbHVnaW4iIH0KZ29vZ2xlLXNlcnZpY2VzID0geyBpZCA9ICJjb20uZ29vZ2xlLmdtcy5nb29nbGUtc2VydmljZXMiLCB2ZXJzaW9uLnJlZiA9ICJnb29nbGVTZXJ2aWNlcyIgfQo=
+[versions]
+agp = "9.1.1"
+coreKtx = "1.18.0"
+junit = "4.13.2"
+junitVersion = "1.3.0"
+espressoCore = "3.7.0"
+lifecycleRuntimeKtx = "2.8.7"
+lifecycleViewmodelCompose = "2.8.7"
+lifecycleRuntimeCompose = "2.8.7"
+activityCompose = "1.10.1"
+kotlin = "2.4.21"
+composeBom = "2026.06.01"
+googleDevtoolsKsp = "2.3.14"
+navigationCompose = "2.8.9"
+roomRuntime = "2.7.0"
+roomKtx = "2.7.0"
+roomCompiler = "2.7.0"
+kotlinxCoroutinesTest = "1.10.2"
+core = "1.6.1"
+runner = "1.6.2"
+coilCompose = "2.7.0"
+retrofit = "2.12.0"
+converterMoshi = "2.12.0"
+kotlinxCoroutinesAndroid = "1.10.2"
+kotlinxCoroutinesCore = "1.10.2"
+accompanistPermissions = "0.37.3"
+playServicesLocation = "21.3.0"
+cameraCamera2 = "1.5.0"
+cameraLifecycle = "1.5.0"
+cameraView = "1.5.0"
+cameraCore = "1.5.0"
+loggingInterceptor = "4.10.0"
+okhttp = "4.10.0"
+moshiKotlin = "1.15.2"
+moshiKotlinCodegen = "1.15.2"
+datastorePreferences = "1.1.7"
+robolectric = "4.16.1"
+firebaseBom = "35.1.0"
+secretsGradlePlugin = "2.0.1"
+googleServices = "4.5.0"
+credentials = "1.5.0"
+googleid = "1.1.1"
+kotlinBip39 = "1.0.9"
+webkit = "1.12.1"
+
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycleRuntimeKtx" }
+androidx-lifecycle-viewmodel-compose = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-compose", version.ref = "lifecycleViewmodelCompose" }
+androidx-lifecycle-runtime-compose = { group = "androidx.lifecycle", name = "lifecycle-runtime-compose", version.ref = "lifecycleRuntimeCompose" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+androidx-compose-ui = { group = "androidx.compose.ui", name = "ui" }
+androidx-compose-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics" }
+androidx-compose-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+androidx-compose-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+androidx-compose-ui-test-manifest = { group = "androidx.compose.ui", name = "ui-test-manifest" }
+androidx-compose-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4" }
+androidx-navigation-compose = { group = "androidx.navigation", name = "navigation-compose", version.ref = "navigationCompose" }
+androidx-room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "roomRuntime" }
+androidx-room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "roomKtx" }
+androidx-room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "roomCompiler" }
+kotlinx-coroutines-test = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-test", version.ref = "kotlinxCoroutinesTest" }
+androidx-core = { group = "androidx.test", name = "core", version.ref = "core" }
+androidx-runner = { group = "androidx.test", name = "runner", version.ref = "runner" }
+androidx-compose-material3 = { group = "androidx.compose.material3", name = "material3" }
+androidx-compose-material-icons-core = { group = "androidx.compose.material", name = "material-icons-core" }
+androidx-compose-material-icons-extended = { group = "androidx.compose.material", name = "material-icons-extended" }
+coil-compose = { group = "io.coil-kt", name = "coil-compose", version.ref = "coilCompose" }
+retrofit = { group = "com.squareup.retrofit2", name = "retrofit", version.ref = "retrofit" }
+converter-moshi = { group = "com.squareup.retrofit2", name = "converter-moshi", version.ref = "converterMoshi" }
+kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "kotlinxCoroutinesAndroid" }
+kotlinx-coroutines-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref = "kotlinxCoroutinesCore" }
+accompanist-permissions = { group = "com.google.accompanist", name = "accompanist-permissions", version.ref = "accompanistPermissions" }
+play-services-location = { group = "com.google.android.gms", name = "play-services-location", version.ref = "playServicesLocation" }
+androidx-camera-camera2 = { group = "androidx.camera", name = "camera-camera2", version.ref = "cameraCamera2" }
+androidx-camera-lifecycle = { group = "androidx.camera", name = "camera-lifecycle", version.ref = "cameraLifecycle" }
+androidx-camera-view = { group = "androidx.camera", name = "camera-view", version.ref = "cameraView" }
+androidx-camera-core = { group = "androidx.camera", name = "camera-core", version.ref = "cameraCore" }
+logging-interceptor = { group = "com.squareup.okhttp3", name = "logging-interceptor", version.ref = "loggingInterceptor" }
+okhttp = { group = "com.squareup.okhttp3", name = "okhttp", version.ref = "okhttp" }
+moshi-kotlin = { group = "com.squareup.moshi", name = "moshi-kotlin", version.ref = "moshiKotlin" }
+moshi-kotlin-codegen = { group = "com.squareup.moshi", name = "moshi-kotlin-codegen", version.ref = "moshiKotlinCodegen" }
+androidx-datastore-preferences = { group = "androidx.datastore", name = "datastore-preferences", version.ref = "datastorePreferences" }
+robolectric = { group = "org.robolectric", name = "robolectric", version.ref = "robolectric" }
+firebase-bom = { group = "com.google.firebase", name = "firebase-bom", version.ref = "firebaseBom" }
+firebase-ai = { group = "com.google.firebase", name = "firebase-ai" }
+firebase-appcheck-recaptcha = { group = "com.google.firebase", name = "firebase-appcheck-recaptcha" }
+firebase-appcheck-debug = { group = "com.google.firebase", name = "firebase-appcheck-debug" }
+firebase-firestore = { group = "com.google.firebase", name = "firebase-firestore" }
+firebase-auth = { group = "com.google.firebase", name = "firebase-auth" }
+androidx-credentials = { group = "androidx.credentials", name = "credentials", version.ref = "credentials" }
+androidx-credentials-play-services = { group = "androidx.credentials", name = "credentials-play-services-auth", version.ref = "credentials" }
+googleid = { group = "com.google.android.libraries.identity.googleid", name = "googleid", version.ref = "googleid" }
+kotlin-bip39 = { group = "cash.z.ecc.android", name = "kotlin-bip39", version.ref = "kotlinBip39" }
+androidx-webkit = { group = "androidx.webkit", name = "webkit", version.ref = "webkit" }
+
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+google-devtools-ksp = { id = "com.google.devtools.ksp", version.ref = "googleDevtoolsKsp" }
+secrets = { id = "com.google.android.libraries.mapsplatform.secrets-gradle-plugin", version.ref = "secretsGradlePlugin" }
+google-services = { id = "com.google.gms.google-services", version.ref = "googleServices" }

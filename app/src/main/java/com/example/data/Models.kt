@@ -1,1 +1,111 @@
-cGFja2FnZSBjb20uZXhhbXBsZS5kYXRhCgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwCmltcG9ydCBjb20uZ29vZ2xlLmZpcmViYXNlLlRpbWVzdGFtcAppbXBvcnQgY29tLmdvb2dsZS5maXJlYmFzZS5maXJlc3RvcmUuRG9jdW1lbnRJZAppbXBvcnQgY29tLmdvb2dsZS5maXJlYmFzZS5maXJlc3RvcmUuSWdub3JlRXh0cmFQcm9wZXJ0aWVzCmltcG9ydCBjb20uZ29vZ2xlLmZpcmViYXNlLmZpcmVzdG9yZS5TZXJ2ZXJUaW1lc3RhbXAKCkBLZWVwCkBJZ25vcmVFeHRyYVByb3BlcnRpZXMKZGF0YSBjbGFzcyBFbmNyeXB0ZWRCb29rbWFyaygKICAgIEBEb2N1bWVudElkIHZhbCBpZDogU3RyaW5nID0gIiIsCiAgICB2YWwgdXNlcklkOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBjaXBoZXJQYXlsb2FkOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBpdjogU3RyaW5nID0gIiIsCiAgICB2YWwga2V5RmluZ2VycHJpbnQ6IFN0cmluZyA9ICIiLAogICAgdmFsIGNpcGhlclN1aXRlOiBTdHJpbmcgPSAiUFEtSFlCUklELUFFUzI1Ni1HQ00iLAogICAgQFNlcnZlclRpbWVzdGFtcCB2YWwgY3JlYXRlZEF0OiBUaW1lc3RhbXA/ID0gbnVsbCwKICAgIEBTZXJ2ZXJUaW1lc3RhbXAgdmFsIHVwZGF0ZWRBdDogVGltZXN0YW1wPyA9IG51bGwsCikKCmRhdGEgY2xhc3MgRGVjcnlwdGVkQm9va21hcmsoCiAgICB2YWwgaWQ6IFN0cmluZywKICAgIHZhbCB0aXRsZTogU3RyaW5nLAogICAgdmFsIHVybDogU3RyaW5nLAogICAgdmFsIGtleUZpbmdlcnByaW50OiBTdHJpbmcsCiAgICB2YWwgY3JlYXRlZEF0TWlsbGlzOiBMb25nLAopCgpAS2VlcApASWdub3JlRXh0cmFQcm9wZXJ0aWVzCmRhdGEgY2xhc3MgVmF1bHRQcm9maWxlKAogICAgQERvY3VtZW50SWQgdmFsIGlkOiBTdHJpbmcgPSAiIiwKICAgIHZhbCB1c2VySWQ6IFN0cmluZyA9ICIiLAogICAgdmFsIGRlZmF1bHRTZWFyY2hFbmdpbmU6IFN0cmluZyA9ICJzdGFydHBhZ2UiLAogICAgdmFsIGFkQmxvY2tFbmFibGVkOiBCb29sZWFuID0gdHJ1ZSwKICAgIHZhbCBjb29raWVJc29sYXRpb25FbmFibGVkOiBCb29sZWFuID0gdHJ1ZSwKICAgIHZhbCBzaGFyZUlzb2xhdGlvbk1vZGU6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBodHRwc09ubHlFbmFibGVkOiBCb29sZWFuID0gdHJ1ZSwKICAgIHZhbCBhbnRpTWl0bUd1YXJkRW5hYmxlZDogQm9vbGVhbiA9IHRydWUsCiAgICB2YWwgZG9oRW5hYmxlZDogQm9vbGVhbiA9IHRydWUsCiAgICB2YWwgc2NyZWVuU2hpZWxkRW5hYmxlZDogQm9vbGVhbiA9IHRydWUsCiAgICB2YWwgZ3VhcmRQYWdlTG9ja0VuYWJsZWQ6IEJvb2xlYW4gPSB0cnVlLAogICAgdmFsIGd1YXJkUGluSGFzaDogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgY29tcGFjdE1lbW9yeUVuYWJsZWQ6IEJvb2xlYW4gPSB0cnVlLAogICAgdmFsIGJhY2tncm91bmRTaGllbGRFbmFibGVkOiBCb29sZWFuID0gdHJ1ZSwKICAgIHZhbCBkYXJrTW9kZVdlYkVuYWJsZWQ6IEJvb2xlYW4gPSB0cnVlLAogICAgdmFsIGFudGlGaW5nZXJwcmludEVuYWJsZWQ6IEJvb2xlYW4gPSB0cnVlLAogICAgdmFsIHdlYlJ0Y1NoaWVsZEVuYWJsZWQ6IEJvb2xlYW4gPSB0cnVlLAogICAgdmFsIHBvcHVwQmxvY2tFbmFibGVkOiBCb29sZWFuID0gdHJ1ZSwKICAgIHZhbCBncGNIZWFkZXJFbmFibGVkOiBCb29sZWFuID0gdHJ1ZSwKICAgIHZhbCBrZGZTYWx0OiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBwYXNzcGhyYXNlVmVyaWZpZXI6IFN0cmluZz8gPSBudWxsLAogICAgQFNlcnZlclRpbWVzdGFtcCB2YWwgY3JlYXRlZEF0OiBUaW1lc3RhbXA/ID0gbnVsbCwKICAgIEBTZXJ2ZXJUaW1lc3RhbXAgdmFsIHVwZGF0ZWRBdDogVGltZXN0YW1wPyA9IG51bGwsCikKCmRhdGEgY2xhc3MgQnJvd3NlclRhYigKICAgIHZhbCB0YWJJZDogU3RyaW5nLAogICAgdmFsIGNvbnRhaW5lcklkOiBTdHJpbmcsCiAgICB2YWwgdGl0bGU6IFN0cmluZyA9ICJRdWFudHVtIE5leHVzIiwKICAgIHZhbCB1cmw6IFN0cmluZyA9ICIiLAogICAgdmFsIGlzSG9tZTogQm9vbGVhbiA9IHRydWUsCiAgICB2YWwgaXNBbm9ueW1pdHlUYWI6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBpc0RBcHBUYWI6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBpc0V4cGxvcmVyVGFiOiBCb29sZWFuID0gZmFsc2UsCiAgICB2YWwgaXNTaGFyZWRDb250YWluZXI6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBpc0xvYWRpbmc6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBwcm9ncmVzczogSW50ID0gMCwKICAgIHZhbCBjYW5Hb0JhY2s6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBjYW5Hb0ZvcndhcmQ6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBibG9ja2VkQWRzSW5UYWI6IEludCA9IDAsCiAgICB2YWwgYmxvY2tlZFRyYWNrZXJzSW5UYWI6IEludCA9IDAsCiAgICB2YWwgaXNvbGF0ZWRDb29raWVPcmlnaW5zOiBJbnQgPSAwLAogICAgdmFsIGlzSGliZXJuYXRlZDogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIGxhc3RBY3RpdmVNaWxsaXM6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSwKKSB7CiAgICB2YWwgaXNaZXJvQ29va2llV2FsbGV0VGFiOiBCb29sZWFuCiAgICAgICAgZ2V0KCkgPSBpc0RBcHBUYWIgfHwgaXNFeHBsb3JlclRhYgoKICAgIHZhbCBlZmZlY3RpdmVDb250YWluZXJJZDogU3RyaW5nCiAgICAgICAgZ2V0KCkgPSBpZiAoaXNTaGFyZWRDb250YWluZXIgJiYgIWlzQW5vbnltaXR5VGFiICYmICFpc1plcm9Db29raWVXYWxsZXRUYWIpIHsKICAgICAgICAgICAgU0hBUkVEX0lTT0xBVElPTl9DT05UQUlORVJfSUQKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBjb250YWluZXJJZAogICAgICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgU0hBUkVEX0lTT0xBVElPTl9DT05UQUlORVJfSUQgPSAic2hhcmVkX3Bvb2wiCiAgICB9Cn0KCmRhdGEgY2xhc3MgVGxzU2Vzc2lvblRlbGVtZXRyeSgKICAgIHZhbCBob3N0OiBTdHJpbmcgPSAiIiwKICAgIHZhbCBwcm90b2NvbDogU3RyaW5nID0gIlRMU3YxLjMiLAogICAgdmFsIGNpcGhlclN1aXRlOiBTdHJpbmcgPSAiVExTX0FFU18yNTZfR0NNX1NIQTM4NCIsCiAgICB2YWwgc3BraVBpblNoYTI1NjogU3RyaW5nID0gIiIsCiAgICB2YWwgcHFIeWJyaWRTdWl0ZTogU3RyaW5nID0gIk1MLUtFTS03NjggKyBFQ0RILVNFQ1AzODRSMSIsCiAgICB2YWwgZG9oVmVyaWZpZWQ6IEJvb2xlYW4gPSB0cnVlLAogICAgdmFsIGRvaFN1bW1hcnk6IFN0cmluZyA9ICJEb0ggUmVhZHkiLAogICAgdmFsIGFudGlNaXRtQWN0aXZlOiBCb29sZWFuID0gdHJ1ZSwKICAgIHZhbCBtaXRtQWxlcnRNZXNzYWdlOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBpc1Bvc3RRdWFudHVtUmVhZHk6IEJvb2xlYW4gPSB0cnVlLAogICAgdmFsIGluc3BlY3RlZEF0TWlsbGlzOiBMb25nID0gMEwsCikKCnNlYWxlZCBpbnRlcmZhY2UgVWlTdGF0ZTxvdXQgVD4gewogICAgZGF0YSBvYmplY3QgTG9hZGluZyA6IFVpU3RhdGU8Tm90aGluZz4KICAgIGRhdGEgY2xhc3MgU3VjY2VzczxUPih2YWwgZGF0YTogVCkgOiBVaVN0YXRlPFQ+CiAgICBkYXRhIGNsYXNzIEVycm9yKHZhbCBtZXNzYWdlOiBTdHJpbmcpIDogVWlTdGF0ZTxOb3RoaW5nPgp9Cg==
+package com.example.data
+
+import androidx.annotation.Keep
+import com.google.firebase.Timestamp
+import com.google.firebase.firestore.DocumentId
+import com.google.firebase.firestore.IgnoreExtraProperties
+import com.google.firebase.firestore.ServerTimestamp
+
+@Keep
+@IgnoreExtraProperties
+data class EncryptedBookmark(
+    @DocumentId val id: String = "",
+    val userId: String = "",
+    val cipherPayload: String = "",
+    val iv: String = "",
+    val keyFingerprint: String = "",
+    val cipherSuite: String = "PQ-HYBRID-AES256-GCM",
+    @ServerTimestamp val createdAt: Timestamp? = null,
+    @ServerTimestamp val updatedAt: Timestamp? = null,
+)
+
+data class DecryptedBookmark(
+    val id: String,
+    val title: String,
+    val url: String,
+    val keyFingerprint: String,
+    val createdAtMillis: Long,
+)
+
+@Keep
+@IgnoreExtraProperties
+data class VaultProfile(
+    @DocumentId val id: String = "",
+    val userId: String = "",
+    val defaultSearchEngine: String = "startpage",
+    val adBlockEnabled: Boolean = true,
+    val cookieIsolationEnabled: Boolean = true,
+    val shareIsolationMode: Boolean = false,
+    val httpsOnlyEnabled: Boolean = true,
+    val antiMitmGuardEnabled: Boolean = true,
+    val dohEnabled: Boolean = true,
+    val screenShieldEnabled: Boolean = true,
+    val guardPageLockEnabled: Boolean = true,
+    val guardPinHash: String? = null,
+    val compactMemoryEnabled: Boolean = true,
+    val backgroundShieldEnabled: Boolean = true,
+    val darkModeWebEnabled: Boolean = true,
+    val antiFingerprintEnabled: Boolean = true,
+    val webRtcShieldEnabled: Boolean = true,
+    val popupBlockEnabled: Boolean = true,
+    val gpcHeaderEnabled: Boolean = true,
+    val kdfSalt: String? = null,
+    val passphraseVerifier: String? = null,
+    @ServerTimestamp val createdAt: Timestamp? = null,
+    @ServerTimestamp val updatedAt: Timestamp? = null,
+)
+
+data class BrowserTab(
+    val tabId: String,
+    val containerId: String,
+    val title: String = "Quantum Nexus",
+    val url: String = "",
+    val isHome: Boolean = true,
+    val isAnonymityTab: Boolean = false,
+    val isDAppTab: Boolean = false,
+    val isExplorerTab: Boolean = false,
+    val isSharedContainer: Boolean = false,
+    val isLoading: Boolean = false,
+    val progress: Int = 0,
+    val canGoBack: Boolean = false,
+    val canGoForward: Boolean = false,
+    val blockedAdsInTab: Int = 0,
+    val blockedTrackersInTab: Int = 0,
+    val isolatedCookieOrigins: Int = 0,
+    val isHibernated: Boolean = false,
+    val lastActiveMillis: Long = System.currentTimeMillis(),
+) {
+    val isZeroCookieWalletTab: Boolean
+        get() = isDAppTab || isExplorerTab
+
+    val effectiveContainerId: String
+        get() = if (isSharedContainer && !isAnonymityTab && !isZeroCookieWalletTab) {
+            SHARED_ISOLATION_CONTAINER_ID
+        } else {
+            containerId
+        }
+
+    companion object {
+        const val SHARED_ISOLATION_CONTAINER_ID = "shared_pool"
+    }
+}
+
+data class TlsSessionTelemetry(
+    val host: String = "",
+    val protocol: String = "TLSv1.3",
+    val cipherSuite: String = "TLS_AES_256_GCM_SHA384",
+    val spkiPinSha256: String = "",
+    val pqHybridSuite: String = "ML-KEM-768 + ECDH-SECP384R1",
+    val dohVerified: Boolean = true,
+    val dohSummary: String = "DoH Ready",
+    val antiMitmActive: Boolean = true,
+    val mitmAlertMessage: String? = null,
+    val isPostQuantumReady: Boolean = true,
+    val inspectedAtMillis: Long = 0L,
+)
+
+sealed interface UiState<out T> {
+    data object Loading : UiState<Nothing>
+    data class Success<T>(val data: T) : UiState<T>
+    data class Error(val message: String) : UiState<Nothing>
+}

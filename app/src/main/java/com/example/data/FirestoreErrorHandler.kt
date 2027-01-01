@@ -1,1 +1,57 @@
-cGFja2FnZSBjb20uZXhhbXBsZS5kYXRhCgppbXBvcnQgYW5kcm9pZC51dGlsLkxvZwppbXBvcnQgY29tLmdvb2dsZS5maXJlYmFzZS5hdXRoLkZpcmViYXNlQXV0aAppbXBvcnQgY29tLmdvb2dsZS5maXJlYmFzZS5maXJlc3RvcmUuRmlyZWJhc2VGaXJlc3RvcmVFeGNlcHRpb24KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5DYW5jZWxsYXRpb25FeGNlcHRpb24KaW1wb3J0IG9yZy5qc29uLkpTT05BcnJheQppbXBvcnQgb3JnLmpzb24uSlNPTk9iamVjdAoKZW51bSBjbGFzcyBPcGVyYXRpb25UeXBlKHZhbCB2YWx1ZTogU3RyaW5nKSB7CiAgICBDUkVBVEUoImNyZWF0ZSIpLAogICAgVVBEQVRFKCJ1cGRhdGUiKSwKICAgIERFTEVURSgiZGVsZXRlIiksCiAgICBMSVNUKCJsaXN0IiksCiAgICBHRVQoImdldCIpLAogICAgV1JJVEUoIndyaXRlIiksCn0KCmZ1biBoYW5kbGVGaXJlc3RvcmVFcnJvcigKICAgIGV4Y2VwdGlvbjogVGhyb3dhYmxlLAogICAgb3BlcmF0aW9uVHlwZTogT3BlcmF0aW9uVHlwZSwKICAgIHBhdGg6IFN0cmluZz8sCik6IFN0cmluZyB7CiAgICB2YWwgY2F1c2VzID0gZ2VuZXJhdGVTZXF1ZW5jZShleGNlcHRpb24pIHsgaXQuY2F1c2UgfQogICAgdmFsIHJvb3RFcnJvciA9IGNhdXNlcy5maXJzdE9yTnVsbCB7IGl0IGlzIEZpcmViYXNlRmlyZXN0b3JlRXhjZXB0aW9uIH0KICAgICAgICA/OiBjYXVzZXMuZmlyc3RPck51bGwgeyBpdCAhaXMgQ2FuY2VsbGF0aW9uRXhjZXB0aW9uIH0KICAgICAgICA/OiBleGNlcHRpb24KCiAgICB2YWwgYXV0aCA9IEZpcmViYXNlQXV0aC5nZXRJbnN0YW5jZSgpCiAgICB2YWwgY3VycmVudFVzZXIgPSBhdXRoLmN1cnJlbnRVc2VyCgogICAgdmFsIHByb3ZpZGVySW5mb0xpc3QgPSBjdXJyZW50VXNlcj8ucHJvdmlkZXJEYXRhPy5tYXAgeyBwcm92aWRlciAtPgogICAgICAgIEpTT05PYmplY3QoKS5hcHBseSB7CiAgICAgICAgICAgIHB1dCgicHJvdmlkZXJJZCIsIHByb3ZpZGVyLnByb3ZpZGVySWQpCiAgICAgICAgICAgIHB1dCgiZW1haWwiLCBwcm92aWRlci5lbWFpbCkKICAgICAgICB9CiAgICB9ID86IGVtcHR5TGlzdCgpCgogICAgdmFsIGF1dGhJbmZvSnNvbiA9IEpTT05PYmplY3QoKS5hcHBseSB7CiAgICAgICAgcHV0KCJ1c2VySWQiLCBjdXJyZW50VXNlcj8udWlkKQogICAgICAgIHB1dCgiZW1haWwiLCBjdXJyZW50VXNlcj8uZW1haWwpCiAgICAgICAgcHV0KCJlbWFpbFZlcmlmaWVkIiwgY3VycmVudFVzZXI/LmlzRW1haWxWZXJpZmllZCkKICAgICAgICBwdXQoInRlbmFudElkIiwgY3VycmVudFVzZXI/LnRlbmFudElkKQogICAgICAgIHB1dCgicHJvdmlkZXJJbmZvIiwgSlNPTkFycmF5KHByb3ZpZGVySW5mb0xpc3QpKQogICAgfQoKICAgIHZhbCBlcnJvckluZm9Kc29uID0gSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICBwdXQoImVycm9yIiwgcm9vdEVycm9yLm1lc3NhZ2UgPzogcm9vdEVycm9yLnRvU3RyaW5nKCkpCiAgICAgICAgcHV0KCJvcGVyYXRpb25UeXBlIiwgb3BlcmF0aW9uVHlwZS52YWx1ZSkKICAgICAgICBwdXQoInBhdGgiLCBwYXRoKQogICAgICAgIHB1dCgiYXV0aEluZm8iLCBhdXRoSW5mb0pzb24pCiAgICB9CgogICAgdmFsIGpzb25TdHJpbmcgPSBlcnJvckluZm9Kc29uLnRvU3RyaW5nKCkKICAgIExvZy5lKCJGaXJlc3RvcmVFcnJvciIsICJGaXJlc3RvcmUgRXJyb3I6ICRqc29uU3RyaW5nIikKICAgIHJldHVybiBqc29uU3RyaW5nCn0K
+package com.example.data
+
+import android.util.Log
+import com.google.firebase.auth.FirebaseAuth
+import com.google.firebase.firestore.FirebaseFirestoreException
+import kotlinx.coroutines.CancellationException
+import org.json.JSONArray
+import org.json.JSONObject
+
+enum class OperationType(val value: String) {
+    CREATE("create"),
+    UPDATE("update"),
+    DELETE("delete"),
+    LIST("list"),
+    GET("get"),
+    WRITE("write"),
+}
+
+fun handleFirestoreError(
+    exception: Throwable,
+    operationType: OperationType,
+    path: String?,
+): String {
+    val causes = generateSequence(exception) { it.cause }
+    val rootError = causes.firstOrNull { it is FirebaseFirestoreException }
+        ?: causes.firstOrNull { it !is CancellationException }
+        ?: exception
+
+    val auth = FirebaseAuth.getInstance()
+    val currentUser = auth.currentUser
+
+    val providerInfoList = currentUser?.providerData?.map { provider ->
+        JSONObject().apply {
+            put("providerId", provider.providerId)
+            put("email", provider.email)
+        }
+    } ?: emptyList()
+
+    val authInfoJson = JSONObject().apply {
+        put("userId", currentUser?.uid)
+        put("email", currentUser?.email)
+        put("emailVerified", currentUser?.isEmailVerified)
+        put("tenantId", currentUser?.tenantId)
+        put("providerInfo", JSONArray(providerInfoList))
+    }
+
+    val errorInfoJson = JSONObject().apply {
+        put("error", rootError.message ?: rootError.toString())
+        put("operationType", operationType.value)
+        put("path", path)
+        put("authInfo", authInfoJson)
+    }
+
+    val jsonString = errorInfoJson.toString()
+    Log.e("FirestoreError", "Firestore Error: $jsonString")
+    return jsonString
+}

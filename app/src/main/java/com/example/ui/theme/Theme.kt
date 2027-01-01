@@ -1,1 +1,59 @@
-cGFja2FnZSBjb20uZXhhbXBsZS51aS50aGVtZQoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zaGFwZS5Sb3VuZGVkQ29ybmVyU2hhcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlNoYXBlcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuZGFya0NvbG9yU2NoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCgpwcml2YXRlIHZhbCBRcnlwdERhcmtDb2xvclNjaGVtZSA9IGRhcmtDb2xvclNjaGVtZSgKICAgIHByaW1hcnkgPSBFbGVjdHJpY0N5YW4sCiAgICBvblByaW1hcnkgPSBWb2lkT2JzaWRpYW4sCiAgICBwcmltYXJ5Q29udGFpbmVyID0gRGVlcEN5YW5Db250YWluZXIsCiAgICBvblByaW1hcnlDb250YWluZXIgPSBFbGVjdHJpY0N5YW4sCiAgICBzZWNvbmRhcnkgPSBQbGFzbWFWaW9sZXQsCiAgICBvblNlY29uZGFyeSA9IFZvaWRPYnNpZGlhbiwKICAgIHNlY29uZGFyeUNvbnRhaW5lciA9IERlZXBWaW9sZXRDb250YWluZXIsCiAgICBvblNlY29uZGFyeUNvbnRhaW5lciA9IFBsYXNtYVZpb2xldCwKICAgIHRlcnRpYXJ5ID0gUXVhbnR1bUVtZXJhbGQsCiAgICBvblRlcnRpYXJ5ID0gVm9pZE9ic2lkaWFuLAogICAgdGVydGlhcnlDb250YWluZXIgPSBEZWVwRW1lcmFsZENvbnRhaW5lciwKICAgIG9uVGVydGlhcnlDb250YWluZXIgPSBRdWFudHVtRW1lcmFsZCwKICAgIGVycm9yID0gTnVrZUNyaW1zb24sCiAgICBvbkVycm9yID0gSWNlVGV4dFByaW1hcnksCiAgICBlcnJvckNvbnRhaW5lciA9IERlZXBDcmltc29uQ29udGFpbmVyLAogICAgb25FcnJvckNvbnRhaW5lciA9IE51a2VDcmltc29uLAogICAgYmFja2dyb3VuZCA9IFZvaWRPYnNpZGlhbiwKICAgIG9uQmFja2dyb3VuZCA9IEljZVRleHRQcmltYXJ5LAogICAgc3VyZmFjZSA9IFF1YW50dW1TbGF0ZSwKICAgIG9uU3VyZmFjZSA9IEljZVRleHRQcmltYXJ5LAogICAgc3VyZmFjZVZhcmlhbnQgPSBDeWJlclBhbmVsLAogICAgb25TdXJmYWNlVmFyaWFudCA9IEljZVRleHRTZWNvbmRhcnksCiAgICBzdXJmYWNlQ29udGFpbmVyTG93ZXN0ID0gVm9pZE9ic2lkaWFuLAogICAgc3VyZmFjZUNvbnRhaW5lckxvdyA9IFF1YW50dW1TbGF0ZSwKICAgIHN1cmZhY2VDb250YWluZXIgPSBDeWJlclBhbmVsLAogICAgc3VyZmFjZUNvbnRhaW5lckhpZ2ggPSBDeWJlclBhbmVsRWxldmF0ZWQsCiAgICBvdXRsaW5lID0gQ3liZXJCb3JkZXIsCiAgICBvdXRsaW5lVmFyaWFudCA9IEN5YW5NdXRlZCwKKQoKcHJpdmF0ZSB2YWwgUXJ5cHRTaGFwZXMgPSBTaGFwZXMoCiAgICBleHRyYVNtYWxsID0gUm91bmRlZENvcm5lclNoYXBlKDYuZHApLAogICAgc21hbGwgPSBSb3VuZGVkQ29ybmVyU2hhcGUoMTAuZHApLAogICAgbWVkaXVtID0gUm91bmRlZENvcm5lclNoYXBlKDE0LmRwKSwKICAgIGxhcmdlID0gUm91bmRlZENvcm5lclNoYXBlKDE4LmRwKSwKICAgIGV4dHJhTGFyZ2UgPSBSb3VuZGVkQ29ybmVyU2hhcGUoMjQuZHApLAopCgpAQ29tcG9zYWJsZQpmdW4gUXJ5cHRXZWJUaGVtZSgKICAgIGNvbnRlbnQ6IEBDb21wb3NhYmxlICgpIC0+IFVuaXQsCikgewogICAgTWF0ZXJpYWxUaGVtZSgKICAgICAgICBjb2xvclNjaGVtZSA9IFFyeXB0RGFya0NvbG9yU2NoZW1lLAogICAgICAgIHR5cG9ncmFwaHkgPSBRcnlwdFR5cG9ncmFwaHksCiAgICAgICAgc2hhcGVzID0gUXJ5cHRTaGFwZXMsCiAgICAgICAgY29udGVudCA9IGNvbnRlbnQsCiAgICApCn0K
+package com.example.ui.theme
+
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Shapes
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.unit.dp
+
+private val QryptDarkColorScheme = darkColorScheme(
+    primary = ElectricCyan,
+    onPrimary = VoidObsidian,
+    primaryContainer = DeepCyanContainer,
+    onPrimaryContainer = ElectricCyan,
+    secondary = PlasmaViolet,
+    onSecondary = VoidObsidian,
+    secondaryContainer = DeepVioletContainer,
+    onSecondaryContainer = PlasmaViolet,
+    tertiary = QuantumEmerald,
+    onTertiary = VoidObsidian,
+    tertiaryContainer = DeepEmeraldContainer,
+    onTertiaryContainer = QuantumEmerald,
+    error = NukeCrimson,
+    onError = IceTextPrimary,
+    errorContainer = DeepCrimsonContainer,
+    onErrorContainer = NukeCrimson,
+    background = VoidObsidian,
+    onBackground = IceTextPrimary,
+    surface = QuantumSlate,
+    onSurface = IceTextPrimary,
+    surfaceVariant = CyberPanel,
+    onSurfaceVariant = IceTextSecondary,
+    surfaceContainerLowest = VoidObsidian,
+    surfaceContainerLow = QuantumSlate,
+    surfaceContainer = CyberPanel,
+    surfaceContainerHigh = CyberPanelElevated,
+    outline = CyberBorder,
+    outlineVariant = CyanMuted,
+)
+
+private val QryptShapes = Shapes(
+    extraSmall = RoundedCornerShape(6.dp),
+    small = RoundedCornerShape(10.dp),
+    medium = RoundedCornerShape(14.dp),
+    large = RoundedCornerShape(18.dp),
+    extraLarge = RoundedCornerShape(24.dp),
+)
+
+@Composable
+fun QryptWebTheme(
+    content: @Composable () -> Unit,
+) {
+    MaterialTheme(
+        colorScheme = QryptDarkColorScheme,
+        typography = QryptTypography,
+        shapes = QryptShapes,
+        content = content,
+    )
+}

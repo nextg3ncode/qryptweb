@@ -1,1 +1,82 @@
-cGFja2FnZSBjb20uZXhhbXBsZS5zZWN1cml0eQoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0CmltcG9ydCBqYXZhLmlvLkJ1ZmZlcmVkSW5wdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uQnVmZmVyZWRPdXRwdXRTdHJlYW0KaW1wb3J0IGphdmEuc2VjdXJpdHkuTWVzc2FnZURpZ2VzdAppbXBvcnQgamF2YS51dGlsLnppcC5aaXBJbnB1dFN0cmVhbQoKZGF0YSBjbGFzcyBQcm9qZWN0WmlwRXhwb3J0UmVzdWx0KAogICAgdmFsIHRvdGFsQnl0ZXM6IExvbmcsCiAgICB2YWwgZmlsZUNvdW50OiBJbnQsCiAgICB2YWwga290bGluRmlsZUNvdW50OiBJbnQsCiAgICB2YWwgc2hhMjU2OiBTdHJpbmcsCikKCi8qKgogKiBFeHBvcnRzIHRoZSBidW5kbGVkIEtvdGxpbiBBbmRyb2lkIFN0dWRpbyBwcm9qZWN0IHNvdXJjZSBhcmNoaXZlIChwYWNrZWQgYXQgYnVpbGQgdGltZSBpbnRvCiAqIGFzc2V0cy9xcnlwdHdlYi1rb3RsaW4tcHJvamVjdC56aXApIGRpcmVjdGx5IHRvIGEgdXNlci1jaG9zZW4gLnppcCBmaWxlIHZpYSBTQUYuCiAqLwpvYmplY3QgUHJvamVjdFppcEV4cG9ydGVyIHsKCiAgICBwcml2YXRlIGNvbnN0IHZhbCBBU1NFVF9OQU1FID0gInFyeXB0d2ViLWtvdGxpbi1wcm9qZWN0LnppcCIKCiAgICBzdXNwZW5kIGZ1biBleHBvcnRUb1ppcFVyaSgKICAgICAgICBjb250ZXh0OiBDb250ZXh0LAogICAgICAgIGRlc3RpbmF0aW9uVXJpOiBVcmksCiAgICApOiBSZXN1bHQ8UHJvamVjdFppcEV4cG9ydFJlc3VsdD4gPSB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgewogICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgdmFsIGRpZ2VzdCA9IE1lc3NhZ2VEaWdlc3QuZ2V0SW5zdGFuY2UoIlNIQS0yNTYiKQogICAgICAgICAgICB2YXIgdG90YWxCeXRlcyA9IDBMCgogICAgICAgICAgICB2YWwgb3V0U3RyZWFtID0gY29udGV4dC5jb250ZW50UmVzb2x2ZXIub3Blbk91dHB1dFN0cmVhbShkZXN0aW5hdGlvblVyaSkKICAgICAgICAgICAgICAgID86IGVycm9yKCJVbmFibGUgdG8gb3BlbiBkZXN0aW5hdGlvbiBmaWxlIGZvciBwcm9qZWN0IC56aXAgZXhwb3J0LiIpCgogICAgICAgICAgICBjb250ZXh0LmFzc2V0cy5vcGVuKEFTU0VUX05BTUUpLnVzZSB7IHJhd0Fzc2V0IC0+CiAgICAgICAgICAgICAgICBCdWZmZXJlZElucHV0U3RyZWFtKHJhd0Fzc2V0KS51c2UgeyBpbnB1dCAtPgogICAgICAgICAgICAgICAgICAgIG91dFN0cmVhbS51c2UgeyByYXdPdXQgLT4KICAgICAgICAgICAgICAgICAgICAgICAgQnVmZmVyZWRPdXRwdXRTdHJlYW0ocmF3T3V0KS51c2UgeyBvdXRwdXQgLT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBidWZmZXIgPSBCeXRlQXJyYXkoMTYgKiAxMDI0KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgd2hpbGUgKHRydWUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgcmVhZCA9IGlucHV0LnJlYWQoYnVmZmVyKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChyZWFkIDw9IDApIGJyZWFrCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb3V0cHV0LndyaXRlKGJ1ZmZlciwgMCwgcmVhZCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBkaWdlc3QudXBkYXRlKGJ1ZmZlciwgMCwgcmVhZCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0b3RhbEJ5dGVzICs9IHJlYWQKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIG91dHB1dC5mbHVzaCgpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIHZhciB0b3RhbEZpbGVzID0gMAogICAgICAgICAgICB2YXIga290bGluRmlsZXMgPSAwCiAgICAgICAgICAgIGNvbnRleHQuYXNzZXRzLm9wZW4oQVNTRVRfTkFNRSkudXNlIHsgcmF3QXNzZXQgLT4KICAgICAgICAgICAgICAgIFppcElucHV0U3RyZWFtKEJ1ZmZlcmVkSW5wdXRTdHJlYW0ocmF3QXNzZXQpKS51c2UgeyB6aXMgLT4KICAgICAgICAgICAgICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICAgICAgICAgICAgICB2YWwgZW50cnkgPSB6aXMubmV4dEVudHJ5ID86IGJyZWFrCiAgICAgICAgICAgICAgICAgICAgICAgIGlmICghZW50cnkuaXNEaXJlY3RvcnkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRvdGFsRmlsZXMrKwogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGVudHJ5Lm5hbWUuZW5kc1dpdGgoIi5rdCIpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAga290bGluRmlsZXMrKwogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIHppcy5jbG9zZUVudHJ5KCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIHZhbCBzaGFIZXggPSBkaWdlc3QuZGlnZXN0KCkuam9pblRvU3RyaW5nKCIiKSB7ICIlMDJ4Ii5mb3JtYXQoaXQpIH0KICAgICAgICAgICAgUHJvamVjdFppcEV4cG9ydFJlc3VsdCgKICAgICAgICAgICAgICAgIHRvdGFsQnl0ZXMgPSB0b3RhbEJ5dGVzLAogICAgICAgICAgICAgICAgZmlsZUNvdW50ID0gdG90YWxGaWxlcywKICAgICAgICAgICAgICAgIGtvdGxpbkZpbGVDb3VudCA9IGtvdGxpbkZpbGVzLAogICAgICAgICAgICAgICAgc2hhMjU2ID0gc2hhSGV4LAogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQp9Cg==
+package com.example.security
+
+import android.content.Context
+import android.net.Uri
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import java.io.BufferedInputStream
+import java.io.BufferedOutputStream
+import java.security.MessageDigest
+import java.util.zip.ZipInputStream
+
+data class ProjectZipExportResult(
+    val totalBytes: Long,
+    val fileCount: Int,
+    val kotlinFileCount: Int,
+    val sha256: String,
+)
+
+/**
+ * Exports the bundled Kotlin Android Studio project source archive (packed at build time into
+ * assets/qryptweb-kotlin-project.zip) directly to a user-chosen .zip file via SAF.
+ */
+object ProjectZipExporter {
+
+    private const val ASSET_NAME = "qryptweb-kotlin-project.zip"
+
+    suspend fun exportToZipUri(
+        context: Context,
+        destinationUri: Uri,
+    ): Result<ProjectZipExportResult> = withContext(Dispatchers.IO) {
+        runCatching {
+            val digest = MessageDigest.getInstance("SHA-256")
+            var totalBytes = 0L
+
+            val outStream = context.contentResolver.openOutputStream(destinationUri)
+                ?: error("Unable to open destination file for project .zip export.")
+
+            context.assets.open(ASSET_NAME).use { rawAsset ->
+                BufferedInputStream(rawAsset).use { input ->
+                    outStream.use { rawOut ->
+                        BufferedOutputStream(rawOut).use { output ->
+                            val buffer = ByteArray(16 * 1024)
+                            while (true) {
+                                val read = input.read(buffer)
+                                if (read <= 0) break
+                                output.write(buffer, 0, read)
+                                digest.update(buffer, 0, read)
+                                totalBytes += read
+                            }
+                            output.flush()
+                        }
+                    }
+                }
+            }
+
+            var totalFiles = 0
+            var kotlinFiles = 0
+            context.assets.open(ASSET_NAME).use { rawAsset ->
+                ZipInputStream(BufferedInputStream(rawAsset)).use { zis ->
+                    while (true) {
+                        val entry = zis.nextEntry ?: break
+                        if (!entry.isDirectory) {
+                            totalFiles++
+                            if (entry.name.endsWith(".kt")) {
+                                kotlinFiles++
+                            }
+                        }
+                        zis.closeEntry()
+                    }
+                }
+            }
+
+            val shaHex = digest.digest().joinToString("") { "%02x".format(it) }
+            ProjectZipExportResult(
+                totalBytes = totalBytes,
+                fileCount = totalFiles,
+                kotlinFileCount = kotlinFiles,
+                sha256 = shaHex,
+            )
+        }
+    }
+}

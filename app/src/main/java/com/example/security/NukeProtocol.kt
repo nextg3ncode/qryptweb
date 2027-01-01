@@ -1,1 +1,96 @@
-cGFja2FnZSBjb20uZXhhbXBsZS5zZWN1cml0eQoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLndlYmtpdC5XZWJTdG9yYWdlCmltcG9ydCBhbmRyb2lkLndlYmtpdC5XZWJWaWV3CmltcG9ydCBhbmRyb2lkLndlYmtpdC5XZWJWaWV3RGF0YWJhc2UKaW1wb3J0IGNvbS5leGFtcGxlLmNyeXB0by5RdWFudHVtTmV0d29ya0d1YXJkCmltcG9ydCBjb20uZXhhbXBsZS5jcnlwdG8uWmVyb0tub3dsZWRnZVZhdWx0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAppbXBvcnQgamF2YS5pby5GaWxlCgpkYXRhIGNsYXNzIE51a2VTdW1tYXJ5KAogICAgdmFsIHRhYnNQdXJnZWQ6IEludCwKICAgIHZhbCBjb250YWluZXJzV2lwZWQ6IEludCwKICAgIHZhbCB0cmFja2Vyc0VyYXNlZDogSW50LAogICAgdmFsIGNvbXBsZXRlZEF0TWlsbGlzOiBMb25nID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCksCikKCi8qKgogKiBGb3JlbnNpYyBOdWNsZWFyIFdpcGUgUHJvdG9jb2wuCiAqCiAqIENsZWFycyBXZWJWaWV3IGNhY2hlcywgaGlzdG9yeSwgZm9ybSBkYXRhLCBTU0wgcHJlZmVyZW5jZXMsIFdlYlN0b3JhZ2UsIFdlYlZpZXdEYXRhYmFzZSwKICogYWxsIGlzb2xhdGVkIGNvb2tpZSBjb250YWluZXJzLCBBZEJsb2NrIHRlbGVtZXRyeSByZWdpc3RlcnMsIGVwaGVtZXJhbCBzZXNzaW9uIGtleXMsIGFuZAogKiBkaXNrIGNhY2hlIGRpcmVjdG9yaWVzLgogKi8KY2xhc3MgTnVrZVByb3RvY29sKAogICAgcHJpdmF0ZSB2YWwgY29udGV4dDogQ29udGV4dCwKICAgIHByaXZhdGUgdmFsIGNvb2tpZUNvbnRhaW5lck1hbmFnZXI6IENvb2tpZUNvbnRhaW5lck1hbmFnZXIsCiAgICBwcml2YXRlIHZhbCBhZEJsb2NrRW5naW5lOiBBZEJsb2NrRW5naW5lLAogICAgcHJpdmF0ZSB2YWwgemVyb0tub3dsZWRnZVZhdWx0OiBaZXJvS25vd2xlZGdlVmF1bHQsCiAgICBwcml2YXRlIHZhbCBuZXR3b3JrR3VhcmQ6IFF1YW50dW1OZXR3b3JrR3VhcmQsCikgewogICAgc3VzcGVuZCBmdW4gZXhlY3V0ZSgKICAgICAgICBhY3RpdmVXZWJWaWV3czogQ29sbGVjdGlvbjxXZWJWaWV3PiwKICAgICAgICB0YWJDb3VudDogSW50LAogICAgKTogTnVrZVN1bW1hcnkgewogICAgICAgIHZhbCB0cmFja2Vyc0VyYXNlZCA9IGFkQmxvY2tFbmdpbmUuZ2V0VG90YWxCbG9ja2VkQWRzKCkgKyBhZEJsb2NrRW5naW5lLmdldFRvdGFsQmxvY2tlZFRyYWNrZXJzKCkKCiAgICAgICAgd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuTWFpbikgewogICAgICAgICAgICBhY3RpdmVXZWJWaWV3cy5mb3JFYWNoIHsgd2ViVmlldyAtPgogICAgICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgICAgIHdlYlZpZXcuc3RvcExvYWRpbmcoKQogICAgICAgICAgICAgICAgICAgIHdlYlZpZXcuY2xlYXJIaXN0b3J5KCkKICAgICAgICAgICAgICAgICAgICB3ZWJWaWV3LmNsZWFyRm9ybURhdGEoKQogICAgICAgICAgICAgICAgICAgIHdlYlZpZXcuY2xlYXJTc2xQcmVmZXJlbmNlcygpCiAgICAgICAgICAgICAgICAgICAgd2ViVmlldy5jbGVhckNhY2hlKHRydWUpCiAgICAgICAgICAgICAgICAgICAgd2ViVmlldy5sb2FkVXJsKCJhYm91dDpibGFuayIpCiAgICAgICAgICAgICAgICAgICAgd2ViVmlldy5kZXN0cm95KCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBydW5DYXRjaGluZyB7IFdlYlN0b3JhZ2UuZ2V0SW5zdGFuY2UoKS5kZWxldGVBbGxEYXRhKCkgfQogICAgICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgICAgICAgICAgICAgIFdlYlZpZXdEYXRhYmFzZS5nZXRJbnN0YW5jZShjb250ZXh0KS5hcHBseSB7CiAgICAgICAgICAgICAgICAgICAgY2xlYXJIdHRwQXV0aFVzZXJuYW1lUGFzc3dvcmQoKQogICAgICAgICAgICAgICAgICAgIGNsZWFyRm9ybURhdGEoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGNvb2tpZUNvbnRhaW5lck1hbmFnZXIud2lwZUFsbENvbnRhaW5lcnMoKQogICAgICAgIH0KCiAgICAgICAgYWRCbG9ja0VuZ2luZS5yZXNldFRlbGVtZXRyeSgpCiAgICAgICAgemVyb0tub3dsZWRnZVZhdWx0LndpcGVBbmRSb3RhdGVTZXNzaW9uS2V5cygpCiAgICAgICAgbmV0d29ya0d1YXJkLndpcGVBbGxTdGF0ZSgpCgogICAgICAgIHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgICAgIHNjcnViRGlyZWN0b3J5KGNvbnRleHQuY2FjaGVEaXIpCiAgICAgICAgICAgIHZhbCB3ZWJWaWV3RGlyID0gRmlsZShjb250ZXh0LmFwcGxpY2F0aW9uSW5mby5kYXRhRGlyLCAiYXBwX3dlYnZpZXciKQogICAgICAgICAgICBpZiAod2ViVmlld0Rpci5leGlzdHMoKSkgewogICAgICAgICAgICAgICAgbGlzdE9mKCJDYWNoZSIsICJDb2RlIENhY2hlIiwgIkdQVUNhY2hlIiwgIlNlcnZpY2UgV29ya2VyIiwgIlNlc3Npb24gU3RvcmFnZSIsICJMb2NhbCBTdG9yYWdlIiwgIkluZGV4ZWREQiIpCiAgICAgICAgICAgICAgICAgICAgLmZvckVhY2ggeyBzdWIgLT4gc2NydWJEaXJlY3RvcnkoRmlsZSh3ZWJWaWV3RGlyLCBzdWIpKSB9CiAgICAgICAgICAgICAgICBGaWxlKHdlYlZpZXdEaXIsICJDb29raWVzIikudGFrZUlmIHsgaXQuZXhpc3RzKCkgfT8uZGVsZXRlKCkKICAgICAgICAgICAgICAgIEZpbGUod2ViVmlld0RpciwgIkNvb2tpZXMtam91cm5hbCIpLnRha2VJZiB7IGl0LmV4aXN0cygpIH0/LmRlbGV0ZSgpCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHJldHVybiBOdWtlU3VtbWFyeSgKICAgICAgICAgICAgdGFic1B1cmdlZCA9IHRhYkNvdW50LAogICAgICAgICAgICBjb250YWluZXJzV2lwZWQgPSB0YWJDb3VudCwKICAgICAgICAgICAgdHJhY2tlcnNFcmFzZWQgPSB0cmFja2Vyc0VyYXNlZCwKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2NydWJEaXJlY3RvcnkoZGlyOiBGaWxlKSB7CiAgICAgICAgaWYgKCFkaXIuZXhpc3RzKCkpIHJldHVybgogICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgZGlyLmxpc3RGaWxlcygpPy5mb3JFYWNoIHsgY2hpbGQgLT4KICAgICAgICAgICAgICAgIGlmIChjaGlsZC5pc0RpcmVjdG9yeSkgewogICAgICAgICAgICAgICAgICAgIHNjcnViRGlyZWN0b3J5KGNoaWxkKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgY2hpbGQuZGVsZXRlKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQo=
+package com.example.security
+
+import android.content.Context
+import android.webkit.WebStorage
+import android.webkit.WebView
+import android.webkit.WebViewDatabase
+import com.example.crypto.QuantumNetworkGuard
+import com.example.crypto.ZeroKnowledgeVault
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import java.io.File
+
+data class NukeSummary(
+    val tabsPurged: Int,
+    val containersWiped: Int,
+    val trackersErased: Int,
+    val completedAtMillis: Long = System.currentTimeMillis(),
+)
+
+/**
+ * Forensic Nuclear Wipe Protocol.
+ *
+ * Clears WebView caches, history, form data, SSL preferences, WebStorage, WebViewDatabase,
+ * all isolated cookie containers, AdBlock telemetry registers, ephemeral session keys, and
+ * disk cache directories.
+ */
+class NukeProtocol(
+    private val context: Context,
+    private val cookieContainerManager: CookieContainerManager,
+    private val adBlockEngine: AdBlockEngine,
+    private val zeroKnowledgeVault: ZeroKnowledgeVault,
+    private val networkGuard: QuantumNetworkGuard,
+) {
+    suspend fun execute(
+        activeWebViews: Collection<WebView>,
+        tabCount: Int,
+    ): NukeSummary {
+        val trackersErased = adBlockEngine.getTotalBlockedAds() + adBlockEngine.getTotalBlockedTrackers()
+
+        withContext(Dispatchers.Main) {
+            activeWebViews.forEach { webView ->
+                runCatching {
+                    webView.stopLoading()
+                    webView.clearHistory()
+                    webView.clearFormData()
+                    webView.clearSslPreferences()
+                    webView.clearCache(true)
+                    webView.loadUrl("about:blank")
+                    webView.destroy()
+                }
+            }
+            runCatching { WebStorage.getInstance().deleteAllData() }
+            runCatching {
+                @Suppress("DEPRECATION")
+                WebViewDatabase.getInstance(context).apply {
+                    clearHttpAuthUsernamePassword()
+                    clearFormData()
+                }
+            }
+            cookieContainerManager.wipeAllContainers()
+        }
+
+        adBlockEngine.resetTelemetry()
+        zeroKnowledgeVault.wipeAndRotateSessionKeys()
+        networkGuard.wipeAllState()
+
+        withContext(Dispatchers.IO) {
+            scrubDirectory(context.cacheDir)
+            val webViewDir = File(context.applicationInfo.dataDir, "app_webview")
+            if (webViewDir.exists()) {
+                listOf("Cache", "Code Cache", "GPUCache", "Service Worker", "Session Storage", "Local Storage", "IndexedDB")
+                    .forEach { sub -> scrubDirectory(File(webViewDir, sub)) }
+                File(webViewDir, "Cookies").takeIf { it.exists() }?.delete()
+                File(webViewDir, "Cookies-journal").takeIf { it.exists() }?.delete()
+            }
+        }
+
+        return NukeSummary(
+            tabsPurged = tabCount,
+            containersWiped = tabCount,
+            trackersErased = trackersErased,
+        )
+    }
+
+    private fun scrubDirectory(dir: File) {
+        if (!dir.exists()) return
+        runCatching {
+            dir.listFiles()?.forEach { child ->
+                if (child.isDirectory) {
+                    scrubDirectory(child)
+                }
+                child.delete()
+            }
+        }
+    }
+}

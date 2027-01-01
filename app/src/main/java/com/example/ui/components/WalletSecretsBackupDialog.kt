@@ -1,1 +1,218 @@
-cGFja2FnZSBjb20uZXhhbXBsZS51aS5jb21wb25lbnRzCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNsaXBEYXRhCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ2xpcGJvYXJkTWFuYWdlcgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5ib3JkZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5TcGFjZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC53aWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnJlbWVtYmVyU2Nyb2xsU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi52ZXJ0aWNhbFNjcm9sbAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5JY29ucwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5maWxsZWQuQ29udGVudENvcHkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMuZmlsbGVkLkRvd25sb2FkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLmZpbGxlZC5LZXkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkFsZXJ0RGlhbG9nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5CdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkJ1dHRvbkRlZmF1bHRzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5Ib3Jpem9udGFsRGl2aWRlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbkJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuT3V0bGluZWRUZXh0RmllbGQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlN1cmZhY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHRCdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsQ29udGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS50ZXN0VGFnCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuZm9udC5Gb250RmFtaWx5CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuaW5wdXQuUGFzc3dvcmRWaXN1YWxUcmFuc2Zvcm1hdGlvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBjb20uZXhhbXBsZS51aS50aGVtZS5DeWJlckJvcmRlcgppbXBvcnQgY29tLmV4YW1wbGUudWkudGhlbWUuQ3liZXJQYW5lbAppbXBvcnQgY29tLmV4YW1wbGUudWkudGhlbWUuRWxlY3RyaWNDeWFuCmltcG9ydCBjb20uZXhhbXBsZS51aS50aGVtZS5JY2VUZXh0TXV0ZWQKaW1wb3J0IGNvbS5leGFtcGxlLnVpLnRoZW1lLkljZVRleHRQcmltYXJ5CmltcG9ydCBjb20uZXhhbXBsZS51aS50aGVtZS5JY2VUZXh0U2Vjb25kYXJ5CmltcG9ydCBjb20uZXhhbXBsZS51aS50aGVtZS5QbGFzbWFWaW9sZXQKaW1wb3J0IGNvbS5leGFtcGxlLnVpLnRoZW1lLlF1YW50dW1FbWVyYWxkCmltcG9ydCBjb20uZXhhbXBsZS51aS50aGVtZS5RdWFudHVtU2xhdGUKaW1wb3J0IGNvbS5leGFtcGxlLnVpLnRoZW1lLlZvaWRPYnNpZGlhbgppbXBvcnQgY29tLmV4YW1wbGUud2FsbGV0LldhbGxldFNlY3JldHNEZWNyeXB0ZWQKCkBDb21wb3NhYmxlCmZ1biBXYWxsZXRTZWNyZXRzQmFja3VwRGlhbG9nKAogICAgc2VjcmV0czogV2FsbGV0U2VjcmV0c0RlY3J5cHRlZCwKICAgIG9uRXhwb3J0RW5jcnlwdGVkQmFja3VwOiAocGFzc3dvcmQ6IFN0cmluZykgLT4gVW5pdCwKICAgIG9uRGlzbWlzczogKCkgLT4gVW5pdCwKKSB7CiAgICB2YWwgY29udGV4dCA9IExvY2FsQ29udGV4dC5jdXJyZW50CiAgICB2YXIgYmFja3VwUGFzc3dvcmQgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZigiIikgfQogICAgdmFsIGNvcHk6IChTdHJpbmcsIFN0cmluZykgLT4gVW5pdCA9IHsgbGFiZWwsIHZhbHVlIC0+CiAgICAgICAgdmFsIGNiID0gY29udGV4dC5nZXRTeXN0ZW1TZXJ2aWNlKENvbnRleHQuQ0xJUEJPQVJEX1NFUlZJQ0UpIGFzPyBDbGlwYm9hcmRNYW5hZ2VyCiAgICAgICAgY2I/LnNldFByaW1hcnlDbGlwKENsaXBEYXRhLm5ld1BsYWluVGV4dChsYWJlbCwgdmFsdWUpKQogICAgfQoKICAgIEFsZXJ0RGlhbG9nKAogICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSBvbkRpc21pc3MsCiAgICAgICAgY29udGFpbmVyQ29sb3IgPSBRdWFudHVtU2xhdGUsCiAgICAgICAgdGl0bGVDb250ZW50Q29sb3IgPSBFbGVjdHJpY0N5YW4sCiAgICAgICAgaWNvbiA9IHsKICAgICAgICAgICAgSWNvbihJY29ucy5GaWxsZWQuS2V5LCBjb250ZW50RGVzY3JpcHRpb24gPSBudWxsLCB0aW50ID0gRWxlY3RyaWNDeWFuKQogICAgICAgIH0sCiAgICAgICAgdGl0bGUgPSB7CiAgICAgICAgICAgIFRleHQoIldhbGxldCBLZXlzICYgRW5jcnlwdGVkIEJhY2t1cCIsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LnRpdGxlTGFyZ2UpCiAgICAgICAgfSwKICAgICAgICB0ZXh0ID0gewogICAgICAgICAgICBDb2x1bW4oCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICAgICAgICAgLnZlcnRpY2FsU2Nyb2xsKHJlbWVtYmVyU2Nyb2xsU3RhdGUoKSksCiAgICAgICAgICAgICAgICB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCksCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAiTmV2ZXIgc2hhcmUgdGhlc2Uga2V5cy4gRXhwb3J0IGFuIEFFUy0yNTYtR0NNIHBhc3N3b3JkLWVuY3J5cHRlZCBiYWNrdXAgZmlsZSBmb3Igc2FmZSByZWNvdmVyeS4iLAogICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlTbWFsbCwKICAgICAgICAgICAgICAgICAgICBjb2xvciA9IEljZVRleHRTZWNvbmRhcnksCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBpZiAoc2VjcmV0cy5tbmVtb25pYy5pc05vdEJsYW5rKCkpIHsKICAgICAgICAgICAgICAgICAgICBTZWNyZXRGaWVsZENhcmQoIlJFQ09WRVJZIFBIUkFTRSIsIHNlY3JldHMubW5lbW9uaWMsIFF1YW50dW1FbWVyYWxkLCBvbkNvcHkgPSB7IGNvcHkoIlNlZWQgUGhyYXNlIiwgc2VjcmV0cy5tbmVtb25pYykgfSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIFNlY3JldEZpZWxkQ2FyZCgiRVZNIFBSSVZBVEUgS0VZIChIRVgpIiwgc2VjcmV0cy5ldm1Qcml2YXRlS2V5SGV4LCBFbGVjdHJpY0N5YW4sIG9uQ29weSA9IHsgY29weSgiRVZNIFByaXZhdGUgS2V5Iiwgc2VjcmV0cy5ldm1Qcml2YXRlS2V5SGV4KSB9KQogICAgICAgICAgICAgICAgaWYgKHNlY3JldHMuYnRjTWFpbm5ldFdpZi5pc05vdEJsYW5rKCkpIHsKICAgICAgICAgICAgICAgICAgICBTZWNyZXRGaWVsZENhcmQoIkJUQyBNQUlOTkVUIFdJRiIsIHNlY3JldHMuYnRjTWFpbm5ldFdpZiwgSWNlVGV4dFByaW1hcnksIG9uQ29weSA9IHsgY29weSgiQlRDIE1haW5uZXQgV0lGIiwgc2VjcmV0cy5idGNNYWlubmV0V2lmKSB9KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKHNlY3JldHMuYnRjVGVzdG5ldFdpZi5pc05vdEJsYW5rKCkpIHsKICAgICAgICAgICAgICAgICAgICBTZWNyZXRGaWVsZENhcmQoIkJUQyBURVNUTkVUIFdJRiIsIHNlY3JldHMuYnRjVGVzdG5ldFdpZiwgSWNlVGV4dFNlY29uZGFyeSwgb25Db3B5ID0geyBjb3B5KCJCVEMgVGVzdG5ldCBXSUYiLCBzZWNyZXRzLmJ0Y1Rlc3RuZXRXaWYpIH0pCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAoc2VjcmV0cy5wcVNlY3JldERpZ2VzdC5pc05vdEJsYW5rKCkpIHsKICAgICAgICAgICAgICAgICAgICBTZWNyZXRGaWVsZENhcmQoIlBPU1QtUVVBTlRVTSBBTkNIT1IiLCBzZWNyZXRzLnBxU2VjcmV0RGlnZXN0LCBQbGFzbWFWaW9sZXQsIG9uQ29weSA9IHsgY29weSgiUFEgQW5jaG9yIiwgc2VjcmV0cy5wcVNlY3JldERpZ2VzdCkgfSkKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBIb3Jpem9udGFsRGl2aWRlcihjb2xvciA9IEN5YmVyQm9yZGVyKQoKICAgICAgICAgICAgICAgIE91dGxpbmVkVGV4dEZpZWxkKAogICAgICAgICAgICAgICAgICAgIHZhbHVlID0gYmFja3VwUGFzc3dvcmQsCiAgICAgICAgICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsgYmFja3VwUGFzc3dvcmQgPSBpdCB9LAogICAgICAgICAgICAgICAgICAgIGxhYmVsID0geyBUZXh0KCJCYWNrdXAgZW5jcnlwdGlvbiBwYXNzd29yZCAobWluIDYgY2hhcnMpIikgfSwKICAgICAgICAgICAgICAgICAgICB2aXN1YWxUcmFuc2Zvcm1hdGlvbiA9IFBhc3N3b3JkVmlzdWFsVHJhbnNmb3JtYXRpb24oKSwKICAgICAgICAgICAgICAgICAgICBzaW5nbGVMaW5lID0gdHJ1ZSwKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAgICAgICAgICAgICAudGVzdFRhZygid2FsbGV0X2JhY2t1cF9wYXNzd29yZF9pbnB1dCIpLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgQnV0dG9uKAogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IG9uRXhwb3J0RW5jcnlwdGVkQmFja3VwKGJhY2t1cFBhc3N3b3JkKSB9LAogICAgICAgICAgICAgICAgICAgIGVuYWJsZWQgPSBiYWNrdXBQYXNzd29yZC5sZW5ndGggPj0gNiwKICAgICAgICAgICAgICAgICAgICBjb2xvcnMgPSBCdXR0b25EZWZhdWx0cy5idXR0b25Db2xvcnMoY29udGFpbmVyQ29sb3IgPSBRdWFudHVtRW1lcmFsZCwgY29udGVudENvbG9yID0gVm9pZE9ic2lkaWFuKSwKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAgICAgICAgICAgICAudGVzdFRhZygid2FsbGV0X2V4cG9ydF9lbmNyeXB0ZWRfYnV0dG9uIiksCiAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICBJY29uKEljb25zLkZpbGxlZC5Eb3dubG9hZCwgY29udGVudERlc2NyaXB0aW9uID0gbnVsbCwgbW9kaWZpZXIgPSBNb2RpZmllci5zaXplKDE4LmRwKSkKICAgICAgICAgICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIud2lkdGgoNi5kcCkpCiAgICAgICAgICAgICAgICAgICAgVGV4dCgiRXhwb3J0IEVuY3J5cHRlZCBCYWNrdXAgKC5qc29uKSIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9LAogICAgICAgIGNvbmZpcm1CdXR0b24gPSB7CiAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IG9uRGlzbWlzcykgewogICAgICAgICAgICAgICAgVGV4dCgiQ2xvc2UiLCBjb2xvciA9IEVsZWN0cmljQ3lhbikKICAgICAgICAgICAgfQogICAgICAgIH0sCiAgICApCn0KCkBDb21wb3NhYmxlCmZ1biBJbXBvcnRFbmNyeXB0ZWRCYWNrdXBQYXNzd29yZERpYWxvZygKICAgIG9uQ29uZmlybTogKHBhc3N3b3JkOiBTdHJpbmcpIC0+IFVuaXQsCiAgICBvbkRpc21pc3M6ICgpIC0+IFVuaXQsCikgewogICAgdmFyIHBhc3N3b3JkIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoIiIpIH0KICAgIEFsZXJ0RGlhbG9nKAogICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSBvbkRpc21pc3MsCiAgICAgICAgY29udGFpbmVyQ29sb3IgPSBRdWFudHVtU2xhdGUsCiAgICAgICAgdGl0bGVDb250ZW50Q29sb3IgPSBRdWFudHVtRW1lcmFsZCwKICAgICAgICB0aXRsZSA9IHsgVGV4dCgiRGVjcnlwdCBXYWxsZXQgQmFja3VwIikgfSwKICAgICAgICB0ZXh0ID0gewogICAgICAgICAgICBDb2x1bW4odmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApKSB7CiAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgICJFbnRlciB0aGUgcGFzc3dvcmQgdXNlZCB3aGVuIGV4cG9ydGluZyB0aGlzIEFFUy0yNTYtR0NNIHdhbGxldCBiYWNrdXAgZmlsZS4iLAogICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0sCiAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBJY2VUZXh0U2Vjb25kYXJ5LAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgT3V0bGluZWRUZXh0RmllbGQoCiAgICAgICAgICAgICAgICAgICAgdmFsdWUgPSBwYXNzd29yZCwKICAgICAgICAgICAgICAgICAgICBvblZhbHVlQ2hhbmdlID0geyBwYXNzd29yZCA9IGl0IH0sCiAgICAgICAgICAgICAgICAgICAgbGFiZWwgPSB7IFRleHQoIkJhY2t1cCBQYXNzd29yZCIpIH0sCiAgICAgICAgICAgICAgICAgICAgdmlzdWFsVHJhbnNmb3JtYXRpb24gPSBQYXNzd29yZFZpc3VhbFRyYW5zZm9ybWF0aW9uKCksCiAgICAgICAgICAgICAgICAgICAgc2luZ2xlTGluZSA9IHRydWUsCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAgICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgICAgICAgICAgICAgLnRlc3RUYWcoIndhbGxldF9pbXBvcnRfcGFzc3dvcmRfaW5wdXQiKSwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0sCiAgICAgICAgY29uZmlybUJ1dHRvbiA9IHsKICAgICAgICAgICAgQnV0dG9uKAogICAgICAgICAgICAgICAgb25DbGljayA9IHsgb25Db25maXJtKHBhc3N3b3JkKSB9LAogICAgICAgICAgICAgICAgZW5hYmxlZCA9IHBhc3N3b3JkLmlzTm90RW1wdHkoKSwKICAgICAgICAgICAgICAgIGNvbG9ycyA9IEJ1dHRvbkRlZmF1bHRzLmJ1dHRvbkNvbG9ycyhjb250YWluZXJDb2xvciA9IFF1YW50dW1FbWVyYWxkLCBjb250ZW50Q29sb3IgPSBWb2lkT2JzaWRpYW4pLAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci50ZXN0VGFnKCJ3YWxsZXRfaW1wb3J0X2RlY3J5cHRfY29uZmlybSIpLAogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIFRleHQoIkRlY3J5cHQgJiBJbXBvcnQiKQogICAgICAgICAgICB9CiAgICAgICAgfSwKICAgICAgICBkaXNtaXNzQnV0dG9uID0gewogICAgICAgICAgICBUZXh0QnV0dG9uKG9uQ2xpY2sgPSBvbkRpc21pc3MpIHsKICAgICAgICAgICAgICAgIFRleHQoIkNhbmNlbCIsIGNvbG9yID0gSWNlVGV4dE11dGVkKQogICAgICAgICAgICB9CiAgICAgICAgfSwKICAgICkKfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gU2VjcmV0RmllbGRDYXJkKAogICAgbGFiZWw6IFN0cmluZywKICAgIHZhbHVlOiBTdHJpbmcsCiAgICBhY2NlbnQ6IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3IsCiAgICBvbkNvcHk6ICgpIC0+IFVuaXQsCikgewogICAgU3VyZmFjZSgKICAgICAgICBjb2xvciA9IEN5YmVyUGFuZWwsCiAgICAgICAgc2hhcGUgPSBNYXRlcmlhbFRoZW1lLnNoYXBlcy5zbWFsbCwKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAuYm9yZGVyKDEuZHAsIGFjY2VudC5jb3B5KGFscGhhID0gMC40NWYpLCBNYXRlcmlhbFRoZW1lLnNoYXBlcy5zbWFsbCksCiAgICApIHsKICAgICAgICBSb3coCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZyhzdGFydCA9IDEwLmRwLCBlbmQgPSAyLmRwLCB0b3AgPSA2LmRwLCBib3R0b20gPSA2LmRwKSwKICAgICAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSwKICAgICAgICApIHsKICAgICAgICAgICAgQ29sdW1uKG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKSkgewogICAgICAgICAgICAgICAgVGV4dChsYWJlbCwgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkubGFiZWxTbWFsbCwgY29sb3IgPSBhY2NlbnQpCiAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgIHZhbHVlLAogICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsU21hbGwuY29weShmb250RmFtaWx5ID0gRm9udEZhbWlseS5Nb25vc3BhY2UpLAogICAgICAgICAgICAgICAgICAgIGNvbG9yID0gSWNlVGV4dFByaW1hcnksCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgSWNvbkJ1dHRvbihvbkNsaWNrID0gb25Db3B5KSB7CiAgICAgICAgICAgICAgICBJY29uKEljb25zLkZpbGxlZC5Db250ZW50Q29weSwgY29udGVudERlc2NyaXB0aW9uID0gIkNvcHkgJGxhYmVsIiwgdGludCA9IGFjY2VudCwgbW9kaWZpZXIgPSBNb2RpZmllci5zaXplKDE2LmRwKSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQo=
+package com.example.ui.components
+
+import android.content.ClipData
+import android.content.ClipboardManager
+import android.content.Context
+import androidx.compose.foundation.border
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.ContentCopy
+import androidx.compose.material.icons.filled.Download
+import androidx.compose.material.icons.filled.Key
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.input.PasswordVisualTransformation
+import androidx.compose.ui.unit.dp
+import com.example.ui.theme.CyberBorder
+import com.example.ui.theme.CyberPanel
+import com.example.ui.theme.ElectricCyan
+import com.example.ui.theme.IceTextMuted
+import com.example.ui.theme.IceTextPrimary
+import com.example.ui.theme.IceTextSecondary
+import com.example.ui.theme.PlasmaViolet
+import com.example.ui.theme.QuantumEmerald
+import com.example.ui.theme.QuantumSlate
+import com.example.ui.theme.VoidObsidian
+import com.example.wallet.WalletSecretsDecrypted
+
+@Composable
+fun WalletSecretsBackupDialog(
+    secrets: WalletSecretsDecrypted,
+    onExportEncryptedBackup: (password: String) -> Unit,
+    onDismiss: () -> Unit,
+) {
+    val context = LocalContext.current
+    var backupPassword by remember { mutableStateOf("") }
+    val copy: (String, String) -> Unit = { label, value ->
+        val cb = context.getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager
+        cb?.setPrimaryClip(ClipData.newPlainText(label, value))
+    }
+
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        containerColor = QuantumSlate,
+        titleContentColor = ElectricCyan,
+        icon = {
+            Icon(Icons.Filled.Key, contentDescription = null, tint = ElectricCyan)
+        },
+        title = {
+            Text("Wallet Keys & Encrypted Backup", style = MaterialTheme.typography.titleLarge)
+        },
+        text = {
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                Text(
+                    "Never share these keys. Export an AES-256-GCM password-encrypted backup file for safe recovery.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = IceTextSecondary,
+                )
+                if (secrets.mnemonic.isNotBlank()) {
+                    SecretFieldCard("RECOVERY PHRASE", secrets.mnemonic, QuantumEmerald, onCopy = { copy("Seed Phrase", secrets.mnemonic) })
+                }
+                SecretFieldCard("EVM PRIVATE KEY (HEX)", secrets.evmPrivateKeyHex, ElectricCyan, onCopy = { copy("EVM Private Key", secrets.evmPrivateKeyHex) })
+                if (secrets.btcMainnetWif.isNotBlank()) {
+                    SecretFieldCard("BTC MAINNET WIF", secrets.btcMainnetWif, IceTextPrimary, onCopy = { copy("BTC Mainnet WIF", secrets.btcMainnetWif) })
+                }
+                if (secrets.btcTestnetWif.isNotBlank()) {
+                    SecretFieldCard("BTC TESTNET WIF", secrets.btcTestnetWif, IceTextSecondary, onCopy = { copy("BTC Testnet WIF", secrets.btcTestnetWif) })
+                }
+                if (secrets.pqSecretDigest.isNotBlank()) {
+                    SecretFieldCard("POST-QUANTUM ANCHOR", secrets.pqSecretDigest, PlasmaViolet, onCopy = { copy("PQ Anchor", secrets.pqSecretDigest) })
+                }
+
+                HorizontalDivider(color = CyberBorder)
+
+                OutlinedTextField(
+                    value = backupPassword,
+                    onValueChange = { backupPassword = it },
+                    label = { Text("Backup encryption password (min 6 chars)") },
+                    visualTransformation = PasswordVisualTransformation(),
+                    singleLine = true,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("wallet_backup_password_input"),
+                )
+                Button(
+                    onClick = { onExportEncryptedBackup(backupPassword) },
+                    enabled = backupPassword.length >= 6,
+                    colors = ButtonDefaults.buttonColors(containerColor = QuantumEmerald, contentColor = VoidObsidian),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("wallet_export_encrypted_button"),
+                ) {
+                    Icon(Icons.Filled.Download, contentDescription = null, modifier = Modifier.size(18.dp))
+                    Spacer(Modifier.width(6.dp))
+                    Text("Export Encrypted Backup (.json)")
+                }
+            }
+        },
+        confirmButton = {
+            TextButton(onClick = onDismiss) {
+                Text("Close", color = ElectricCyan)
+            }
+        },
+    )
+}
+
+@Composable
+fun ImportEncryptedBackupPasswordDialog(
+    onConfirm: (password: String) -> Unit,
+    onDismiss: () -> Unit,
+) {
+    var password by remember { mutableStateOf("") }
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        containerColor = QuantumSlate,
+        titleContentColor = QuantumEmerald,
+        title = { Text("Decrypt Wallet Backup") },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Text(
+                    "Enter the password used when exporting this AES-256-GCM wallet backup file.",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = IceTextSecondary,
+                )
+                OutlinedTextField(
+                    value = password,
+                    onValueChange = { password = it },
+                    label = { Text("Backup Password") },
+                    visualTransformation = PasswordVisualTransformation(),
+                    singleLine = true,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("wallet_import_password_input"),
+                )
+            }
+        },
+        confirmButton = {
+            Button(
+                onClick = { onConfirm(password) },
+                enabled = password.isNotEmpty(),
+                colors = ButtonDefaults.buttonColors(containerColor = QuantumEmerald, contentColor = VoidObsidian),
+                modifier = Modifier.testTag("wallet_import_decrypt_confirm"),
+            ) {
+                Text("Decrypt & Import")
+            }
+        },
+        dismissButton = {
+            TextButton(onClick = onDismiss) {
+                Text("Cancel", color = IceTextMuted)
+            }
+        },
+    )
+}
+
+@Composable
+private fun SecretFieldCard(
+    label: String,
+    value: String,
+    accent: androidx.compose.ui.graphics.Color,
+    onCopy: () -> Unit,
+) {
+    Surface(
+        color = CyberPanel,
+        shape = MaterialTheme.shapes.small,
+        modifier = Modifier
+            .fillMaxWidth()
+            .border(1.dp, accent.copy(alpha = 0.45f), MaterialTheme.shapes.small),
+    ) {
+        Row(
+            modifier = Modifier.padding(start = 10.dp, end = 2.dp, top = 6.dp, bottom = 6.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Column(modifier = Modifier.weight(1f)) {
+                Text(label, style = MaterialTheme.typography.labelSmall, color = accent)
+                Text(
+                    value,
+                    style = MaterialTheme.typography.labelSmall.copy(fontFamily = FontFamily.Monospace),
+                    color = IceTextPrimary,
+                )
+            }
+            IconButton(onClick = onCopy) {
+                Icon(Icons.Filled.ContentCopy, contentDescription = "Copy $label", tint = accent, modifier = Modifier.size(16.dp))
+            }
+        }
+    }
+}

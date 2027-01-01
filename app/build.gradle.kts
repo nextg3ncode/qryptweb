@@ -1,1 +1,220 @@
-aW1wb3J0IGNvbS5nb29nbGUuZ21zLmdvb2dsZXNlcnZpY2VzLkdvb2dsZVNlcnZpY2VzUGx1Z2luLk1pc3NpbmdHb29nbGVTZXJ2aWNlc1N0cmF0ZWd5CmltcG9ydCBqYXZhLmlvLkJ1ZmZlcmVkT3V0cHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEuaW8uRmlsZU91dHB1dFN0cmVhbQppbXBvcnQgamF2YS51dGlsLnppcC5aaXBFbnRyeQppbXBvcnQgamF2YS51dGlsLnppcC5aaXBPdXRwdXRTdHJlYW0KaW1wb3J0IG9yZy5ncmFkbGUuYXBpLkRlZmF1bHRUYXNrCmltcG9ydCBvcmcuZ3JhZGxlLmFwaS5maWxlLkNvbmZpZ3VyYWJsZUZpbGVDb2xsZWN0aW9uCmltcG9ydCBvcmcuZ3JhZGxlLmFwaS5maWxlLkRpcmVjdG9yeVByb3BlcnR5CmltcG9ydCBvcmcuZ3JhZGxlLmFwaS5wcm92aWRlci5Qcm9wZXJ0eQppbXBvcnQgb3JnLmdyYWRsZS5hcGkudGFza3MuSW5wdXQKaW1wb3J0IG9yZy5ncmFkbGUuYXBpLnRhc2tzLklucHV0RmlsZXMKaW1wb3J0IG9yZy5ncmFkbGUuYXBpLnRhc2tzLk91dHB1dERpcmVjdG9yeQppbXBvcnQgb3JnLmdyYWRsZS5hcGkudGFza3MuUGF0aFNlbnNpdGl2ZQppbXBvcnQgb3JnLmdyYWRsZS5hcGkudGFza3MuUGF0aFNlbnNpdGl2aXR5CmltcG9ydCBvcmcuZ3JhZGxlLmFwaS50YXNrcy5UYXNrQWN0aW9uCgpwbHVnaW5zIHsKICBhbGlhcyhsaWJzLnBsdWdpbnMuYW5kcm9pZC5hcHBsaWNhdGlvbikKICBhbGlhcyhsaWJzLnBsdWdpbnMua290bGluLmNvbXBvc2UpCiAgYWxpYXMobGlicy5wbHVnaW5zLmdvb2dsZS5kZXZ0b29scy5rc3ApCiAgYWxpYXMobGlicy5wbHVnaW5zLnNlY3JldHMpCiAgYWxpYXMobGlicy5wbHVnaW5zLmdvb2dsZS5zZXJ2aWNlcykKfQoKYW5kcm9pZCB7CiAgbmFtZXNwYWNlID0gImNvbS5leGFtcGxlIgogIGNvbXBpbGVTZGsgeyB2ZXJzaW9uID0gcmVsZWFzZSgzNykgeyBtaW5vckFwaUxldmVsID0gMCB9IH0KCiAgZGVmYXVsdENvbmZpZyB7CiAgICBhcHBsaWNhdGlvbklkID0gImNvbS5haXN0dWRpby5xcnlwdHdlYi54a21xenAiCiAgICBtaW5TZGsgPSAyNAogICAgdGFyZ2V0U2RrID0gMzcKICAgIHZlcnNpb25Db2RlID0gMQogICAgdmVyc2lvbk5hbWUgPSAiMS4wIgoKICAgIHRlc3RJbnN0cnVtZW50YXRpb25SdW5uZXIgPSAiYW5kcm9pZHgudGVzdC5ydW5uZXIuQW5kcm9pZEpVbml0UnVubmVyIgogIH0KCiAgLy8gRG8gbm90IHJlbW92ZSBvciBtb2RpZnkgdGhlc2Ugc2lnbmluZ0NvbmZpZ3MuIFRoZXkgYXJlIG5lY2Vzc2FyeSBmb3IgYnVpbGRpbmcsIGluc3RhbGxpbmcsCiAgLy8gYW5kIHVwZGF0aW5nIEFuZHJvaWQgYXBwcyBpbiBBSSBTdHVkaW8uCiAgc2lnbmluZ0NvbmZpZ3MgewogICAgY3JlYXRlKCJyZWxlYXNlIikgewogICAgICB2YWwga2V5c3RvcmVQYXRoID0gU3lzdGVtLmdldGVudigiS0VZU1RPUkVfUEFUSCIpID86ICIke3Jvb3REaXJ9L215LXVwbG9hZC1rZXkuamtzIgogICAgICBzdG9yZUZpbGUgPSBmaWxlKGtleXN0b3JlUGF0aCkKICAgICAgc3RvcmVQYXNzd29yZCA9IFN5c3RlbS5nZXRlbnYoIlNUT1JFX1BBU1NXT1JEIikKICAgICAga2V5QWxpYXMgPSAidXBsb2FkIgogICAgICBrZXlQYXNzd29yZCA9IFN5c3RlbS5nZXRlbnYoIktFWV9QQVNTV09SRCIpCiAgICB9CiAgICBjcmVhdGUoImRlYnVnQ29uZmlnIikgewogICAgICBzdG9yZUZpbGUgPSBmaWxlKCIke3Jvb3REaXJ9L2RlYnVnLmtleXN0b3JlIikKICAgICAgc3RvcmVQYXNzd29yZCA9ICJhbmRyb2lkIgogICAgICBrZXlBbGlhcyA9ICJhbmRyb2lkZGVidWdrZXkiCiAgICAgIGtleVBhc3N3b3JkID0gImFuZHJvaWQiCiAgICB9CiAgfQoKICBidWlsZFR5cGVzIHsKICAgIHJlbGVhc2UgewogICAgICBpc0NydW5jaFBuZ3MgPSBmYWxzZQogICAgICBpc01pbmlmeUVuYWJsZWQgPSBmYWxzZQogICAgICBwcm9ndWFyZEZpbGVzKGdldERlZmF1bHRQcm9ndWFyZEZpbGUoInByb2d1YXJkLWFuZHJvaWQtb3B0aW1pemUudHh0IiksICJwcm9ndWFyZC1ydWxlcy5wcm8iKQogICAgICAvLyBEbyBub3QgcmVtb3ZlIG9yIG1vZGlmeSB0aGlzIHNpZ25pbmdDb25maWcgYXNzaWdubWVudC4gSXQgaXMgbmVjZXNzYXJ5IGZvciBBbmRyb2lkIGFwcHMgaW4KICAgICAgLy8gQUkgU3R1ZGlvLgogICAgICBzaWduaW5nQ29uZmlnID0gc2lnbmluZ0NvbmZpZ3MuZ2V0QnlOYW1lKCJyZWxlYXNlIikKICAgIH0KICAgIGRlYnVnIHsKICAgICAgLy8gRG8gbm90IHJlbW92ZSBvciBtb2RpZnkgdGhpcyBzaWduaW5nQ29uZmlnIGFzc2lnbm1lbnQuIEl0IGlzIG5lY2Vzc2FyeSBmb3IgQW5kcm9pZCBhcHBzIGluCiAgICAgIC8vIEFJIFN0dWRpby4KICAgICAgc2lnbmluZ0NvbmZpZyA9IHNpZ25pbmdDb25maWdzLmdldEJ5TmFtZSgiZGVidWdDb25maWciKQogICAgfQogIH0KICBjb21waWxlT3B0aW9ucyB7CiAgICBzb3VyY2VDb21wYXRpYmlsaXR5ID0gSmF2YVZlcnNpb24uVkVSU0lPTl8xMQogICAgdGFyZ2V0Q29tcGF0aWJpbGl0eSA9IEphdmFWZXJzaW9uLlZFUlNJT05fMTEKICB9CiAgYnVpbGRGZWF0dXJlcyB7CiAgICBjb21wb3NlID0gdHJ1ZQogICAgYnVpbGRDb25maWcgPSB0cnVlCiAgfQogIHRlc3RPcHRpb25zIHsgdW5pdFRlc3RzIHsgaXNJbmNsdWRlQW5kcm9pZFJlc291cmNlcyA9IHRydWUgfSB9CiAgZGVwZW5kZW5jaWVzSW5mbyB7CiAgICBpbmNsdWRlSW5BcGsgPSBmYWxzZQogICAgaW5jbHVkZUluQnVuZGxlID0gdHJ1ZQogIH0KfQoKLy8gQ29uZmlndXJlIHRoZSBTZWNyZXRzIEdyYWRsZSBQbHVnaW4gdG8gdXNlIC5lbnYgYW5kIC5lbnYuZXhhbXBsZSBmaWxlcwovLyB0byBtYXRjaCB0aGUgY29udmVudGlvbiB1c2VkIGluIFdlYiBwcm9qZWN0cy4Kc2VjcmV0cyB7CiAgcHJvcGVydGllc0ZpbGVOYW1lID0gIi5lbnYiCiAgZGVmYXVsdFByb3BlcnRpZXNGaWxlTmFtZSA9ICIuZW52LmV4YW1wbGUiCiAgaWdub3JlTGlzdC5hZGQoIkZJUkVCQVNFX0FQUENIRUNLX0RFQlVHX1RPS0VOIikKfQoKZ29vZ2xlU2VydmljZXMgeyBtaXNzaW5nR29vZ2xlU2VydmljZXNTdHJhdGVneSA9IE1pc3NpbmdHb29nbGVTZXJ2aWNlc1N0cmF0ZWd5LldBUk4gfQoKYWJzdHJhY3QgY2xhc3MgR2VuZXJhdGVLb3RsaW5Qcm9qZWN0WmlwVGFzayA6IERlZmF1bHRUYXNrKCkgewogIEBnZXQ6SW5wdXRGaWxlcwogIEBnZXQ6UGF0aFNlbnNpdGl2ZShQYXRoU2Vuc2l0aXZpdHkuUkVMQVRJVkUpCiAgYWJzdHJhY3QgdmFsIHNvdXJjZUZpbGVzOiBDb25maWd1cmFibGVGaWxlQ29sbGVjdGlvbgoKICBAZ2V0OklucHV0CiAgYWJzdHJhY3QgdmFsIHJvb3REaXJQYXRoOiBQcm9wZXJ0eTxTdHJpbmc+CgogIEBnZXQ6T3V0cHV0RGlyZWN0b3J5CiAgYWJzdHJhY3QgdmFsIG91dHB1dERpcjogRGlyZWN0b3J5UHJvcGVydHkKCiAgQFRhc2tBY3Rpb24KICBmdW4gZ2VuZXJhdGVaaXAoKSB7CiAgICB2YWwgb3V0RGlyID0gb3V0cHV0RGlyLmdldCgpLmFzRmlsZQogICAgb3V0RGlyLm1rZGlycygpCiAgICB2YWwgemlwRmlsZSA9IG91dERpci5yZXNvbHZlKCJxcnlwdHdlYi1rb3RsaW4tcHJvamVjdC56aXAiKQogICAgdmFsIHJvb3RGaWxlID0gRmlsZShyb290RGlyUGF0aC5nZXQoKSkKICAgIFppcE91dHB1dFN0cmVhbShCdWZmZXJlZE91dHB1dFN0cmVhbShGaWxlT3V0cHV0U3RyZWFtKHppcEZpbGUpKSkudXNlIHsgem9zIC0+CiAgICAgIHNvdXJjZUZpbGVzLmZpbGVzCiAgICAgICAgLmZpbHRlciB7IGl0LmlzRmlsZSB9CiAgICAgICAgLnNvcnRlZEJ5IHsgaXQuYWJzb2x1dGVQYXRoIH0KICAgICAgICAuZm9yRWFjaCB7IGZpbGUgLT4KICAgICAgICAgIHZhbCByZWxQYXRoID0gcm9vdEZpbGUudG9QYXRoKCkucmVsYXRpdml6ZShmaWxlLnRvUGF0aCgpKS50b1N0cmluZygpLnJlcGxhY2UoJ1xcJywgJy8nKQogICAgICAgICAgem9zLnB1dE5leHRFbnRyeShaaXBFbnRyeShyZWxQYXRoKSkKICAgICAgICAgIGZpbGUuaW5wdXRTdHJlYW0oKS51c2UgeyBpbnB1dCAtPiBpbnB1dC5jb3B5VG8oem9zKSB9CiAgICAgICAgICB6b3MuY2xvc2VFbnRyeSgpCiAgICAgICAgfQogICAgfQogIH0KfQoKdmFsIHJvb3REaXJGaWxlID0gbGF5b3V0LnByb2plY3REaXJlY3RvcnkuZGlyKCIuLiIpLmFzRmlsZQp2YWwga290bGluUHJvamVjdFRyZWUgPSBmaWxlVHJlZShyb290RGlyRmlsZSkgewogIGluY2x1ZGUoCiAgICAiYnVpbGQuZ3JhZGxlLmt0cyIsCiAgICAic2V0dGluZ3MuZ3JhZGxlLmt0cyIsCiAgICAiZ3JhZGxlL2xpYnMudmVyc2lvbnMudG9tbCIsCiAgICAiZ3JhZGxlLnByb3BlcnRpZXMiLAogICAgImFwcC9idWlsZC5ncmFkbGUua3RzIiwKICAgICJhcHAvcHJvZ3VhcmQtcnVsZXMucHJvIiwKICAgICJhcHAvc3JjL21haW4vQW5kcm9pZE1hbmlmZXN0LnhtbCIsCiAgICAiYXBwL3NyYy9tYWluL2phdmEvKiovKi5rdCIsCiAgICAiYXBwL3NyYy9tYWluL3Jlcy92YWx1ZXMvKi54bWwiLAogICAgImFwcC9zcmMvbWFpbi9yZXMveG1sLyoueG1sIiwKICAgICJhcHAvc3JjL3Rlc3QvamF2YS8qKi8qLmt0IiwKICApCiAgZXhjbHVkZSgiKiovYnVpbGQvKioiLCAiKiovLmdyYWRsZS8qKiIsICIqKi9nb29nbGUtc2VydmljZXMuanNvbiIsICIqKi8uZW52IikKfQoKdmFsIHBhY2thZ2VLb3RsaW5Qcm9qZWN0WmlwIGJ5IHRhc2tzLnJlZ2lzdGVyaW5nKEdlbmVyYXRlS290bGluUHJvamVjdFppcFRhc2s6OmNsYXNzKSB7CiAgc291cmNlRmlsZXMuZnJvbShrb3RsaW5Qcm9qZWN0VHJlZSkKICByb290RGlyUGF0aC5zZXQocm9vdERpckZpbGUuYWJzb2x1dGVQYXRoKQogIG91dHB1dERpci5zZXQobGF5b3V0LmJ1aWxkRGlyZWN0b3J5LmRpcigiZ2VuZXJhdGVkL2tvdGxpblByb2plY3RBc3NldHMiKSkKfQoKYW5kcm9pZENvbXBvbmVudHMgewogIG9uVmFyaWFudHMgeyB2YXJpYW50IC0+CiAgICB2YXJpYW50LnNvdXJjZXMuYXNzZXRzPy5hZGRHZW5lcmF0ZWRTb3VyY2VEaXJlY3RvcnkoCiAgICAgIHBhY2thZ2VLb3RsaW5Qcm9qZWN0WmlwLAogICAgKSB7IHRhc2sgLT4gdGFzay5vdXRwdXREaXIgfQogIH0KfQoKLy8gU29tZSB1bnVzZWQgZGVwZW5kZW5jaWVzIGFyZSBjb21tZW50ZWQgb3V0IGJlbG93IGluc3RlYWQgb2YgYmVpbmcgcmVtb3ZlZC4KLy8gVGhpcyBtYWtlcyBpdCBlYXN5IHRvIGFkZCB0aGVtIGJhY2sgaW4gdGhlIGZ1dHVyZSBpZiBuZWVkZWQuCmRlcGVuZGVuY2llcyB7CiAgaW1wbGVtZW50YXRpb24ocGxhdGZvcm0obGlicy5hbmRyb2lkeC5jb21wb3NlLmJvbSkpCiAgaW1wbGVtZW50YXRpb24ocGxhdGZvcm0obGlicy5maXJlYmFzZS5ib20pKQogIC8vIGltcGxlbWVudGF0aW9uKGxpYnMuYWNjb21wYW5pc3QucGVybWlzc2lvbnMpCiAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5hY3Rpdml0eS5jb21wb3NlKQogIC8vIGltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguY2FtZXJhLmNhbWVyYTIpCiAgLy8gaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5jYW1lcmEuY29yZSkKICAvLyBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmNhbWVyYS5saWZlY3ljbGUpCiAgLy8gaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5jYW1lcmEudmlldykKICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMuY29yZSkKICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMuZXh0ZW5kZWQpCiAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMykKICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmNvbXBvc2UudWkpCiAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzKQogIGltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguY29tcG9zZS51aS50b29saW5nLnByZXZpZXcpCiAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5jb3JlLmt0eCkKICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmRhdGFzdG9yZS5wcmVmZXJlbmNlcykKICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmxpZmVjeWNsZS5ydW50aW1lLmNvbXBvc2UpCiAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5saWZlY3ljbGUucnVudGltZS5rdHgpCiAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5saWZlY3ljbGUudmlld21vZGVsLmNvbXBvc2UpCiAgLy8gaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5uYXZpZ2F0aW9uLmNvbXBvc2UpCiAgLy8gaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5yb29tLmt0eCkKICAvLyBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LnJvb20ucnVudGltZSkKICBpbXBsZW1lbnRhdGlvbihsaWJzLmNvaWwuY29tcG9zZSkKICAvLyBpbXBsZW1lbnRhdGlvbihsaWJzLmNvbnZlcnRlci5tb3NoaSkKICAvLyBpbXBsZW1lbnRhdGlvbihsaWJzLmZpcmViYXNlLmFpKQogIGltcGxlbWVudGF0aW9uKGxpYnMuZmlyZWJhc2UuZmlyZXN0b3JlKQogIGltcGxlbWVudGF0aW9uKGxpYnMuZmlyZWJhc2UuYXV0aCkKICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmNyZWRlbnRpYWxzKQogIGltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguY3JlZGVudGlhbHMucGxheS5zZXJ2aWNlcykKICBpbXBsZW1lbnRhdGlvbihsaWJzLmdvb2dsZWlkKQogIC8vIGltcGxlbWVudGF0aW9uKGxpYnMuZmlyZWJhc2UuYXBwY2hlY2sucmVjYXB0Y2hhKQogIC8vIGltcGxlbWVudGF0aW9uKGxpYnMuZmlyZWJhc2UuYXBwY2hlY2suZGVidWcpCiAgaW1wbGVtZW50YXRpb24obGlicy5rb3RsaW54LmNvcm91dGluZXMuYW5kcm9pZCkKICBpbXBsZW1lbnRhdGlvbihsaWJzLmtvdGxpbnguY29yb3V0aW5lcy5jb3JlKQogIC8vIGltcGxlbWVudGF0aW9uKGxpYnMua290bGluLmJpcDM5KQogIC8vIGltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHgud2Via2l0KQogIC8vIGltcGxlbWVudGF0aW9uKGxpYnMubG9nZ2luZy5pbnRlcmNlcHRvcikKICAvLyBpbXBsZW1lbnRhdGlvbihsaWJzLm1vc2hpLmtvdGxpbikKICBpbXBsZW1lbnRhdGlvbihsaWJzLm9raHR0cCkKICAvLyBpbXBsZW1lbnRhdGlvbihsaWJzLnBsYXkuc2VydmljZXMubG9jYXRpb24pCiAgLy8gaW1wbGVtZW50YXRpb24obGlicy5yZXRyb2ZpdCkKICB0ZXN0SW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5jb21wb3NlLnVpLnRlc3QuanVuaXQ0KQogIHRlc3RJbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmNvcmUpCiAgdGVzdEltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguanVuaXQpCiAgdGVzdEltcGxlbWVudGF0aW9uKGxpYnMuanVuaXQpCiAgdGVzdEltcGxlbWVudGF0aW9uKGxpYnMua290bGlueC5jb3JvdXRpbmVzLnRlc3QpCiAgdGVzdEltcGxlbWVudGF0aW9uKGxpYnMucm9ib2xlY3RyaWMpCiAgYW5kcm9pZFRlc3RJbXBsZW1lbnRhdGlvbihwbGF0Zm9ybShsaWJzLmFuZHJvaWR4LmNvbXBvc2UuYm9tKSkKICBhbmRyb2lkVGVzdEltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguY29tcG9zZS51aS50ZXN0Lmp1bml0NCkKICBhbmRyb2lkVGVzdEltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguZXNwcmVzc28uY29yZSkKICBhbmRyb2lkVGVzdEltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguanVuaXQpCiAgYW5kcm9pZFRlc3RJbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LnJ1bm5lcikKICBkZWJ1Z0ltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguY29tcG9zZS51aS50ZXN0Lm1hbmlmZXN0KQogIGRlYnVnSW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5jb21wb3NlLnVpLnRvb2xpbmcpCiAgLy8gImtzcCIobGlicy5hbmRyb2lkeC5yb29tLmNvbXBpbGVyKQogIC8vICJrc3AiKGxpYnMubW9zaGkua290bGluLmNvZGVnZW4pCn0K
+import com.google.gms.googleservices.GoogleServicesPlugin.MissingGoogleServicesStrategy
+import java.io.BufferedOutputStream
+import java.io.File
+import java.io.FileOutputStream
+import java.util.zip.ZipEntry
+import java.util.zip.ZipOutputStream
+import org.gradle.api.DefaultTask
+import org.gradle.api.file.ConfigurableFileCollection
+import org.gradle.api.file.DirectoryProperty
+import org.gradle.api.provider.Property
+import org.gradle.api.tasks.Input
+import org.gradle.api.tasks.InputFiles
+import org.gradle.api.tasks.OutputDirectory
+import org.gradle.api.tasks.PathSensitive
+import org.gradle.api.tasks.PathSensitivity
+import org.gradle.api.tasks.TaskAction
+
+plugins {
+  alias(libs.plugins.android.application)
+  alias(libs.plugins.kotlin.compose)
+  alias(libs.plugins.google.devtools.ksp)
+  alias(libs.plugins.secrets)
+  alias(libs.plugins.google.services)
+}
+
+android {
+  namespace = "com.example"
+  compileSdk { version = release(36) { minorApiLevel = 0 } }
+
+  defaultConfig {
+    applicationId = "com.aistudio.qryptweb.xkmqzp"
+    minSdk = 24
+    targetSdk = 37
+    versionCode = 1
+    versionName = "1.0"
+
+    testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+  }
+
+  // Do not remove or modify these signingConfigs. They are necessary for building, installing,
+  // and updating Android apps in AI Studio.
+  signingConfigs {
+    create("release") {
+      val keystorePath = System.getenv("KEYSTORE_PATH") ?: "${rootDir}/my-upload-key.jks"
+      storeFile = file(keystorePath)
+      storePassword = System.getenv("STORE_PASSWORD")
+      keyAlias = "upload"
+      keyPassword = System.getenv("KEY_PASSWORD")
+    }
+    create("debugConfig") {
+      storeFile = file("${rootDir}/debug.keystore")
+      storePassword = "android"
+      keyAlias = "androiddebugkey"
+      keyPassword = "android"
+    }
+  }
+
+  buildTypes {
+    release {
+      isCrunchPngs = false
+      isMinifyEnabled = false
+      proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+      // Do not remove or modify this signingConfig assignment. It is necessary for Android apps in
+      // AI Studio.
+      signingConfig = signingConfigs.getByName("release")
+    }
+    debug {
+      // Do not remove or modify this signingConfig assignment. It is necessary for Android apps in
+      // AI Studio.
+      signingConfig = signingConfigs.getByName("debugConfig")
+    }
+  }
+  compileOptions {
+    sourceCompatibility = JavaVersion.VERSION_11
+    targetCompatibility = JavaVersion.VERSION_11
+  }
+  buildFeatures {
+    compose = true
+    buildConfig = true
+  }
+  testOptions { unitTests { isIncludeAndroidResources = true } }
+  dependenciesInfo {
+    includeInApk = false
+    includeInBundle = true
+  }
+}
+
+// Configure the Secrets Gradle Plugin to use .env and .env.example files
+// to match the convention used in Web projects.
+secrets {
+  propertiesFileName = ".env"
+  defaultPropertiesFileName = ".env.example"
+  ignoreList.add("FIREBASE_APPCHECK_DEBUG_TOKEN")
+}
+
+googleServices { missingGoogleServicesStrategy = MissingGoogleServicesStrategy.WARN }
+
+abstract class GenerateKotlinProjectZipTask : DefaultTask() {
+  @get:InputFiles
+  @get:PathSensitive(PathSensitivity.RELATIVE)
+  abstract val sourceFiles: ConfigurableFileCollection
+
+  @get:Input
+  abstract val rootDirPath: Property<String>
+
+  @get:OutputDirectory
+  abstract val outputDir: DirectoryProperty
+
+  @TaskAction
+  fun generateZip() {
+    val outDir = outputDir.get().asFile
+    outDir.mkdirs()
+    val zipFile = outDir.resolve("qryptweb-kotlin-project.zip")
+    val rootFile = File(rootDirPath.get())
+    ZipOutputStream(BufferedOutputStream(FileOutputStream(zipFile))).use { zos ->
+      sourceFiles.files
+        .filter { it.isFile }
+        .sortedBy { it.absolutePath }
+        .forEach { file ->
+          val relPath = rootFile.toPath().relativize(file.toPath()).toString().replace('\\', '/')
+          zos.putNextEntry(ZipEntry(relPath))
+          file.inputStream().use { input -> input.copyTo(zos) }
+          zos.closeEntry()
+        }
+    }
+  }
+}
+
+val rootDirFile = layout.projectDirectory.dir("..").asFile
+val kotlinProjectTree = fileTree(rootDirFile) {
+  include(
+    "build.gradle.kts",
+    "settings.gradle.kts",
+    "gradle/libs.versions.toml",
+    "gradle.properties",
+    "app/build.gradle.kts",
+    "app/proguard-rules.pro",
+    "app/src/main/AndroidManifest.xml",
+    "app/src/main/java/**/*.kt",
+    "app/src/main/res/values/*.xml",
+    "app/src/main/res/xml/*.xml",
+    "app/src/test/java/**/*.kt",
+  )
+  exclude("**/build/**", "**/.gradle/**", "**/google-services.json", "**/.env")
+}
+
+val packageKotlinProjectZip by tasks.registering(GenerateKotlinProjectZipTask::class) {
+  sourceFiles.from(kotlinProjectTree)
+  rootDirPath.set(rootDirFile.absolutePath)
+  outputDir.set(layout.buildDirectory.dir("generated/kotlinProjectAssets"))
+}
+
+androidComponents {
+  onVariants { variant ->
+    variant.sources.assets?.addGeneratedSourceDirectory(
+      packageKotlinProjectZip,
+    ) { task -> task.outputDir }
+  }
+}
+
+// Some unused dependencies are commented out below instead of being removed.
+// This makes it easy to add them back in the future if needed.
+dependencies {
+  implementation(platform(libs.androidx.compose.bom))
+  implementation(platform(libs.firebase.bom))
+  // implementation(libs.accompanist.permissions)
+  implementation(libs.androidx.activity.compose)
+  // implementation(libs.androidx.camera.camera2)
+  // implementation(libs.androidx.camera.core)
+  // implementation(libs.androidx.camera.lifecycle)
+  // implementation(libs.androidx.camera.view)
+  implementation(libs.androidx.compose.material.icons.core)
+  implementation(libs.androidx.compose.material.icons.extended)
+  implementation(libs.androidx.compose.material3)
+  implementation(libs.androidx.compose.ui)
+  implementation(libs.androidx.compose.ui.graphics)
+  implementation(libs.androidx.compose.ui.tooling.preview)
+  implementation(libs.androidx.core.ktx)
+  implementation(libs.androidx.datastore.preferences)
+  implementation(libs.androidx.lifecycle.runtime.compose)
+  implementation(libs.androidx.lifecycle.runtime.ktx)
+  implementation(libs.androidx.lifecycle.viewmodel.compose)
+  // implementation(libs.androidx.navigation.compose)
+  // implementation(libs.androidx.room.ktx)
+  // implementation(libs.androidx.room.runtime)
+  implementation(libs.coil.compose)
+  // implementation(libs.converter.moshi)
+  // implementation(libs.firebase.ai)
+  implementation(libs.firebase.firestore)
+  implementation(libs.firebase.auth)
+  implementation(libs.androidx.credentials)
+  implementation(libs.androidx.credentials.play.services)
+  implementation(libs.googleid)
+  // implementation(libs.firebase.appcheck.recaptcha)
+  // implementation(libs.firebase.appcheck.debug)
+  implementation(libs.kotlinx.coroutines.android)
+  implementation(libs.kotlinx.coroutines.core)
+  // implementation(libs.kotlin.bip39)
+  // implementation(libs.androidx.webkit)
+  // implementation(libs.logging.interceptor)
+  // implementation(libs.moshi.kotlin)
+  implementation(libs.okhttp)
+  // implementation(libs.play.services.location)
+  // implementation(libs.retrofit)
+  testImplementation(libs.androidx.compose.ui.test.junit4)
+  testImplementation(libs.androidx.core)
+  testImplementation(libs.androidx.junit)
+  testImplementation(libs.junit)
+  testImplementation(libs.kotlinx.coroutines.test)
+  testImplementation(libs.robolectric)
+  androidTestImplementation(platform(libs.androidx.compose.bom))
+  androidTestImplementation(libs.androidx.compose.ui.test.junit4)
+  androidTestImplementation(libs.androidx.espresso.core)
+  androidTestImplementation(libs.androidx.junit)
+  androidTestImplementation(libs.androidx.runner)
+  debugImplementation(libs.androidx.compose.ui.test.manifest)
+  debugImplementation(libs.androidx.compose.ui.tooling)
+  // "ksp"(libs.androidx.room.compiler)
+  // "ksp"(libs.moshi.kotlin.codegen)
+}

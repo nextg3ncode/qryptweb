@@ -1,1 +1,154 @@
-cGFja2FnZSBjb20uZXhhbXBsZS5zZXJ2aWNlCgppbXBvcnQgYW5kcm9pZC5hcHAuTm90aWZpY2F0aW9uCmltcG9ydCBhbmRyb2lkLmFwcC5Ob3RpZmljYXRpb25DaGFubmVsCmltcG9ydCBhbmRyb2lkLmFwcC5Ob3RpZmljYXRpb25NYW5hZ2VyCmltcG9ydCBhbmRyb2lkLmFwcC5QZW5kaW5nSW50ZW50CmltcG9ydCBhbmRyb2lkLmFwcC5TZXJ2aWNlCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLlNlcnZpY2VJbmZvCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkLm9zLklCaW5kZXIKaW1wb3J0IGFuZHJvaWR4LmNvcmUuYXBwLk5vdGlmaWNhdGlvbkNvbXBhdAppbXBvcnQgY29tLmV4YW1wbGUuTWFpbkFjdGl2aXR5CmltcG9ydCBjb20uZXhhbXBsZS5SCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5NdXRhYmxlU3RhdGVGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5TdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmFzU3RhdGVGbG93CgovKioKICogRm9yZWdyb3VuZCBzZXJ2aWNlIChkYXRhU3luYykga2VlcGluZyBRcnlwdFdlYidzIHByaXZhY3kgc2Vzc2lvbiwgY29va2llIGlzb2xhdGlvbgogKiBjb250YWluZXJzLCBhbmQgZW5jcnlwdGVkIHN0YXRlIHJlc2lsaWVudCBhZ2FpbnN0IGFnZ3Jlc3NpdmUgQW5kcm9pZCBiYWNrZ3JvdW5kIGtpbGxzLgogKi8KY2xhc3MgUXVhbnR1bVNoaWVsZFNlcnZpY2UgOiBTZXJ2aWNlKCkgewoKICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZSgpIHsKICAgICAgICBzdXBlci5vbkNyZWF0ZSgpCiAgICAgICAgZW5zdXJlQ2hhbm5lbCh0aGlzKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvblN0YXJ0Q29tbWFuZChpbnRlbnQ6IEludGVudD8sIGZsYWdzOiBJbnQsIHN0YXJ0SWQ6IEludCk6IEludCB7CiAgICAgICAgd2hlbiAoaW50ZW50Py5hY3Rpb24pIHsKICAgICAgICAgICAgQUNUSU9OX1NUT1BfU0hJRUxEIC0+IHsKICAgICAgICAgICAgICAgIF9pc1J1bm5pbmcudmFsdWUgPSBmYWxzZQogICAgICAgICAgICAgICAgc3RvcEZvcmVncm91bmQoU1RPUF9GT1JFR1JPVU5EX1JFTU9WRSkKICAgICAgICAgICAgICAgIHN0b3BTZWxmKCkKICAgICAgICAgICAgICAgIHJldHVybiBTVEFSVF9OT1RfU1RJQ0tZCiAgICAgICAgICAgIH0KICAgICAgICAgICAgQUNUSU9OX05VS0VfQU5EX1NUT1AgLT4gewogICAgICAgICAgICAgICAgX251a2VSZXF1ZXN0ZWRGcm9tTm90aWZpY2F0aW9uLnZhbHVlID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKICAgICAgICAgICAgICAgIF9pc1J1bm5pbmcudmFsdWUgPSBmYWxzZQogICAgICAgICAgICAgICAgc3RvcEZvcmVncm91bmQoU1RPUF9GT1JFR1JPVU5EX1JFTU9WRSkKICAgICAgICAgICAgICAgIHN0b3BTZWxmKCkKICAgICAgICAgICAgICAgIHJldHVybiBTVEFSVF9OT1RfU1RJQ0tZCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHZhbCBub3RpZmljYXRpb24gPSBidWlsZE5vdGlmaWNhdGlvbigpCiAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLlEpIHsKICAgICAgICAgICAgc3RhcnRGb3JlZ3JvdW5kKAogICAgICAgICAgICAgICAgTk9USUZJQ0FUSU9OX0lELAogICAgICAgICAgICAgICAgbm90aWZpY2F0aW9uLAogICAgICAgICAgICAgICAgU2VydmljZUluZm8uRk9SRUdST1VORF9TRVJWSUNFX1RZUEVfREFUQV9TWU5DLAogICAgICAgICAgICApCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgc3RhcnRGb3JlZ3JvdW5kKE5PVElGSUNBVElPTl9JRCwgbm90aWZpY2F0aW9uKQogICAgICAgIH0KICAgICAgICBfaXNSdW5uaW5nLnZhbHVlID0gdHJ1ZQogICAgICAgIHJldHVybiBTVEFSVF9TVElDS1kKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25UYXNrUmVtb3ZlZChyb290SW50ZW50OiBJbnRlbnQ/KSB7CiAgICAgICAgLy8gS2VlcCBzZXNzaW9uIGFsaXZlIHNhZmVseSB3aXRob3V0IGNyYXNoaW5nIGlmIHVzZXIga2VlcHMgQmFja2dyb3VuZCBTaGllbGQgYXJtZWQKICAgICAgICBzdXBlci5vblRhc2tSZW1vdmVkKHJvb3RJbnRlbnQpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQmluZChpbnRlbnQ6IEludGVudD8pOiBJQmluZGVyPyA9IG51bGwKCiAgICBwcml2YXRlIGZ1biBidWlsZE5vdGlmaWNhdGlvbigpOiBOb3RpZmljYXRpb24gewogICAgICAgIHZhbCBvcGVuSW50ZW50ID0gSW50ZW50KHRoaXMsIE1haW5BY3Rpdml0eTo6Y2xhc3MuamF2YSkuYXBwbHkgewogICAgICAgICAgICBmbGFncyA9IEludGVudC5GTEFHX0FDVElWSVRZX1NJTkdMRV9UT1Agb3IgSW50ZW50LkZMQUdfQUNUSVZJVFlfQ0xFQVJfVE9QCiAgICAgICAgfQogICAgICAgIHZhbCBvcGVuUGVuZGluZyA9IFBlbmRpbmdJbnRlbnQuZ2V0QWN0aXZpdHkoCiAgICAgICAgICAgIHRoaXMsCiAgICAgICAgICAgIDEwMSwKICAgICAgICAgICAgb3BlbkludGVudCwKICAgICAgICAgICAgUGVuZGluZ0ludGVudC5GTEFHX1VQREFURV9DVVJSRU5UIG9yIFBlbmRpbmdJbnRlbnQuRkxBR19JTU1VVEFCTEUsCiAgICAgICAgKQoKICAgICAgICB2YWwgbnVrZUludGVudCA9IEludGVudCh0aGlzLCBRdWFudHVtU2hpZWxkU2VydmljZTo6Y2xhc3MuamF2YSkuYXBwbHkgewogICAgICAgICAgICBhY3Rpb24gPSBBQ1RJT05fTlVLRV9BTkRfU1RPUAogICAgICAgIH0KICAgICAgICB2YWwgbnVrZVBlbmRpbmcgPSBQZW5kaW5nSW50ZW50LmdldFNlcnZpY2UoCiAgICAgICAgICAgIHRoaXMsCiAgICAgICAgICAgIDEwMiwKICAgICAgICAgICAgbnVrZUludGVudCwKICAgICAgICAgICAgUGVuZGluZ0ludGVudC5GTEFHX1VQREFURV9DVVJSRU5UIG9yIFBlbmRpbmdJbnRlbnQuRkxBR19JTU1VVEFCTEUsCiAgICAgICAgKQoKICAgICAgICByZXR1cm4gTm90aWZpY2F0aW9uQ29tcGF0LkJ1aWxkZXIodGhpcywgQ0hBTk5FTF9JRCkKICAgICAgICAgICAgLnNldFNtYWxsSWNvbihSLmRyYXdhYmxlLmljX2xhdW5jaGVyX2ZvcmVncm91bmQpCiAgICAgICAgICAgIC5zZXRDb250ZW50VGl0bGUoZ2V0U3RyaW5nKFIuc3RyaW5nLnNoaWVsZF9ub3RpZmljYXRpb25fdGl0bGUpKQogICAgICAgICAgICAuc2V0Q29udGVudFRleHQoZ2V0U3RyaW5nKFIuc3RyaW5nLnNoaWVsZF9ub3RpZmljYXRpb25fYm9keSkpCiAgICAgICAgICAgIC5zZXRPbmdvaW5nKHRydWUpCiAgICAgICAgICAgIC5zZXRTaWxlbnQodHJ1ZSkKICAgICAgICAgICAgLnNldFByaW9yaXR5KE5vdGlmaWNhdGlvbkNvbXBhdC5QUklPUklUWV9MT1cpCiAgICAgICAgICAgIC5zZXRDYXRlZ29yeShOb3RpZmljYXRpb25Db21wYXQuQ0FURUdPUllfU0VSVklDRSkKICAgICAgICAgICAgLnNldENvbnRlbnRJbnRlbnQob3BlblBlbmRpbmcpCiAgICAgICAgICAgIC5hZGRBY3Rpb24oMCwgZ2V0U3RyaW5nKFIuc3RyaW5nLnNoaWVsZF9hY3Rpb25fb3BlbiksIG9wZW5QZW5kaW5nKQogICAgICAgICAgICAuYWRkQWN0aW9uKDAsIGdldFN0cmluZyhSLnN0cmluZy5zaGllbGRfYWN0aW9uX251a2UpLCBudWtlUGVuZGluZykKICAgICAgICAgICAgLmJ1aWxkKCkKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgQ0hBTk5FTF9JRCA9ICJxcnlwdHdlYl9xdWFudHVtX3NoaWVsZCIKICAgICAgICBjb25zdCB2YWwgTk9USUZJQ0FUSU9OX0lEID0gNDA5NgogICAgICAgIGNvbnN0IHZhbCBBQ1RJT05fU1RBUlRfU0hJRUxEID0gImNvbS5leGFtcGxlLmFjdGlvbi5TVEFSVF9TSElFTEQiCiAgICAgICAgY29uc3QgdmFsIEFDVElPTl9TVE9QX1NISUVMRCA9ICJjb20uZXhhbXBsZS5hY3Rpb24uU1RPUF9TSElFTEQiCiAgICAgICAgY29uc3QgdmFsIEFDVElPTl9OVUtFX0FORF9TVE9QID0gImNvbS5leGFtcGxlLmFjdGlvbi5OVUtFX0FORF9TVE9QIgoKICAgICAgICBwcml2YXRlIHZhbCBfaXNSdW5uaW5nID0gTXV0YWJsZVN0YXRlRmxvdyhmYWxzZSkKICAgICAgICB2YWwgaXNSdW5uaW5nOiBTdGF0ZUZsb3c8Qm9vbGVhbj4gPSBfaXNSdW5uaW5nLmFzU3RhdGVGbG93KCkKCiAgICAgICAgcHJpdmF0ZSB2YWwgX251a2VSZXF1ZXN0ZWRGcm9tTm90aWZpY2F0aW9uID0gTXV0YWJsZVN0YXRlRmxvdygwTCkKICAgICAgICB2YWwgbnVrZVJlcXVlc3RlZEZyb21Ob3RpZmljYXRpb246IFN0YXRlRmxvdzxMb25nPiA9IF9udWtlUmVxdWVzdGVkRnJvbU5vdGlmaWNhdGlvbi5hc1N0YXRlRmxvdygpCgogICAgICAgIGZ1biBlbnN1cmVDaGFubmVsKGNvbnRleHQ6IENvbnRleHQpIHsKICAgICAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLk8pIHsKICAgICAgICAgICAgICAgIHZhbCBtZ3IgPSBjb250ZXh0LmdldFN5c3RlbVNlcnZpY2UoTm90aWZpY2F0aW9uTWFuYWdlcjo6Y2xhc3MuamF2YSkKICAgICAgICAgICAgICAgIHZhbCBleGlzdGluZyA9IG1nci5nZXROb3RpZmljYXRpb25DaGFubmVsKENIQU5ORUxfSUQpCiAgICAgICAgICAgICAgICBpZiAoZXhpc3RpbmcgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgIHZhbCBjaGFubmVsID0gTm90aWZpY2F0aW9uQ2hhbm5lbCgKICAgICAgICAgICAgICAgICAgICAgICAgQ0hBTk5FTF9JRCwKICAgICAgICAgICAgICAgICAgICAgICAgIlF1YW50dW0gQmFja2dyb3VuZCBTaGllbGQiLAogICAgICAgICAgICAgICAgICAgICAgICBOb3RpZmljYXRpb25NYW5hZ2VyLklNUE9SVEFOQ0VfTE9XLAogICAgICAgICAgICAgICAgICAgICkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgICAgICBkZXNjcmlwdGlvbiA9ICJLZWVwcyBRcnlwdFdlYiBpc29sYXRlZCBjb250YWluZXJzIGFuZCBtZW1vcnkgZ3VhcmQgYWN0aXZlIGluIGJhY2tncm91bmQuIgogICAgICAgICAgICAgICAgICAgICAgICBzZXRTaG93QmFkZ2UoZmFsc2UpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIG1nci5jcmVhdGVOb3RpZmljYXRpb25DaGFubmVsKGNoYW5uZWwpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIGZ1biBzdGFydChjb250ZXh0OiBDb250ZXh0KSB7CiAgICAgICAgICAgIGVuc3VyZUNoYW5uZWwoY29udGV4dCkKICAgICAgICAgICAgdmFsIGludGVudCA9IEludGVudChjb250ZXh0LCBRdWFudHVtU2hpZWxkU2VydmljZTo6Y2xhc3MuamF2YSkuYXBwbHkgewogICAgICAgICAgICAgICAgYWN0aW9uID0gQUNUSU9OX1NUQVJUX1NISUVMRAogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5PKSB7CiAgICAgICAgICAgICAgICBjb250ZXh0LnN0YXJ0Rm9yZWdyb3VuZFNlcnZpY2UoaW50ZW50KQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgY29udGV4dC5zdGFydFNlcnZpY2UoaW50ZW50KQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBmdW4gc3RvcChjb250ZXh0OiBDb250ZXh0KSB7CiAgICAgICAgICAgIHZhbCBpbnRlbnQgPSBJbnRlbnQoY29udGV4dCwgUXVhbnR1bVNoaWVsZFNlcnZpY2U6OmNsYXNzLmphdmEpLmFwcGx5IHsKICAgICAgICAgICAgICAgIGFjdGlvbiA9IEFDVElPTl9TVE9QX1NISUVMRAogICAgICAgICAgICB9CiAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsgY29udGV4dC5zdGFydFNlcnZpY2UoaW50ZW50KSB9CiAgICAgICAgfQogICAgfQp9Cg==
+package com.example.service
+
+import android.app.Notification
+import android.app.NotificationChannel
+import android.app.NotificationManager
+import android.app.PendingIntent
+import android.app.Service
+import android.content.Context
+import android.content.Intent
+import android.content.pm.ServiceInfo
+import android.os.Build
+import android.os.IBinder
+import androidx.core.app.NotificationCompat
+import com.example.MainActivity
+import com.example.R
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+
+/**
+ * Foreground service (dataSync) keeping QryptWeb's privacy session, cookie isolation
+ * containers, and encrypted state resilient against aggressive Android background kills.
+ */
+class QuantumShieldService : Service() {
+
+    override fun onCreate() {
+        super.onCreate()
+        ensureChannel(this)
+    }
+
+    override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        when (intent?.action) {
+            ACTION_STOP_SHIELD -> {
+                _isRunning.value = false
+                stopForeground(STOP_FOREGROUND_REMOVE)
+                stopSelf()
+                return START_NOT_STICKY
+            }
+            ACTION_NUKE_AND_STOP -> {
+                _nukeRequestedFromNotification.value = System.currentTimeMillis()
+                _isRunning.value = false
+                stopForeground(STOP_FOREGROUND_REMOVE)
+                stopSelf()
+                return START_NOT_STICKY
+            }
+        }
+
+        val notification = buildNotification()
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+            startForeground(
+                NOTIFICATION_ID,
+                notification,
+                ServiceInfo.FOREGROUND_SERVICE_TYPE_DATA_SYNC,
+            )
+        } else {
+            startForeground(NOTIFICATION_ID, notification)
+        }
+        _isRunning.value = true
+        return START_STICKY
+    }
+
+    override fun onTaskRemoved(rootIntent: Intent?) {
+        // Keep session alive safely without crashing if user keeps Background Shield armed
+        super.onTaskRemoved(rootIntent)
+    }
+
+    override fun onBind(intent: Intent?): IBinder? = null
+
+    private fun buildNotification(): Notification {
+        val openIntent = Intent(this, MainActivity::class.java).apply {
+            flags = Intent.FLAG_ACTIVITY_SINGLE_TOP or Intent.FLAG_ACTIVITY_CLEAR_TOP
+        }
+        val openPending = PendingIntent.getActivity(
+            this,
+            101,
+            openIntent,
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
+        )
+
+        val nukeIntent = Intent(this, QuantumShieldService::class.java).apply {
+            action = ACTION_NUKE_AND_STOP
+        }
+        val nukePending = PendingIntent.getService(
+            this,
+            102,
+            nukeIntent,
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
+        )
+
+        return NotificationCompat.Builder(this, CHANNEL_ID)
+            .setSmallIcon(R.drawable.ic_launcher_foreground)
+            .setContentTitle(getString(R.string.shield_notification_title))
+            .setContentText(getString(R.string.shield_notification_body))
+            .setOngoing(true)
+            .setSilent(true)
+            .setPriority(NotificationCompat.PRIORITY_LOW)
+            .setCategory(NotificationCompat.CATEGORY_SERVICE)
+            .setContentIntent(openPending)
+            .addAction(0, getString(R.string.shield_action_open), openPending)
+            .addAction(0, getString(R.string.shield_action_nuke), nukePending)
+            .build()
+    }
+
+    companion object {
+        const val CHANNEL_ID = "qryptweb_quantum_shield"
+        const val NOTIFICATION_ID = 4096
+        const val ACTION_START_SHIELD = "com.example.action.START_SHIELD"
+        const val ACTION_STOP_SHIELD = "com.example.action.STOP_SHIELD"
+        const val ACTION_NUKE_AND_STOP = "com.example.action.NUKE_AND_STOP"
+
+        private val _isRunning = MutableStateFlow(false)
+        val isRunning: StateFlow<Boolean> = _isRunning.asStateFlow()
+
+        private val _nukeRequestedFromNotification = MutableStateFlow(0L)
+        val nukeRequestedFromNotification: StateFlow<Long> = _nukeRequestedFromNotification.asStateFlow()
+
+        fun ensureChannel(context: Context) {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                val mgr = context.getSystemService(NotificationManager::class.java)
+                val existing = mgr.getNotificationChannel(CHANNEL_ID)
+                if (existing == null) {
+                    val channel = NotificationChannel(
+                        CHANNEL_ID,
+                        "Quantum Background Shield",
+                        NotificationManager.IMPORTANCE_LOW,
+                    ).apply {
+                        description = "Keeps QryptWeb isolated containers and memory guard active in background."
+                        setShowBadge(false)
+                    }
+                    mgr.createNotificationChannel(channel)
+                }
+            }
+        }
+
+        fun start(context: Context) {
+            ensureChannel(context)
+            val intent = Intent(context, QuantumShieldService::class.java).apply {
+                action = ACTION_START_SHIELD
+            }
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                context.startForegroundService(intent)
+            } else {
+                context.startService(intent)
+            }
+        }
+
+        fun stop(context: Context) {
+            val intent = Intent(context, QuantumShieldService::class.java).apply {
+                action = ACTION_STOP_SHIELD
+            }
+            runCatching { context.startService(intent) }
+        }
+    }
+}

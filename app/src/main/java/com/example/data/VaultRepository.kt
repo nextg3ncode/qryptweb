@@ -1,1 +1,208 @@
-cGFja2FnZSBjb20uZXhhbXBsZS5kYXRhCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGNvbS5leGFtcGxlLlIKaW1wb3J0IGNvbS5nb29nbGUuZmlyZWJhc2UuRmlyZWJhc2UKaW1wb3J0IGNvbS5nb29nbGUuZmlyZWJhc2UuYXV0aC5GaXJlYmFzZUF1dGgKaW1wb3J0IGNvbS5nb29nbGUuZmlyZWJhc2UuYXV0aC5hdXRoCmltcG9ydCBjb20uZ29vZ2xlLmZpcmViYXNlLmZpcmVzdG9yZS5Eb2N1bWVudFNuYXBzaG90CmltcG9ydCBjb20uZ29vZ2xlLmZpcmViYXNlLmZpcmVzdG9yZS5GaWVsZFZhbHVlCmltcG9ydCBjb20uZ29vZ2xlLmZpcmViYXNlLmZpcmVzdG9yZS5GaXJlYmFzZUZpcmVzdG9yZQppbXBvcnQgY29tLmdvb2dsZS5maXJlYmFzZS5maXJlc3RvcmUuRmlyZWJhc2VGaXJlc3RvcmVFeGNlcHRpb24KaW1wb3J0IGNvbS5nb29nbGUuZmlyZWJhc2UuZmlyZXN0b3JlLnNuYXBzaG90cwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNhbmNlbGxhdGlvbkV4Y2VwdGlvbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuY2F0Y2gKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmVtaXRBbGwKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lm1hcAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnRhc2tzLmF3YWl0CgpjbGFzcyBWYXVsdFJlcG9zaXRvcnkoCiAgICBwcml2YXRlIHZhbCBkYjogRmlyZWJhc2VGaXJlc3RvcmUsCiAgICBwcml2YXRlIHZhbCBhdXRoOiBGaXJlYmFzZUF1dGggPSBGaXJlYmFzZS5hdXRoLAopIHsKICAgIGNvbnN0cnVjdG9yKGNvbnRleHQ6IENvbnRleHQpIDogdGhpcygKICAgICAgICBGaXJlYmFzZUZpcmVzdG9yZS5nZXRJbnN0YW5jZSgKICAgICAgICAgICAgY29udGV4dC5hcHBsaWNhdGlvbkNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLmZpcmVzdG9yZV9kYXRhYmFzZV9pZCkKICAgICAgICApCiAgICApCgogICAgcHJpdmF0ZSBmdW4gcmVxdWlyZVVzZXJJZCgpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBhdXRoLmN1cnJlbnRVc2VyPy51aWQKICAgICAgICAgICAgPzogdGhyb3cgSWxsZWdhbFN0YXRlRXhjZXB0aW9uKCJVc2VyIG11c3QgYmUgc2lnbmVkIGluIHdpdGggR29vZ2xlIGJlZm9yZSBhY2Nlc3NpbmcgVmF1bHQuIikKICAgIH0KCiAgICBmdW4gb2JzZXJ2ZUJvb2ttYXJrcygpOiBGbG93PExpc3Q8RW5jcnlwdGVkQm9va21hcms+PiA9IGZsb3cgewogICAgICAgIHZhbCB1aWQgPSByZXF1aXJlVXNlcklkKCkKICAgICAgICB2YWwgcGF0aCA9ICJ1c2Vycy8kdWlkL2Jvb2ttYXJrcyIKICAgICAgICBlbWl0QWxsKAogICAgICAgICAgICBkYi5jb2xsZWN0aW9uKCJ1c2VycyIpLmRvY3VtZW50KHVpZCkuY29sbGVjdGlvbigiYm9va21hcmtzIikKICAgICAgICAgICAgICAgIC5zbmFwc2hvdHMoKQogICAgICAgICAgICAgICAgLm1hcCB7IHNuYXBzaG90IC0+CiAgICAgICAgICAgICAgICAgICAgc25hcHNob3QudG9PYmplY3RzKAogICAgICAgICAgICAgICAgICAgICAgICBFbmNyeXB0ZWRCb29rbWFyazo6Y2xhc3MuamF2YSwKICAgICAgICAgICAgICAgICAgICAgICAgRG9jdW1lbnRTbmFwc2hvdC5TZXJ2ZXJUaW1lc3RhbXBCZWhhdmlvci5FU1RJTUFURSwKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAuY2F0Y2ggeyBlcnJvciAtPgogICAgICAgICAgICAgICAgICAgIHZhbCBmaXJlc3RvcmVFcnJvciA9IGdlbmVyYXRlU2VxdWVuY2UoZXJyb3IpIHsgaXQuY2F1c2UgfQogICAgICAgICAgICAgICAgICAgICAgICAuZmlsdGVySXNJbnN0YW5jZTxGaXJlYmFzZUZpcmVzdG9yZUV4Y2VwdGlvbj4oKQogICAgICAgICAgICAgICAgICAgICAgICAuZmlyc3RPck51bGwoKQogICAgICAgICAgICAgICAgICAgIGlmIChmaXJlc3RvcmVFcnJvciA9PSBudWxsICYmIGVycm9yIGlzIENhbmNlbGxhdGlvbkV4Y2VwdGlvbikgdGhyb3cgZXJyb3IKICAgICAgICAgICAgICAgICAgICB2YWwgZXhjZXB0aW9uVG9Mb2cgPSBmaXJlc3RvcmVFcnJvciA/OiAoZXJyb3IgYXM/IEV4Y2VwdGlvbikKICAgICAgICAgICAgICAgICAgICBpZiAoZXhjZXB0aW9uVG9Mb2cgIT0gbnVsbCAmJiBhdXRoLmN1cnJlbnRVc2VyPy51aWQgPT0gdWlkKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGhhbmRsZUZpcmVzdG9yZUVycm9yKGV4Y2VwdGlvblRvTG9nLCBPcGVyYXRpb25UeXBlLkxJU1QsIHBhdGgpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHRocm93IGVycm9yCiAgICAgICAgICAgICAgICB9CiAgICAgICAgKQogICAgfQoKICAgIGZ1biBvYnNlcnZlVmF1bHRQcm9maWxlKCk6IEZsb3c8VmF1bHRQcm9maWxlPz4gPSBmbG93IHsKICAgICAgICB2YWwgdWlkID0gcmVxdWlyZVVzZXJJZCgpCiAgICAgICAgdmFsIHBhdGggPSAidXNlcnMvJHVpZC92YXVsdFByb2ZpbGVzLyRQUklNQVJZX1BST0ZJTEVfSUQiCiAgICAgICAgZW1pdEFsbCgKICAgICAgICAgICAgZGIuY29sbGVjdGlvbigidXNlcnMiKS5kb2N1bWVudCh1aWQpCiAgICAgICAgICAgICAgICAuY29sbGVjdGlvbigidmF1bHRQcm9maWxlcyIpLmRvY3VtZW50KFBSSU1BUllfUFJPRklMRV9JRCkKICAgICAgICAgICAgICAgIC5zbmFwc2hvdHMoKQogICAgICAgICAgICAgICAgLm1hcCB7IHNuYXBzaG90IC0+CiAgICAgICAgICAgICAgICAgICAgaWYgKHNuYXBzaG90LmV4aXN0cygpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHNuYXBzaG90LnRvT2JqZWN0KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgVmF1bHRQcm9maWxlOjpjbGFzcy5qYXZhLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgRG9jdW1lbnRTbmFwc2hvdC5TZXJ2ZXJUaW1lc3RhbXBCZWhhdmlvci5FU1RJTUFURSwKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIG51bGwKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAuY2F0Y2ggeyBlcnJvciAtPgogICAgICAgICAgICAgICAgICAgIHZhbCBmaXJlc3RvcmVFcnJvciA9IGdlbmVyYXRlU2VxdWVuY2UoZXJyb3IpIHsgaXQuY2F1c2UgfQogICAgICAgICAgICAgICAgICAgICAgICAuZmlsdGVySXNJbnN0YW5jZTxGaXJlYmFzZUZpcmVzdG9yZUV4Y2VwdGlvbj4oKQogICAgICAgICAgICAgICAgICAgICAgICAuZmlyc3RPck51bGwoKQogICAgICAgICAgICAgICAgICAgIGlmIChmaXJlc3RvcmVFcnJvciA9PSBudWxsICYmIGVycm9yIGlzIENhbmNlbGxhdGlvbkV4Y2VwdGlvbikgdGhyb3cgZXJyb3IKICAgICAgICAgICAgICAgICAgICB2YWwgZXhjZXB0aW9uVG9Mb2cgPSBmaXJlc3RvcmVFcnJvciA/OiAoZXJyb3IgYXM/IEV4Y2VwdGlvbikKICAgICAgICAgICAgICAgICAgICBpZiAoZXhjZXB0aW9uVG9Mb2cgIT0gbnVsbCAmJiBhdXRoLmN1cnJlbnRVc2VyPy51aWQgPT0gdWlkKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGhhbmRsZUZpcmVzdG9yZUVycm9yKGV4Y2VwdGlvblRvTG9nLCBPcGVyYXRpb25UeXBlLkdFVCwgcGF0aCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgdGhyb3cgZXJyb3IKICAgICAgICAgICAgICAgIH0KICAgICAgICApCiAgICB9CgogICAgc3VzcGVuZCBmdW4gYWRkRW5jcnlwdGVkQm9va21hcmsoCiAgICAgICAgY2lwaGVyUGF5bG9hZDogU3RyaW5nLAogICAgICAgIGl2OiBTdHJpbmcsCiAgICAgICAga2V5RmluZ2VycHJpbnQ6IFN0cmluZywKICAgICAgICBjaXBoZXJTdWl0ZTogU3RyaW5nLAogICAgKTogUmVzdWx0PFVuaXQ+IHsKICAgICAgICB2YXIgZG9jUGF0aCA9ICJ1c2Vycy8ke2F1dGguY3VycmVudFVzZXI/LnVpZCA/OiAidW5hdXRoZW50aWNhdGVkIn0vYm9va21hcmtzIgogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICB2YWwgdWlkID0gcmVxdWlyZVVzZXJJZCgpCiAgICAgICAgICAgIHJlcXVpcmUoY2lwaGVyUGF5bG9hZC5sZW5ndGggaW4gMTYuLjgxOTIpIHsgIkVuY3J5cHRlZCBwYXlsb2FkIHNpemUgb3V0IG9mIGJvdW5kcyIgfQogICAgICAgICAgICByZXF1aXJlKGl2Lmxlbmd0aCBpbiAxMi4uNjQpIHsgIklWIHNpemUgb3V0IG9mIGJvdW5kcyIgfQogICAgICAgICAgICByZXF1aXJlKGtleUZpbmdlcnByaW50Lmxlbmd0aCBpbiA4Li4xMjgpIHsgIktleSBmaW5nZXJwcmludCBzaXplIG91dCBvZiBib3VuZHMiIH0KICAgICAgICAgICAgcmVxdWlyZShjaXBoZXJTdWl0ZS5sZW5ndGggaW4gNC4uNjQpIHsgIkNpcGhlciBzdWl0ZSBzaXplIG91dCBvZiBib3VuZHMiIH0KCiAgICAgICAgICAgIHZhbCBkb2NSZWYgPSBkYi5jb2xsZWN0aW9uKCJ1c2VycyIpLmRvY3VtZW50KHVpZCkuY29sbGVjdGlvbigiYm9va21hcmtzIikuZG9jdW1lbnQoKQogICAgICAgICAgICBkb2NQYXRoID0gZG9jUmVmLnBhdGgKICAgICAgICAgICAgdmFsIHBheWxvYWQgPSBtYXBPZigKICAgICAgICAgICAgICAgICJ1c2VySWQiIHRvIHVpZCwKICAgICAgICAgICAgICAgICJjaXBoZXJQYXlsb2FkIiB0byBjaXBoZXJQYXlsb2FkLAogICAgICAgICAgICAgICAgIml2IiB0byBpdiwKICAgICAgICAgICAgICAgICJrZXlGaW5nZXJwcmludCIgdG8ga2V5RmluZ2VycHJpbnQsCiAgICAgICAgICAgICAgICAiY2lwaGVyU3VpdGUiIHRvIGNpcGhlclN1aXRlLAogICAgICAgICAgICAgICAgImNyZWF0ZWRBdCIgdG8gRmllbGRWYWx1ZS5zZXJ2ZXJUaW1lc3RhbXAoKSwKICAgICAgICAgICAgICAgICJ1cGRhdGVkQXQiIHRvIEZpZWxkVmFsdWUuc2VydmVyVGltZXN0YW1wKCksCiAgICAgICAgICAgICkKICAgICAgICAgICAgZG9jUmVmLnNldChwYXlsb2FkKS5hd2FpdCgpCiAgICAgICAgICAgIFJlc3VsdC5zdWNjZXNzKFVuaXQpCiAgICAgICAgfSBjYXRjaCAoZTogQ2FuY2VsbGF0aW9uRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIHRocm93IGUKICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgaGFuZGxlRmlyZXN0b3JlRXJyb3IoZSwgT3BlcmF0aW9uVHlwZS5DUkVBVEUsIGRvY1BhdGgpCiAgICAgICAgICAgIFJlc3VsdC5mYWlsdXJlKGUpCiAgICAgICAgfQogICAgfQoKICAgIHN1c3BlbmQgZnVuIGRlbGV0ZUJvb2ttYXJrKGJvb2ttYXJrSWQ6IFN0cmluZyk6IFJlc3VsdDxVbml0PiB7CiAgICAgICAgdmFyIGRvY1BhdGggPSAidXNlcnMvJHthdXRoLmN1cnJlbnRVc2VyPy51aWQgPzogInVuYXV0aGVudGljYXRlZCJ9L2Jvb2ttYXJrcy8kYm9va21hcmtJZCIKICAgICAgICByZXR1cm4gdHJ5IHsKICAgICAgICAgICAgdmFsIHVpZCA9IHJlcXVpcmVVc2VySWQoKQogICAgICAgICAgICByZXF1aXJlKGJvb2ttYXJrSWQuaXNOb3RCbGFuaygpKSB7ICJCb29rbWFyayBJRCBtdXN0IG5vdCBiZSBibGFuayIgfQogICAgICAgICAgICB2YWwgZG9jUmVmID0gZGIuY29sbGVjdGlvbigidXNlcnMiKS5kb2N1bWVudCh1aWQpCiAgICAgICAgICAgICAgICAuY29sbGVjdGlvbigiYm9va21hcmtzIikuZG9jdW1lbnQoYm9va21hcmtJZCkKICAgICAgICAgICAgZG9jUGF0aCA9IGRvY1JlZi5wYXRoCiAgICAgICAgICAgIGRvY1JlZi5kZWxldGUoKS5hd2FpdCgpCiAgICAgICAgICAgIFJlc3VsdC5zdWNjZXNzKFVuaXQpCiAgICAgICAgfSBjYXRjaCAoZTogQ2FuY2VsbGF0aW9uRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIHRocm93IGUKICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgaGFuZGxlRmlyZXN0b3JlRXJyb3IoZSwgT3BlcmF0aW9uVHlwZS5ERUxFVEUsIGRvY1BhdGgpCiAgICAgICAgICAgIFJlc3VsdC5mYWlsdXJlKGUpCiAgICAgICAgfQogICAgfQoKICAgIHN1c3BlbmQgZnVuIHNhdmVWYXVsdFByb2ZpbGUocHJvZmlsZTogVmF1bHRQcm9maWxlKTogUmVzdWx0PFVuaXQ+IHsKICAgICAgICB2YXIgZG9jUGF0aCA9ICJ1c2Vycy8ke2F1dGguY3VycmVudFVzZXI/LnVpZCA/OiAidW5hdXRoZW50aWNhdGVkIn0vdmF1bHRQcm9maWxlcy8kUFJJTUFSWV9QUk9GSUxFX0lEIgogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICB2YWwgdWlkID0gcmVxdWlyZVVzZXJJZCgpCiAgICAgICAgICAgIHZhbCBkb2NSZWYgPSBkYi5jb2xsZWN0aW9uKCJ1c2VycyIpLmRvY3VtZW50KHVpZCkKICAgICAgICAgICAgICAgIC5jb2xsZWN0aW9uKCJ2YXVsdFByb2ZpbGVzIikuZG9jdW1lbnQoUFJJTUFSWV9QUk9GSUxFX0lEKQogICAgICAgICAgICBkb2NQYXRoID0gZG9jUmVmLnBhdGgKICAgICAgICAgICAgdmFsIGV4aXN0aW5nID0gZG9jUmVmLmdldCgpLmF3YWl0KCkKCiAgICAgICAgICAgIGlmICghZXhpc3RpbmcuZXhpc3RzKCkpIHsKICAgICAgICAgICAgICAgIHZhbCBjcmVhdGVNYXAgPSBtYXBPZigKICAgICAgICAgICAgICAgICAgICAidXNlcklkIiB0byB1aWQsCiAgICAgICAgICAgICAgICAgICAgImRlZmF1bHRTZWFyY2hFbmdpbmUiIHRvIHByb2ZpbGUuZGVmYXVsdFNlYXJjaEVuZ2luZS50YWtlKDMyKSwKICAgICAgICAgICAgICAgICAgICAiYWRCbG9ja0VuYWJsZWQiIHRvIHByb2ZpbGUuYWRCbG9ja0VuYWJsZWQsCiAgICAgICAgICAgICAgICAgICAgImNvb2tpZUlzb2xhdGlvbkVuYWJsZWQiIHRvIHByb2ZpbGUuY29va2llSXNvbGF0aW9uRW5hYmxlZCwKICAgICAgICAgICAgICAgICAgICAiaHR0cHNPbmx5RW5hYmxlZCIgdG8gcHJvZmlsZS5odHRwc09ubHlFbmFibGVkLAogICAgICAgICAgICAgICAgICAgICJhbnRpTWl0bUd1YXJkRW5hYmxlZCIgdG8gcHJvZmlsZS5hbnRpTWl0bUd1YXJkRW5hYmxlZCwKICAgICAgICAgICAgICAgICAgICAiZG9oRW5hYmxlZCIgdG8gcHJvZmlsZS5kb2hFbmFibGVkLAogICAgICAgICAgICAgICAgICAgICJzY3JlZW5TaGllbGRFbmFibGVkIiB0byBwcm9maWxlLnNjcmVlblNoaWVsZEVuYWJsZWQsCiAgICAgICAgICAgICAgICAgICAgImd1YXJkUGFnZUxvY2tFbmFibGVkIiB0byBwcm9maWxlLmd1YXJkUGFnZUxvY2tFbmFibGVkLAogICAgICAgICAgICAgICAgICAgICJndWFyZFBpbkhhc2giIHRvIHByb2ZpbGUuZ3VhcmRQaW5IYXNoPy50YWtlKDEyOCksCiAgICAgICAgICAgICAgICAgICAgImNvbXBhY3RNZW1vcnlFbmFibGVkIiB0byBwcm9maWxlLmNvbXBhY3RNZW1vcnlFbmFibGVkLAogICAgICAgICAgICAgICAgICAgICJiYWNrZ3JvdW5kU2hpZWxkRW5hYmxlZCIgdG8gcHJvZmlsZS5iYWNrZ3JvdW5kU2hpZWxkRW5hYmxlZCwKICAgICAgICAgICAgICAgICAgICAiZGFya01vZGVXZWJFbmFibGVkIiB0byBwcm9maWxlLmRhcmtNb2RlV2ViRW5hYmxlZCwKICAgICAgICAgICAgICAgICAgICAia2RmU2FsdCIgdG8gcHJvZmlsZS5rZGZTYWx0Py50YWtlKDI1NiksCiAgICAgICAgICAgICAgICAgICAgInBhc3NwaHJhc2VWZXJpZmllciIgdG8gcHJvZmlsZS5wYXNzcGhyYXNlVmVyaWZpZXI/LnRha2UoMjU2KSwKICAgICAgICAgICAgICAgICAgICAiY3JlYXRlZEF0IiB0byBGaWVsZFZhbHVlLnNlcnZlclRpbWVzdGFtcCgpLAogICAgICAgICAgICAgICAgICAgICJ1cGRhdGVkQXQiIHRvIEZpZWxkVmFsdWUuc2VydmVyVGltZXN0YW1wKCksCiAgICAgICAgICAgICAgICApLmZpbHRlclZhbHVlcyB7IGl0ICE9IG51bGwgfSBhcyBNYXA8U3RyaW5nLCBBbnk+CiAgICAgICAgICAgICAgICBkb2NSZWYuc2V0KGNyZWF0ZU1hcCkuYXdhaXQoKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgdmFsIHVwZGF0ZU1hcCA9IG1hcE9mKAogICAgICAgICAgICAgICAgICAgICJkZWZhdWx0U2VhcmNoRW5naW5lIiB0byBwcm9maWxlLmRlZmF1bHRTZWFyY2hFbmdpbmUudGFrZSgzMiksCiAgICAgICAgICAgICAgICAgICAgImFkQmxvY2tFbmFibGVkIiB0byBwcm9maWxlLmFkQmxvY2tFbmFibGVkLAogICAgICAgICAgICAgICAgICAgICJjb29raWVJc29sYXRpb25FbmFibGVkIiB0byBwcm9maWxlLmNvb2tpZUlzb2xhdGlvbkVuYWJsZWQsCiAgICAgICAgICAgICAgICAgICAgImh0dHBzT25seUVuYWJsZWQiIHRvIHByb2ZpbGUuaHR0cHNPbmx5RW5hYmxlZCwKICAgICAgICAgICAgICAgICAgICAiYW50aU1pdG1HdWFyZEVuYWJsZWQiIHRvIHByb2ZpbGUuYW50aU1pdG1HdWFyZEVuYWJsZWQsCiAgICAgICAgICAgICAgICAgICAgImRvaEVuYWJsZWQiIHRvIHByb2ZpbGUuZG9oRW5hYmxlZCwKICAgICAgICAgICAgICAgICAgICAic2NyZWVuU2hpZWxkRW5hYmxlZCIgdG8gcHJvZmlsZS5zY3JlZW5TaGllbGRFbmFibGVkLAogICAgICAgICAgICAgICAgICAgICJndWFyZFBhZ2VMb2NrRW5hYmxlZCIgdG8gcHJvZmlsZS5ndWFyZFBhZ2VMb2NrRW5hYmxlZCwKICAgICAgICAgICAgICAgICAgICAiZ3VhcmRQaW5IYXNoIiB0byBwcm9maWxlLmd1YXJkUGluSGFzaD8udGFrZSgxMjgpLAogICAgICAgICAgICAgICAgICAgICJjb21wYWN0TWVtb3J5RW5hYmxlZCIgdG8gcHJvZmlsZS5jb21wYWN0TWVtb3J5RW5hYmxlZCwKICAgICAgICAgICAgICAgICAgICAiYmFja2dyb3VuZFNoaWVsZEVuYWJsZWQiIHRvIHByb2ZpbGUuYmFja2dyb3VuZFNoaWVsZEVuYWJsZWQsCiAgICAgICAgICAgICAgICAgICAgImRhcmtNb2RlV2ViRW5hYmxlZCIgdG8gcHJvZmlsZS5kYXJrTW9kZVdlYkVuYWJsZWQsCiAgICAgICAgICAgICAgICAgICAgImtkZlNhbHQiIHRvIHByb2ZpbGUua2RmU2FsdD8udGFrZSgyNTYpLAogICAgICAgICAgICAgICAgICAgICJwYXNzcGhyYXNlVmVyaWZpZXIiIHRvIHByb2ZpbGUucGFzc3BocmFzZVZlcmlmaWVyPy50YWtlKDI1NiksCiAgICAgICAgICAgICAgICAgICAgInVwZGF0ZWRBdCIgdG8gRmllbGRWYWx1ZS5zZXJ2ZXJUaW1lc3RhbXAoKSwKICAgICAgICAgICAgICAgICkuZmlsdGVyVmFsdWVzIHsgaXQgIT0gbnVsbCB9IGFzIE1hcDxTdHJpbmcsIEFueT4KICAgICAgICAgICAgICAgIGRvY1JlZi51cGRhdGUodXBkYXRlTWFwKS5hd2FpdCgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgUmVzdWx0LnN1Y2Nlc3MoVW5pdCkKICAgICAgICB9IGNhdGNoIChlOiBDYW5jZWxsYXRpb25FeGNlcHRpb24pIHsKICAgICAgICAgICAgdGhyb3cgZQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICBoYW5kbGVGaXJlc3RvcmVFcnJvcihlLCBPcGVyYXRpb25UeXBlLldSSVRFLCBkb2NQYXRoKQogICAgICAgICAgICBSZXN1bHQuZmFpbHVyZShlKQogICAgICAgIH0KICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgUFJJTUFSWV9QUk9GSUxFX0lEID0gInByaW1hcnkiCiAgICB9Cn0K
+package com.example.data
+
+import android.content.Context
+import com.example.R
+import com.google.firebase.Firebase
+import com.google.firebase.auth.FirebaseAuth
+import com.google.firebase.auth.auth
+import com.google.firebase.firestore.DocumentSnapshot
+import com.google.firebase.firestore.FieldValue
+import com.google.firebase.firestore.FirebaseFirestore
+import com.google.firebase.firestore.FirebaseFirestoreException
+import com.google.firebase.firestore.snapshots
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.catch
+import kotlinx.coroutines.flow.emitAll
+import kotlinx.coroutines.flow.flow
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.tasks.await
+
+class VaultRepository(
+    private val db: FirebaseFirestore,
+    private val auth: FirebaseAuth = Firebase.auth,
+) {
+    constructor(context: Context) : this(
+        FirebaseFirestore.getInstance(
+            context.applicationContext.getString(R.string.firestore_database_id)
+        )
+    )
+
+    private fun requireUserId(): String {
+        return auth.currentUser?.uid
+            ?: throw IllegalStateException("User must be signed in with Google before accessing Vault.")
+    }
+
+    fun observeBookmarks(): Flow<List<EncryptedBookmark>> = flow {
+        val uid = requireUserId()
+        val path = "users/$uid/bookmarks"
+        emitAll(
+            db.collection("users").document(uid).collection("bookmarks")
+                .snapshots()
+                .map { snapshot ->
+                    snapshot.toObjects(
+                        EncryptedBookmark::class.java,
+                        DocumentSnapshot.ServerTimestampBehavior.ESTIMATE,
+                    )
+                }
+                .catch { error ->
+                    val firestoreError = generateSequence(error) { it.cause }
+                        .filterIsInstance<FirebaseFirestoreException>()
+                        .firstOrNull()
+                    if (firestoreError == null && error is CancellationException) throw error
+                    val exceptionToLog = firestoreError ?: (error as? Exception)
+                    if (exceptionToLog != null && auth.currentUser?.uid == uid) {
+                        handleFirestoreError(exceptionToLog, OperationType.LIST, path)
+                    }
+                    throw error
+                }
+        )
+    }
+
+    fun observeVaultProfile(): Flow<VaultProfile?> = flow {
+        val uid = requireUserId()
+        val path = "users/$uid/vaultProfiles/$PRIMARY_PROFILE_ID"
+        emitAll(
+            db.collection("users").document(uid)
+                .collection("vaultProfiles").document(PRIMARY_PROFILE_ID)
+                .snapshots()
+                .map { snapshot ->
+                    if (snapshot.exists()) {
+                        snapshot.toObject(
+                            VaultProfile::class.java,
+                            DocumentSnapshot.ServerTimestampBehavior.ESTIMATE,
+                        )
+                    } else {
+                        null
+                    }
+                }
+                .catch { error ->
+                    val firestoreError = generateSequence(error) { it.cause }
+                        .filterIsInstance<FirebaseFirestoreException>()
+                        .firstOrNull()
+                    if (firestoreError == null && error is CancellationException) throw error
+                    val exceptionToLog = firestoreError ?: (error as? Exception)
+                    if (exceptionToLog != null && auth.currentUser?.uid == uid) {
+                        handleFirestoreError(exceptionToLog, OperationType.GET, path)
+                    }
+                    throw error
+                }
+        )
+    }
+
+    suspend fun addEncryptedBookmark(
+        cipherPayload: String,
+        iv: String,
+        keyFingerprint: String,
+        cipherSuite: String,
+    ): Result<Unit> {
+        var docPath = "users/${auth.currentUser?.uid ?: "unauthenticated"}/bookmarks"
+        return try {
+            val uid = requireUserId()
+            require(cipherPayload.length in 16..8192) { "Encrypted payload size out of bounds" }
+            require(iv.length in 12..64) { "IV size out of bounds" }
+            require(keyFingerprint.length in 8..128) { "Key fingerprint size out of bounds" }
+            require(cipherSuite.length in 4..64) { "Cipher suite size out of bounds" }
+
+            val docRef = db.collection("users").document(uid).collection("bookmarks").document()
+            docPath = docRef.path
+            val payload = mapOf(
+                "userId" to uid,
+                "cipherPayload" to cipherPayload,
+                "iv" to iv,
+                "keyFingerprint" to keyFingerprint,
+                "cipherSuite" to cipherSuite,
+                "createdAt" to FieldValue.serverTimestamp(),
+                "updatedAt" to FieldValue.serverTimestamp(),
+            )
+            docRef.set(payload).await()
+            Result.success(Unit)
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            handleFirestoreError(e, OperationType.CREATE, docPath)
+            Result.failure(e)
+        }
+    }
+
+    suspend fun deleteBookmark(bookmarkId: String): Result<Unit> {
+        var docPath = "users/${auth.currentUser?.uid ?: "unauthenticated"}/bookmarks/$bookmarkId"
+        return try {
+            val uid = requireUserId()
+            require(bookmarkId.isNotBlank()) { "Bookmark ID must not be blank" }
+            val docRef = db.collection("users").document(uid)
+                .collection("bookmarks").document(bookmarkId)
+            docPath = docRef.path
+            docRef.delete().await()
+            Result.success(Unit)
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            handleFirestoreError(e, OperationType.DELETE, docPath)
+            Result.failure(e)
+        }
+    }
+
+    suspend fun saveVaultProfile(profile: VaultProfile): Result<Unit> {
+        var docPath = "users/${auth.currentUser?.uid ?: "unauthenticated"}/vaultProfiles/$PRIMARY_PROFILE_ID"
+        return try {
+            val uid = requireUserId()
+            val docRef = db.collection("users").document(uid)
+                .collection("vaultProfiles").document(PRIMARY_PROFILE_ID)
+            docPath = docRef.path
+            val existing = docRef.get().await()
+
+            if (!existing.exists()) {
+                val createMap = mapOf(
+                    "userId" to uid,
+                    "defaultSearchEngine" to profile.defaultSearchEngine.take(32),
+                    "adBlockEnabled" to profile.adBlockEnabled,
+                    "cookieIsolationEnabled" to profile.cookieIsolationEnabled,
+                    "httpsOnlyEnabled" to profile.httpsOnlyEnabled,
+                    "antiMitmGuardEnabled" to profile.antiMitmGuardEnabled,
+                    "dohEnabled" to profile.dohEnabled,
+                    "screenShieldEnabled" to profile.screenShieldEnabled,
+                    "guardPageLockEnabled" to profile.guardPageLockEnabled,
+                    "guardPinHash" to profile.guardPinHash?.take(128),
+                    "compactMemoryEnabled" to profile.compactMemoryEnabled,
+                    "backgroundShieldEnabled" to profile.backgroundShieldEnabled,
+                    "darkModeWebEnabled" to profile.darkModeWebEnabled,
+                    "kdfSalt" to profile.kdfSalt?.take(256),
+                    "passphraseVerifier" to profile.passphraseVerifier?.take(256),
+                    "createdAt" to FieldValue.serverTimestamp(),
+                    "updatedAt" to FieldValue.serverTimestamp(),
+                ).filterValues { it != null } as Map<String, Any>
+                docRef.set(createMap).await()
+            } else {
+                val updateMap = mapOf(
+                    "defaultSearchEngine" to profile.defaultSearchEngine.take(32),
+                    "adBlockEnabled" to profile.adBlockEnabled,
+                    "cookieIsolationEnabled" to profile.cookieIsolationEnabled,
+                    "httpsOnlyEnabled" to profile.httpsOnlyEnabled,
+                    "antiMitmGuardEnabled" to profile.antiMitmGuardEnabled,
+                    "dohEnabled" to profile.dohEnabled,
+                    "screenShieldEnabled" to profile.screenShieldEnabled,
+                    "guardPageLockEnabled" to profile.guardPageLockEnabled,
+                    "guardPinHash" to profile.guardPinHash?.take(128),
+                    "compactMemoryEnabled" to profile.compactMemoryEnabled,
+                    "backgroundShieldEnabled" to profile.backgroundShieldEnabled,
+                    "darkModeWebEnabled" to profile.darkModeWebEnabled,
+                    "kdfSalt" to profile.kdfSalt?.take(256),
+                    "passphraseVerifier" to profile.passphraseVerifier?.take(256),
+                    "updatedAt" to FieldValue.serverTimestamp(),
+                ).filterValues { it != null } as Map<String, Any>
+                docRef.update(updateMap).await()
+            }
+            Result.success(Unit)
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            handleFirestoreError(e, OperationType.WRITE, docPath)
+            Result.failure(e)
+        }
+    }
+
+    companion object {
+        const val PRIMARY_PROFILE_ID = "primary"
+    }
+}

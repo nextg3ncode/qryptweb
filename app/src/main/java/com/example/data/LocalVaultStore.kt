@@ -1,1 +1,159 @@
-cGFja2FnZSBjb20uZXhhbXBsZS5kYXRhCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5jb3JlLkRhdGFTdG9yZQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuUHJlZmVyZW5jZXMKaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5wcmVmZXJlbmNlcy5jb3JlLmJvb2xlYW5QcmVmZXJlbmNlc0tleQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuZWRpdAppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuc3RyaW5nUHJlZmVyZW5jZXNLZXkKaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5wcmVmZXJlbmNlcy5wcmVmZXJlbmNlc0RhdGFTdG9yZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cubWFwCmltcG9ydCBvcmcuanNvbi5KU09OQXJyYXkKaW1wb3J0IG9yZy5qc29uLkpTT05PYmplY3QKaW1wb3J0IGphdmEudXRpbC5VVUlECgpwcml2YXRlIHZhbCBDb250ZXh0LnFyeXB0VmF1bHREYXRhU3RvcmU6IERhdGFTdG9yZTxQcmVmZXJlbmNlcz4gYnkgcHJlZmVyZW5jZXNEYXRhU3RvcmUoCiAgICBuYW1lID0gInFyeXB0d2ViX2xvY2FsX3prX3ZhdWx0IgopCgovKioKICogRGV2aWNlLWxvY2FsIGVuY3J5cHRlZCB2YXVsdCBzdG9yZSB1c2VkIHdoZW4gYnJvd3Npbmcgd2l0aG91dCBHb29nbGUgU2lnbi1Jbi4KICogQm9va21hcmtzIGFyZSBzdGlsbCBlbmNyeXB0ZWQgY2xpZW50LXNpZGUgYnkgWmVyb0tub3dsZWRnZVZhdWx0IChBRVMtMjU2LUdDTSkgYmVmb3JlCiAqIGJlaW5nIHNlcmlhbGl6ZWQgaGVyZSwgYW5kIHplcm8gRmlyZXN0b3JlIHJlcXVlc3RzIGFyZSBtYWRlIHdoaWxlIHVuYXV0aGVudGljYXRlZC4KICovCmNsYXNzIExvY2FsVmF1bHRTdG9yZShwcml2YXRlIHZhbCBjb250ZXh0OiBDb250ZXh0KSB7CgogICAgZnVuIG9ic2VydmVQcm9maWxlKCk6IEZsb3c8VmF1bHRQcm9maWxlPiA9IGNvbnRleHQucXJ5cHRWYXVsdERhdGFTdG9yZS5kYXRhLm1hcCB7IHByZWZzIC0+CiAgICAgICAgVmF1bHRQcm9maWxlKAogICAgICAgICAgICB1c2VySWQgPSAibG9jYWwiLAogICAgICAgICAgICBkZWZhdWx0U2VhcmNoRW5naW5lID0gcHJlZnNbS0VZX1NFQVJDSF9FTkdJTkVdID86ICJzdGFydHBhZ2UiLAogICAgICAgICAgICBhZEJsb2NrRW5hYmxlZCA9IHByZWZzW0tFWV9BREJMT0NLXSA/OiB0cnVlLAogICAgICAgICAgICBjb29raWVJc29sYXRpb25FbmFibGVkID0gcHJlZnNbS0VZX0NPT0tJRV9JU09MQVRJT05dID86IHRydWUsCiAgICAgICAgICAgIGh0dHBzT25seUVuYWJsZWQgPSBwcmVmc1tLRVlfSFRUUFNfT05MWV0gPzogdHJ1ZSwKICAgICAgICAgICAgYW50aU1pdG1HdWFyZEVuYWJsZWQgPSBwcmVmc1tLRVlfQU5USV9NSVRNXSA/OiB0cnVlLAogICAgICAgICAgICBkb2hFbmFibGVkID0gcHJlZnNbS0VZX0RPSF9FTkFCTEVEXSA/OiB0cnVlLAogICAgICAgICAgICBzY3JlZW5TaGllbGRFbmFibGVkID0gcHJlZnNbS0VZX1NDUkVFTl9TSElFTERdID86IHRydWUsCiAgICAgICAgICAgIGd1YXJkUGFnZUxvY2tFbmFibGVkID0gcHJlZnNbS0VZX0dVQVJEX0xPQ0tdID86IHRydWUsCiAgICAgICAgICAgIGd1YXJkUGluSGFzaCA9IHByZWZzW0tFWV9HVUFSRF9QSU5fSEFTSF0sCiAgICAgICAgICAgIGNvbXBhY3RNZW1vcnlFbmFibGVkID0gcHJlZnNbS0VZX0NPTVBBQ1RfTUVNT1JZXSA/OiB0cnVlLAogICAgICAgICAgICBiYWNrZ3JvdW5kU2hpZWxkRW5hYmxlZCA9IHByZWZzW0tFWV9CQUNLR1JPVU5EX1NISUVMRF0gPzogdHJ1ZSwKICAgICAgICAgICAgZGFya01vZGVXZWJFbmFibGVkID0gcHJlZnNbS0VZX0RBUktfV0VCXSA/OiB0cnVlLAogICAgICAgICAgICBrZGZTYWx0ID0gcHJlZnNbS0VZX0tERl9TQUxUXSwKICAgICAgICAgICAgcGFzc3BocmFzZVZlcmlmaWVyID0gcHJlZnNbS0VZX1BBU1NQSFJBU0VfVkVSSUZJRVJdLAogICAgICAgICkKICAgIH0KCiAgICBzdXNwZW5kIGZ1biBzYXZlUHJvZmlsZShwcm9maWxlOiBWYXVsdFByb2ZpbGUpIHsKICAgICAgICBjb250ZXh0LnFyeXB0VmF1bHREYXRhU3RvcmUuZWRpdCB7IHByZWZzIC0+CiAgICAgICAgICAgIHByZWZzW0tFWV9TRUFSQ0hfRU5HSU5FXSA9IHByb2ZpbGUuZGVmYXVsdFNlYXJjaEVuZ2luZQogICAgICAgICAgICBwcmVmc1tLRVlfQURCTE9DS10gPSBwcm9maWxlLmFkQmxvY2tFbmFibGVkCiAgICAgICAgICAgIHByZWZzW0tFWV9DT09LSUVfSVNPTEFUSU9OXSA9IHByb2ZpbGUuY29va2llSXNvbGF0aW9uRW5hYmxlZAogICAgICAgICAgICBwcmVmc1tLRVlfSFRUUFNfT05MWV0gPSBwcm9maWxlLmh0dHBzT25seUVuYWJsZWQKICAgICAgICAgICAgcHJlZnNbS0VZX0FOVElfTUlUTV0gPSBwcm9maWxlLmFudGlNaXRtR3VhcmRFbmFibGVkCiAgICAgICAgICAgIHByZWZzW0tFWV9ET0hfRU5BQkxFRF0gPSBwcm9maWxlLmRvaEVuYWJsZWQKICAgICAgICAgICAgcHJlZnNbS0VZX1NDUkVFTl9TSElFTERdID0gcHJvZmlsZS5zY3JlZW5TaGllbGRFbmFibGVkCiAgICAgICAgICAgIHByZWZzW0tFWV9HVUFSRF9MT0NLXSA9IHByb2ZpbGUuZ3VhcmRQYWdlTG9ja0VuYWJsZWQKICAgICAgICAgICAgaWYgKHByb2ZpbGUuZ3VhcmRQaW5IYXNoICE9IG51bGwpIHByZWZzW0tFWV9HVUFSRF9QSU5fSEFTSF0gPSBwcm9maWxlLmd1YXJkUGluSGFzaAogICAgICAgICAgICBlbHNlIHByZWZzLnJlbW92ZShLRVlfR1VBUkRfUElOX0hBU0gpCiAgICAgICAgICAgIHByZWZzW0tFWV9DT01QQUNUX01FTU9SWV0gPSBwcm9maWxlLmNvbXBhY3RNZW1vcnlFbmFibGVkCiAgICAgICAgICAgIHByZWZzW0tFWV9CQUNLR1JPVU5EX1NISUVMRF0gPSBwcm9maWxlLmJhY2tncm91bmRTaGllbGRFbmFibGVkCiAgICAgICAgICAgIHByZWZzW0tFWV9EQVJLX1dFQl0gPSBwcm9maWxlLmRhcmtNb2RlV2ViRW5hYmxlZAogICAgICAgICAgICBpZiAocHJvZmlsZS5rZGZTYWx0ICE9IG51bGwpIHByZWZzW0tFWV9LREZfU0FMVF0gPSBwcm9maWxlLmtkZlNhbHQKICAgICAgICAgICAgZWxzZSBwcmVmcy5yZW1vdmUoS0VZX0tERl9TQUxUKQogICAgICAgICAgICBpZiAocHJvZmlsZS5wYXNzcGhyYXNlVmVyaWZpZXIgIT0gbnVsbCkgcHJlZnNbS0VZX1BBU1NQSFJBU0VfVkVSSUZJRVJdID0gcHJvZmlsZS5wYXNzcGhyYXNlVmVyaWZpZXIKICAgICAgICAgICAgZWxzZSBwcmVmcy5yZW1vdmUoS0VZX1BBU1NQSFJBU0VfVkVSSUZJRVIpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBvYnNlcnZlRW5jcnlwdGVkQm9va21hcmtzKCk6IEZsb3c8TGlzdDxFbmNyeXB0ZWRCb29rbWFyaz4+ID0KICAgICAgICBjb250ZXh0LnFyeXB0VmF1bHREYXRhU3RvcmUuZGF0YS5tYXAgeyBwcmVmcyAtPgogICAgICAgICAgICB2YWwgcmF3ID0gcHJlZnNbS0VZX0JPT0tNQVJLU19KU09OXSA/OiByZXR1cm5AbWFwIGVtcHR5TGlzdCgpCiAgICAgICAgICAgIHBhcnNlQm9va21hcmtzSnNvbihyYXcpCiAgICAgICAgfQoKICAgIHN1c3BlbmQgZnVuIGFkZEVuY3J5cHRlZEJvb2ttYXJrKAogICAgICAgIGNpcGhlclBheWxvYWQ6IFN0cmluZywKICAgICAgICBpdjogU3RyaW5nLAogICAgICAgIGtleUZpbmdlcnByaW50OiBTdHJpbmcsCiAgICAgICAgY2lwaGVyU3VpdGU6IFN0cmluZywKICAgICkgewogICAgICAgIGNvbnRleHQucXJ5cHRWYXVsdERhdGFTdG9yZS5lZGl0IHsgcHJlZnMgLT4KICAgICAgICAgICAgdmFsIGV4aXN0aW5nID0gcHJlZnNbS0VZX0JPT0tNQVJLU19KU09OXT8ubGV0KDo6cGFyc2VCb29rbWFya3NKc29uKS5vckVtcHR5KCkudG9NdXRhYmxlTGlzdCgpCiAgICAgICAgICAgIGV4aXN0aW5nLmFkZCgKICAgICAgICAgICAgICAgIEVuY3J5cHRlZEJvb2ttYXJrKAogICAgICAgICAgICAgICAgICAgIGlkID0gImxvY2FsXyR7VVVJRC5yYW5kb21VVUlEKCkudG9TdHJpbmcoKS50YWtlKDgpfSIsCiAgICAgICAgICAgICAgICAgICAgdXNlcklkID0gImxvY2FsIiwKICAgICAgICAgICAgICAgICAgICBjaXBoZXJQYXlsb2FkID0gY2lwaGVyUGF5bG9hZCwKICAgICAgICAgICAgICAgICAgICBpdiA9IGl2LAogICAgICAgICAgICAgICAgICAgIGtleUZpbmdlcnByaW50ID0ga2V5RmluZ2VycHJpbnQsCiAgICAgICAgICAgICAgICAgICAgY2lwaGVyU3VpdGUgPSBjaXBoZXJTdWl0ZSwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgKQogICAgICAgICAgICBwcmVmc1tLRVlfQk9PS01BUktTX0pTT05dID0gZW5jb2RlQm9va21hcmtzSnNvbihleGlzdGluZykKICAgICAgICB9CiAgICB9CgogICAgc3VzcGVuZCBmdW4gZGVsZXRlQm9va21hcmsoYm9va21hcmtJZDogU3RyaW5nKSB7CiAgICAgICAgY29udGV4dC5xcnlwdFZhdWx0RGF0YVN0b3JlLmVkaXQgeyBwcmVmcyAtPgogICAgICAgICAgICB2YWwgZXhpc3RpbmcgPSBwcmVmc1tLRVlfQk9PS01BUktTX0pTT05dPy5sZXQoOjpwYXJzZUJvb2ttYXJrc0pzb24pLm9yRW1wdHkoKQogICAgICAgICAgICB2YWwgdXBkYXRlZCA9IGV4aXN0aW5nLmZpbHRlck5vdCB7IGl0LmlkID09IGJvb2ttYXJrSWQgfQogICAgICAgICAgICBwcmVmc1tLRVlfQk9PS01BUktTX0pTT05dID0gZW5jb2RlQm9va21hcmtzSnNvbih1cGRhdGVkKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBwYXJzZUJvb2ttYXJrc0pzb24ocmF3OiBTdHJpbmcpOiBMaXN0PEVuY3J5cHRlZEJvb2ttYXJrPiB7CiAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgdmFsIGFyciA9IEpTT05BcnJheShyYXcpCiAgICAgICAgICAgIGJ1aWxkTGlzdCB7CiAgICAgICAgICAgICAgICBmb3IgKGkgaW4gMCB1bnRpbCBhcnIubGVuZ3RoKCkpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgb2JqID0gYXJyLmdldEpTT05PYmplY3QoaSkKICAgICAgICAgICAgICAgICAgICBhZGQoCiAgICAgICAgICAgICAgICAgICAgICAgIEVuY3J5cHRlZEJvb2ttYXJrKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWQgPSBvYmoub3B0U3RyaW5nKCJpZCIpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdXNlcklkID0gImxvY2FsIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNpcGhlclBheWxvYWQgPSBvYmoub3B0U3RyaW5nKCJjaXBoZXJQYXlsb2FkIiksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpdiA9IG9iai5vcHRTdHJpbmcoIml2IiksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBrZXlGaW5nZXJwcmludCA9IG9iai5vcHRTdHJpbmcoImtleUZpbmdlcnByaW50IiksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjaXBoZXJTdWl0ZSA9IG9iai5vcHRTdHJpbmcoImNpcGhlclN1aXRlIiksCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9LmdldE9yRGVmYXVsdChlbXB0eUxpc3QoKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBlbmNvZGVCb29rbWFya3NKc29uKGxpc3Q6IExpc3Q8RW5jcnlwdGVkQm9va21hcms+KTogU3RyaW5nIHsKICAgICAgICB2YWwgYXJyID0gSlNPTkFycmF5KCkKICAgICAgICBsaXN0LmZvckVhY2ggeyBibSAtPgogICAgICAgICAgICBhcnIucHV0KAogICAgICAgICAgICAgICAgSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICBwdXQoImlkIiwgYm0uaWQpCiAgICAgICAgICAgICAgICAgICAgcHV0KCJjaXBoZXJQYXlsb2FkIiwgYm0uY2lwaGVyUGF5bG9hZCkKICAgICAgICAgICAgICAgICAgICBwdXQoIml2IiwgYm0uaXYpCiAgICAgICAgICAgICAgICAgICAgcHV0KCJrZXlGaW5nZXJwcmludCIsIGJtLmtleUZpbmdlcnByaW50KQogICAgICAgICAgICAgICAgICAgIHB1dCgiY2lwaGVyU3VpdGUiLCBibS5jaXBoZXJTdWl0ZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgKQogICAgICAgIH0KICAgICAgICByZXR1cm4gYXJyLnRvU3RyaW5nKCkKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIHZhbCBLRVlfU0VBUkNIX0VOR0lORSA9IHN0cmluZ1ByZWZlcmVuY2VzS2V5KCJkZWZhdWx0X3NlYXJjaF9lbmdpbmUiKQogICAgICAgIHByaXZhdGUgdmFsIEtFWV9BREJMT0NLID0gYm9vbGVhblByZWZlcmVuY2VzS2V5KCJhZGJsb2NrX2VuYWJsZWQiKQogICAgICAgIHByaXZhdGUgdmFsIEtFWV9DT09LSUVfSVNPTEFUSU9OID0gYm9vbGVhblByZWZlcmVuY2VzS2V5KCJjb29raWVfaXNvbGF0aW9uX2VuYWJsZWQiKQogICAgICAgIHByaXZhdGUgdmFsIEtFWV9IVFRQU19PTkxZID0gYm9vbGVhblByZWZlcmVuY2VzS2V5KCJodHRwc19vbmx5X2VuYWJsZWQiKQogICAgICAgIHByaXZhdGUgdmFsIEtFWV9BTlRJX01JVE0gPSBib29sZWFuUHJlZmVyZW5jZXNLZXkoImFudGlfbWl0bV9ndWFyZF9lbmFibGVkIikKICAgICAgICBwcml2YXRlIHZhbCBLRVlfRE9IX0VOQUJMRUQgPSBib29sZWFuUHJlZmVyZW5jZXNLZXkoImRvaF9lbmFibGVkIikKICAgICAgICBwcml2YXRlIHZhbCBLRVlfU0NSRUVOX1NISUVMRCA9IGJvb2xlYW5QcmVmZXJlbmNlc0tleSgic2NyZWVuX3NoaWVsZF9lbmFibGVkIikKICAgICAgICBwcml2YXRlIHZhbCBLRVlfR1VBUkRfTE9DSyA9IGJvb2xlYW5QcmVmZXJlbmNlc0tleSgiZ3VhcmRfcGFnZV9sb2NrX2VuYWJsZWQiKQogICAgICAgIHByaXZhdGUgdmFsIEtFWV9HVUFSRF9QSU5fSEFTSCA9IHN0cmluZ1ByZWZlcmVuY2VzS2V5KCJndWFyZF9waW5faGFzaCIpCiAgICAgICAgcHJpdmF0ZSB2YWwgS0VZX0NPTVBBQ1RfTUVNT1JZID0gYm9vbGVhblByZWZlcmVuY2VzS2V5KCJjb21wYWN0X21lbW9yeV9lbmFibGVkIikKICAgICAgICBwcml2YXRlIHZhbCBLRVlfQkFDS0dST1VORF9TSElFTEQgPSBib29sZWFuUHJlZmVyZW5jZXNLZXkoImJhY2tncm91bmRfc2hpZWxkX2VuYWJsZWQiKQogICAgICAgIHByaXZhdGUgdmFsIEtFWV9EQVJLX1dFQiA9IGJvb2xlYW5QcmVmZXJlbmNlc0tleSgiZGFya19tb2RlX3dlYl9lbmFibGVkIikKICAgICAgICBwcml2YXRlIHZhbCBLRVlfS0RGX1NBTFQgPSBzdHJpbmdQcmVmZXJlbmNlc0tleSgia2RmX3NhbHQiKQogICAgICAgIHByaXZhdGUgdmFsIEtFWV9QQVNTUEhSQVNFX1ZFUklGSUVSID0gc3RyaW5nUHJlZmVyZW5jZXNLZXkoInBhc3NwaHJhc2VfdmVyaWZpZXIiKQogICAgICAgIHByaXZhdGUgdmFsIEtFWV9CT09LTUFSS1NfSlNPTiA9IHN0cmluZ1ByZWZlcmVuY2VzS2V5KCJlbmNyeXB0ZWRfYm9va21hcmtzX2pzb24iKQogICAgfQp9Cg==
+package com.example.data
+
+import android.content.Context
+import androidx.datastore.core.DataStore
+import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.booleanPreferencesKey
+import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.datastore.preferences.preferencesDataStore
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.map
+import org.json.JSONArray
+import org.json.JSONObject
+import java.util.UUID
+
+private val Context.qryptVaultDataStore: DataStore<Preferences> by preferencesDataStore(
+    name = "qryptweb_local_zk_vault"
+)
+
+/**
+ * Device-local encrypted vault store used when browsing without Google Sign-In.
+ * Bookmarks are still encrypted client-side by ZeroKnowledgeVault (AES-256-GCM) before
+ * being serialized here, and zero Firestore requests are made while unauthenticated.
+ */
+class LocalVaultStore(private val context: Context) {
+
+    fun observeProfile(): Flow<VaultProfile> = context.qryptVaultDataStore.data.map { prefs ->
+        VaultProfile(
+            userId = "local",
+            defaultSearchEngine = prefs[KEY_SEARCH_ENGINE] ?: "startpage",
+            adBlockEnabled = prefs[KEY_ADBLOCK] ?: true,
+            cookieIsolationEnabled = prefs[KEY_COOKIE_ISOLATION] ?: true,
+            httpsOnlyEnabled = prefs[KEY_HTTPS_ONLY] ?: true,
+            antiMitmGuardEnabled = prefs[KEY_ANTI_MITM] ?: true,
+            dohEnabled = prefs[KEY_DOH_ENABLED] ?: true,
+            screenShieldEnabled = prefs[KEY_SCREEN_SHIELD] ?: true,
+            guardPageLockEnabled = prefs[KEY_GUARD_LOCK] ?: true,
+            guardPinHash = prefs[KEY_GUARD_PIN_HASH],
+            compactMemoryEnabled = prefs[KEY_COMPACT_MEMORY] ?: true,
+            backgroundShieldEnabled = prefs[KEY_BACKGROUND_SHIELD] ?: true,
+            darkModeWebEnabled = prefs[KEY_DARK_WEB] ?: true,
+            kdfSalt = prefs[KEY_KDF_SALT],
+            passphraseVerifier = prefs[KEY_PASSPHRASE_VERIFIER],
+        )
+    }
+
+    suspend fun saveProfile(profile: VaultProfile) {
+        context.qryptVaultDataStore.edit { prefs ->
+            prefs[KEY_SEARCH_ENGINE] = profile.defaultSearchEngine
+            prefs[KEY_ADBLOCK] = profile.adBlockEnabled
+            prefs[KEY_COOKIE_ISOLATION] = profile.cookieIsolationEnabled
+            prefs[KEY_HTTPS_ONLY] = profile.httpsOnlyEnabled
+            prefs[KEY_ANTI_MITM] = profile.antiMitmGuardEnabled
+            prefs[KEY_DOH_ENABLED] = profile.dohEnabled
+            prefs[KEY_SCREEN_SHIELD] = profile.screenShieldEnabled
+            prefs[KEY_GUARD_LOCK] = profile.guardPageLockEnabled
+            if (profile.guardPinHash != null) prefs[KEY_GUARD_PIN_HASH] = profile.guardPinHash
+            else prefs.remove(KEY_GUARD_PIN_HASH)
+            prefs[KEY_COMPACT_MEMORY] = profile.compactMemoryEnabled
+            prefs[KEY_BACKGROUND_SHIELD] = profile.backgroundShieldEnabled
+            prefs[KEY_DARK_WEB] = profile.darkModeWebEnabled
+            if (profile.kdfSalt != null) prefs[KEY_KDF_SALT] = profile.kdfSalt
+            else prefs.remove(KEY_KDF_SALT)
+            if (profile.passphraseVerifier != null) prefs[KEY_PASSPHRASE_VERIFIER] = profile.passphraseVerifier
+            else prefs.remove(KEY_PASSPHRASE_VERIFIER)
+        }
+    }
+
+    fun observeEncryptedBookmarks(): Flow<List<EncryptedBookmark>> =
+        context.qryptVaultDataStore.data.map { prefs ->
+            val raw = prefs[KEY_BOOKMARKS_JSON] ?: return@map emptyList()
+            parseBookmarksJson(raw)
+        }
+
+    suspend fun addEncryptedBookmark(
+        cipherPayload: String,
+        iv: String,
+        keyFingerprint: String,
+        cipherSuite: String,
+    ) {
+        context.qryptVaultDataStore.edit { prefs ->
+            val existing = prefs[KEY_BOOKMARKS_JSON]?.let(::parseBookmarksJson).orEmpty().toMutableList()
+            existing.add(
+                EncryptedBookmark(
+                    id = "local_${UUID.randomUUID().toString().take(8)}",
+                    userId = "local",
+                    cipherPayload = cipherPayload,
+                    iv = iv,
+                    keyFingerprint = keyFingerprint,
+                    cipherSuite = cipherSuite,
+                )
+            )
+            prefs[KEY_BOOKMARKS_JSON] = encodeBookmarksJson(existing)
+        }
+    }
+
+    suspend fun deleteBookmark(bookmarkId: String) {
+        context.qryptVaultDataStore.edit { prefs ->
+            val existing = prefs[KEY_BOOKMARKS_JSON]?.let(::parseBookmarksJson).orEmpty()
+            val updated = existing.filterNot { it.id == bookmarkId }
+            prefs[KEY_BOOKMARKS_JSON] = encodeBookmarksJson(updated)
+        }
+    }
+
+    private fun parseBookmarksJson(raw: String): List<EncryptedBookmark> {
+        return runCatching {
+            val arr = JSONArray(raw)
+            buildList {
+                for (i in 0 until arr.length()) {
+                    val obj = arr.getJSONObject(i)
+                    add(
+                        EncryptedBookmark(
+                            id = obj.optString("id"),
+                            userId = "local",
+                            cipherPayload = obj.optString("cipherPayload"),
+                            iv = obj.optString("iv"),
+                            keyFingerprint = obj.optString("keyFingerprint"),
+                            cipherSuite = obj.optString("cipherSuite"),
+                        )
+                    )
+                }
+            }
+        }.getOrDefault(emptyList())
+    }
+
+    private fun encodeBookmarksJson(list: List<EncryptedBookmark>): String {
+        val arr = JSONArray()
+        list.forEach { bm ->
+            arr.put(
+                JSONObject().apply {
+                    put("id", bm.id)
+                    put("cipherPayload", bm.cipherPayload)
+                    put("iv", bm.iv)
+                    put("keyFingerprint", bm.keyFingerprint)
+                    put("cipherSuite", bm.cipherSuite)
+                }
+            )
+        }
+        return arr.toString()
+    }
+
+    companion object {
+        private val KEY_SEARCH_ENGINE = stringPreferencesKey("default_search_engine")
+        private val KEY_ADBLOCK = booleanPreferencesKey("adblock_enabled")
+        private val KEY_COOKIE_ISOLATION = booleanPreferencesKey("cookie_isolation_enabled")
+        private val KEY_HTTPS_ONLY = booleanPreferencesKey("https_only_enabled")
+        private val KEY_ANTI_MITM = booleanPreferencesKey("anti_mitm_guard_enabled")
+        private val KEY_DOH_ENABLED = booleanPreferencesKey("doh_enabled")
+        private val KEY_SCREEN_SHIELD = booleanPreferencesKey("screen_shield_enabled")
+        private val KEY_GUARD_LOCK = booleanPreferencesKey("guard_page_lock_enabled")
+        private val KEY_GUARD_PIN_HASH = stringPreferencesKey("guard_pin_hash")
+        private val KEY_COMPACT_MEMORY = booleanPreferencesKey("compact_memory_enabled")
+        private val KEY_BACKGROUND_SHIELD = booleanPreferencesKey("background_shield_enabled")
+        private val KEY_DARK_WEB = booleanPreferencesKey("dark_mode_web_enabled")
+        private val KEY_KDF_SALT = stringPreferencesKey("kdf_salt")
+        private val KEY_PASSPHRASE_VERIFIER = stringPreferencesKey("passphrase_verifier")
+        private val KEY_BOOKMARKS_JSON = stringPreferencesKey("encrypted_bookmarks_json")
+    }
+}
