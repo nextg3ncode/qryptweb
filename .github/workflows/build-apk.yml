@@ -2,8 +2,6 @@ name: Build & Force-Sign Android APK
 
 on:
   workflow_dispatch:
-  push:
-    branches: [ main, master ]
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
@@ -192,6 +190,11 @@ jobs:
 
           SDK_PATH="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-}}"
           BUILD_TOOLS_DIR="$(find "$SDK_PATH/build-tools" -mindepth 1 -maxdepth 1 -type d 2>/dev/null | sort -V | tail -n 1)"
+          if [ -z "$BUILD_TOOLS_DIR" ] || [ ! -x "$BUILD_TOOLS_DIR/apksigner" ]; then
+            echo "[WARN] apksigner not found yet -> installing build-tools;34.0.0 via sdkmanager..."
+            yes | sdkmanager "build-tools;34.0.0" >/dev/null 2>&1 || true
+            BUILD_TOOLS_DIR="$(find "$SDK_PATH/build-tools" -mindepth 1 -maxdepth 1 -type d 2>/dev/null | sort -V | tail -n 1)"
+          fi
           if [ -z "$BUILD_TOOLS_DIR" ] || [ ! -x "$BUILD_TOOLS_DIR/apksigner" ]; then
             echo "[ERROR] Android build-tools apksigner not found under $SDK_PATH/build-tools"
             exit 1
