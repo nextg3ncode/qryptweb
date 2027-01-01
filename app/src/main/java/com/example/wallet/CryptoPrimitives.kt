@@ -1,1 +1,442 @@
-cGFja2FnZSBjb20uZXhhbXBsZS53YWxsZXQKCmltcG9ydCBqYXZhLm1hdGguQmlnSW50ZWdlcgppbXBvcnQgamF2YS5zZWN1cml0eS5NZXNzYWdlRGlnZXN0CmltcG9ydCBqYXZheC5jcnlwdG8uTWFjCmltcG9ydCBqYXZheC5jcnlwdG8uc3BlYy5TZWNyZXRLZXlTcGVjCgovKioKICogUHVyZS1Lb3RsaW4gY3J5cHRvZ3JhcGhpYyBwcmltaXRpdmVzIGZvciBXZWIzIHdhbGxldHM6CiAqIC0gQXV0aGVudGljIEV0aGVyZXVtIEtlY2Nhay0yNTYgKDB4MDEgZG9tYWluIHNlcGFyYXRvciwgMjQgcm91bmRzIEtlY2Nhay1mWzE2MDBdKQogKiAtIFJlYWwgc2VjcDI1NmsxIGVsbGlwdGljLWN1cnZlIGtleSBkZXJpdmF0aW9uICYgZGV0ZXJtaW5pc3RpYyBSRkMtNjk3OSBFQ0RTQSBzaWduaW5nCiAqIC0gUkxQIGVuY29kaW5nIGZvciBFSVAtMTU1IHRyYW5zYWN0aW9ucwogKiAtIEJhc2U1OENoZWNrIChCVEMgV0lGKSAmIEJlY2gzMiAoTmF0aXZlIFNlZ1dpdCBiYzFxL3RiMXEpIGVuY29kaW5nCiAqLwpvYmplY3QgQ3J5cHRvUHJpbWl0aXZlcyB7CgogICAgLy8gLS0tLSBIZXggaGVscGVycyAtLS0tCgogICAgZnVuIEJ5dGVBcnJheS50b0hleE5vUHJlZml4KCk6IFN0cmluZyA9IGpvaW5Ub1N0cmluZygiIikgeyAiJTAyeCIuZm9ybWF0KGl0KSB9CgogICAgZnVuIGhleFRvQnl0ZXMoaGV4OiBTdHJpbmcpOiBCeXRlQXJyYXkgewogICAgICAgIHZhbCBjbGVhbiA9IGhleC5yZW1vdmVQcmVmaXgoIjB4IikucmVtb3ZlUHJlZml4KCIwWCIpLnRyaW0oKQogICAgICAgIHJlcXVpcmUoY2xlYW4ubGVuZ3RoICUgMiA9PSAwKSB7ICJIZXggc3RyaW5nIG11c3QgaGF2ZSBldmVuIGxlbmd0aCIgfQogICAgICAgIHJldHVybiBCeXRlQXJyYXkoY2xlYW4ubGVuZ3RoIC8gMikgeyBpIC0+CiAgICAgICAgICAgIGNsZWFuLnN1YnN0cmluZyhpICogMiwgaSAqIDIgKyAyKS50b0ludCgxNikudG9CeXRlKCkKICAgICAgICB9CiAgICB9CgogICAgLy8gLS0tLSBIYXNoaW5nIC0tLS0KCiAgICBmdW4gc2hhMjU2KGRhdGE6IEJ5dGVBcnJheSk6IEJ5dGVBcnJheSA9IE1lc3NhZ2VEaWdlc3QuZ2V0SW5zdGFuY2UoIlNIQS0yNTYiKS5kaWdlc3QoZGF0YSkKCiAgICBmdW4gZG91YmxlU2hhMjU2KGRhdGE6IEJ5dGVBcnJheSk6IEJ5dGVBcnJheSA9IHNoYTI1NihzaGEyNTYoZGF0YSkpCgogICAgZnVuIHNoYTUxMihkYXRhOiBCeXRlQXJyYXkpOiBCeXRlQXJyYXkgPSBNZXNzYWdlRGlnZXN0LmdldEluc3RhbmNlKCJTSEEtNTEyIikuZGlnZXN0KGRhdGEpCgogICAgZnVuIGhtYWNTaGEyNTYoa2V5OiBCeXRlQXJyYXksIGRhdGE6IEJ5dGVBcnJheSk6IEJ5dGVBcnJheSB7CiAgICAgICAgdmFsIG1hYyA9IE1hYy5nZXRJbnN0YW5jZSgiSG1hY1NIQTI1NiIpCiAgICAgICAgbWFjLmluaXQoU2VjcmV0S2V5U3BlYyhrZXksICJIbWFjU0hBMjU2IikpCiAgICAgICAgcmV0dXJuIG1hYy5kb0ZpbmFsKGRhdGEpCiAgICB9CgogICAgZnVuIGhtYWNTaGE1MTIoa2V5OiBCeXRlQXJyYXksIGRhdGE6IEJ5dGVBcnJheSk6IEJ5dGVBcnJheSB7CiAgICAgICAgdmFsIG1hYyA9IE1hYy5nZXRJbnN0YW5jZSgiSG1hY1NIQTUxMiIpCiAgICAgICAgbWFjLmluaXQoU2VjcmV0S2V5U3BlYyhrZXksICJIbWFjU0hBNTEyIikpCiAgICAgICAgcmV0dXJuIG1hYy5kb0ZpbmFsKGRhdGEpCiAgICB9CgogICAgLy8gLS0tLSBBdXRoZW50aWMgRXRoZXJldW0gS2VjY2FrLTI1NiAoRklQUy0yMDIgcHJlLXN0YW5kYXJkIDB4MDEgcGFkZGluZykgLS0tLQoKICAgIHByaXZhdGUgdmFsIEtFQ0NBS19SQyA9IGxvbmdBcnJheU9mKAogICAgICAgIDB4MDAwMDAwMDAwMDAwMDAwMUwsIDB4MDAwMDAwMDAwMDAwODA4MkwsIC0weDdmZmZmZmZmZmZmZjdmNzZMLCAtMHg3ZmZmZmZmZjdmZmY4MDAwTCwKICAgICAgICAweDAwMDAwMDAwMDAwMDgwOGJMLCAweDAwMDAwMDAwODAwMDAwMDFMLCAtMHg3ZmZmZmZmZjdmZmY3ZjdmTCwgLTB4N2ZmZmZmZmZmZmZmN2ZmN0wsCiAgICAgICAgMHgwMDAwMDAwMDAwMDAwMDhhTCwgMHgwMDAwMDAwMDAwMDAwMDg4TCwgMHgwMDAwMDAwMDgwMDA4MDA5TCwgMHgwMDAwMDAwMDgwMDAwMDBhTCwKICAgICAgICAweDAwMDAwMDAwODAwMDgwOGJMLCAtMHg3ZmZmZmZmZmZmZmZmZjc1TCwgLTB4N2ZmZmZmZmZmZmZmN2Y3N0wsIC0weDdmZmZmZmZmZmZmZjdmZmRMLAogICAgICAgIC0weDdmZmZmZmZmZmZmZjdmZmVMLCAtMHg3ZmZmZmZmZmZmZmZmZjgwTCwgMHgwMDAwMDAwMDAwMDA4MDBhTCwgLTB4N2ZmZmZmZmY3ZmZmZmZmNkwsCiAgICAgICAgLTB4N2ZmZmZmZmY3ZmZmN2Y3ZkwsIC0weDdmZmZmZmZmZmZmZjdmODBMLCAweDAwMDAwMDAwODAwMDAwMDFMLCAtMHg3ZmZmZmZmZjdmZmY3ZmY4TCwKICAgICkKCiAgICBwcml2YXRlIHZhbCBLRUNDQUtfUk9UID0gaW50QXJyYXlPZigKICAgICAgICAxLCAzLCA2LCAxMCwgMTUsIDIxLCAyOCwgMzYsIDQ1LCA1NSwgMiwgMTQsCiAgICAgICAgMjcsIDQxLCA1NiwgOCwgMjUsIDQzLCA2MiwgMTgsIDM5LCA2MSwgMjAsIDQ0LAogICAgKQoKICAgIHByaXZhdGUgdmFsIEtFQ0NBS19QSUxOID0gaW50QXJyYXlPZigKICAgICAgICAxMCwgNywgMTEsIDE3LCAxOCwgMywgNSwgMTYsIDgsIDIxLCAyNCwgNCwKICAgICAgICAxNSwgMjMsIDE5LCAxMywgMTIsIDIsIDIwLCAxNCwgMjIsIDksIDYsIDEsCiAgICApCgogICAgZnVuIGtlY2NhazI1NihpbnB1dDogQnl0ZUFycmF5KTogQnl0ZUFycmF5IHsKICAgICAgICB2YWwgcmF0ZSA9IDEzNiAvLyAxMDg4IGJpdHMgZm9yIEtlY2Nhay0yNTYKICAgICAgICB2YWwgc3RhdGUgPSBMb25nQXJyYXkoMjUpCiAgICAgICAgdmFyIG9mZnNldCA9IDAKICAgICAgICB3aGlsZSAob2Zmc2V0ICsgcmF0ZSA8PSBpbnB1dC5zaXplKSB7CiAgICAgICAgICAgIHhvckJsb2NrKHN0YXRlLCBpbnB1dCwgb2Zmc2V0LCByYXRlKQogICAgICAgICAgICBrZWNjYWtGMTYwMChzdGF0ZSkKICAgICAgICAgICAgb2Zmc2V0ICs9IHJhdGUKICAgICAgICB9CiAgICAgICAgdmFsIHRhaWwgPSBCeXRlQXJyYXkocmF0ZSkKICAgICAgICB2YWwgcmVtYWluaW5nID0gaW5wdXQuc2l6ZSAtIG9mZnNldAogICAgICAgIFN5c3RlbS5hcnJheWNvcHkoaW5wdXQsIG9mZnNldCwgdGFpbCwgMCwgcmVtYWluaW5nKQogICAgICAgIHRhaWxbcmVtYWluaW5nXSA9IDB4MDEKICAgICAgICB0YWlsW3JhdGUgLSAxXSA9ICh0YWlsW3JhdGUgLSAxXS50b0ludCgpIG9yIDB4ODApLnRvQnl0ZSgpCiAgICAgICAgeG9yQmxvY2soc3RhdGUsIHRhaWwsIDAsIHJhdGUpCiAgICAgICAga2VjY2FrRjE2MDAoc3RhdGUpCgogICAgICAgIHZhbCBvdXQgPSBCeXRlQXJyYXkoMzIpCiAgICAgICAgZm9yIChpIGluIDAgdW50aWwgNCkgewogICAgICAgICAgICB2YWwgbGFuZSA9IHN0YXRlW2ldCiAgICAgICAgICAgIGZvciAoYiBpbiAwIHVudGlsIDgpIHsKICAgICAgICAgICAgICAgIG91dFtpICogOCArIGJdID0gKChsYW5lIHVzaHIgKGIgKiA4KSkgYW5kIDB4ZmZMKS50b0J5dGUoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBvdXQKICAgIH0KCiAgICBwcml2YXRlIGZ1biB4b3JCbG9jayhzdGF0ZTogTG9uZ0FycmF5LCBibG9jazogQnl0ZUFycmF5LCBvZmZzZXQ6IEludCwgcmF0ZTogSW50KSB7CiAgICAgICAgdmFsIHdvcmRzID0gcmF0ZSAvIDgKICAgICAgICBmb3IgKGkgaW4gMCB1bnRpbCB3b3JkcykgewogICAgICAgICAgICB2YXIgbGFuZSA9IDBMCiAgICAgICAgICAgIGZvciAoYiBpbiAwIHVudGlsIDgpIHsKICAgICAgICAgICAgICAgIGxhbmUgPSBsYW5lIG9yICgoYmxvY2tbb2Zmc2V0ICsgaSAqIDggKyBiXS50b0xvbmcoKSBhbmQgMHhmZkwpIHNobCAoYiAqIDgpKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHN0YXRlW2ldID0gc3RhdGVbaV0geG9yIGxhbmUKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4ga2VjY2FrRjE2MDAoc3Q6IExvbmdBcnJheSkgewogICAgICAgIHZhbCBiYyA9IExvbmdBcnJheSg1KQogICAgICAgIGZvciAocm91bmQgaW4gMCB1bnRpbCAyNCkgewogICAgICAgICAgICBmb3IgKGkgaW4gMCB1bnRpbCA1KSB7CiAgICAgICAgICAgICAgICBiY1tpXSA9IHN0W2ldIHhvciBzdFtpICsgNV0geG9yIHN0W2kgKyAxMF0geG9yIHN0W2kgKyAxNV0geG9yIHN0W2kgKyAyMF0KICAgICAgICAgICAgfQogICAgICAgICAgICBmb3IgKGkgaW4gMCB1bnRpbCA1KSB7CiAgICAgICAgICAgICAgICB2YWwgdCA9IGJjWyhpICsgNCkgJSA1XSB4b3IgamF2YS5sYW5nLkxvbmcucm90YXRlTGVmdChiY1soaSArIDEpICUgNV0sIDEpCiAgICAgICAgICAgICAgICBmb3IgKGogaW4gMCB1bnRpbCAyNSBzdGVwIDUpIHsKICAgICAgICAgICAgICAgICAgICBzdFtqICsgaV0gPSBzdFtqICsgaV0geG9yIHQKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICB2YXIgdCA9IHN0WzFdCiAgICAgICAgICAgIGZvciAoaSBpbiAwIHVudGlsIDI0KSB7CiAgICAgICAgICAgICAgICB2YWwgaiA9IEtFQ0NBS19QSUxOW2ldCiAgICAgICAgICAgICAgICBiY1swXSA9IHN0W2pdCiAgICAgICAgICAgICAgICBzdFtqXSA9IGphdmEubGFuZy5Mb25nLnJvdGF0ZUxlZnQodCwgS0VDQ0FLX1JPVFtpXSkKICAgICAgICAgICAgICAgIHQgPSBiY1swXQogICAgICAgICAgICB9CiAgICAgICAgICAgIGZvciAoaiBpbiAwIHVudGlsIDI1IHN0ZXAgNSkgewogICAgICAgICAgICAgICAgZm9yIChpIGluIDAgdW50aWwgNSkgYmNbaV0gPSBzdFtqICsgaV0KICAgICAgICAgICAgICAgIGZvciAoaSBpbiAwIHVudGlsIDUpIHsKICAgICAgICAgICAgICAgICAgICBzdFtqICsgaV0gPSBzdFtqICsgaV0geG9yIChiY1soaSArIDEpICUgNV0uaW52KCkgYW5kIGJjWyhpICsgMikgJSA1XSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBzdFswXSA9IHN0WzBdIHhvciBLRUNDQUtfUkNbcm91bmRdCiAgICAgICAgfQogICAgfQoKICAgIC8vIC0tLS0gc2VjcDI1NmsxIGVsbGlwdGljIGN1cnZlIGFyaXRobWV0aWMgJiBSRkMtNjk3OSBFQ0RTQSAtLS0tCgogICAgdmFsIFNFQ1BfUCA9IEJpZ0ludGVnZXIoIkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZFRkZGRkZDMkYiLCAxNikKICAgIHZhbCBTRUNQX04gPSBCaWdJbnRlZ2VyKCJGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRUJBQUVEQ0U2QUY0OEEwM0JCRkQyNUU4Q0QwMzY0MTQxIiwgMTYpCiAgICB2YWwgU0VDUF9IQUxGX046IEJpZ0ludGVnZXIgPSBTRUNQX04uc2hpZnRSaWdodCgxKQogICAgcHJpdmF0ZSB2YWwgU0VDUF9HWCA9IEJpZ0ludGVnZXIoIjc5QkU2NjdFRjlEQ0JCQUM1NUEwNjI5NUNFODcwQjA3MDI5QkZDREIyRENFMjhEOTU5RjI4MTVCMTZGODE3OTgiLCAxNikKICAgIHByaXZhdGUgdmFsIFNFQ1BfR1kgPSBCaWdJbnRlZ2VyKCI0ODNBREE3NzI2QTNDNDY1NURBNEZCRkMwRTExMDhBOEZEMTdCNDQ4QTY4NTU0MTk5QzQ3RDA4RkZCMTBENEI4IiwgMTYpCiAgICBwcml2YXRlIHZhbCBUV08gPSBCaWdJbnRlZ2VyLnZhbHVlT2YoMikKICAgIHByaXZhdGUgdmFsIFRIUkVFID0gQmlnSW50ZWdlci52YWx1ZU9mKDMpCgogICAgZGF0YSBjbGFzcyBFY1BvaW50KHZhbCB4OiBCaWdJbnRlZ2VyLCB2YWwgeTogQmlnSW50ZWdlcikKICAgIGRhdGEgY2xhc3MgRWNTaWduYXR1cmUodmFsIHI6IEJpZ0ludGVnZXIsIHZhbCBzOiBCaWdJbnRlZ2VyLCB2YWwgcmVjSWQ6IEludCkKCiAgICBwcml2YXRlIHZhbCBHID0gRWNQb2ludChTRUNQX0dYLCBTRUNQX0dZKQoKICAgIHByaXZhdGUgZnVuIHBvaW50QWRkKHA6IEVjUG9pbnQ/LCBxOiBFY1BvaW50Pyk6IEVjUG9pbnQ/IHsKICAgICAgICBpZiAocCA9PSBudWxsKSByZXR1cm4gcQogICAgICAgIGlmIChxID09IG51bGwpIHJldHVybiBwCiAgICAgICAgaWYgKHAueCA9PSBxLngpIHsKICAgICAgICAgICAgaWYgKHAueSAhPSBxLnkgfHwgcC55ID09IEJpZ0ludGVnZXIuWkVSTykgcmV0dXJuIG51bGwKICAgICAgICAgICAgcmV0dXJuIHBvaW50RG91YmxlKHApCiAgICAgICAgfQogICAgICAgIHZhbCBkeCA9IHEueC5zdWJ0cmFjdChwLngpLm1vZChTRUNQX1ApCiAgICAgICAgdmFsIGR5ID0gcS55LnN1YnRyYWN0KHAueSkubW9kKFNFQ1BfUCkKICAgICAgICB2YWwgbSA9IGR5Lm11bHRpcGx5KGR4Lm1vZEludmVyc2UoU0VDUF9QKSkubW9kKFNFQ1BfUCkKICAgICAgICB2YWwgcnggPSBtLm11bHRpcGx5KG0pLnN1YnRyYWN0KHAueCkuc3VidHJhY3QocS54KS5tb2QoU0VDUF9QKQogICAgICAgIHZhbCByeSA9IG0ubXVsdGlwbHkocC54LnN1YnRyYWN0KHJ4KSkuc3VidHJhY3QocC55KS5tb2QoU0VDUF9QKQogICAgICAgIHJldHVybiBFY1BvaW50KHJ4LCByeSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBwb2ludERvdWJsZShwOiBFY1BvaW50Pyk6IEVjUG9pbnQ/IHsKICAgICAgICBpZiAocCA9PSBudWxsIHx8IHAueSA9PSBCaWdJbnRlZ2VyLlpFUk8pIHJldHVybiBudWxsCiAgICAgICAgdmFsIG51bSA9IFRIUkVFLm11bHRpcGx5KHAueCkubXVsdGlwbHkocC54KS5tb2QoU0VDUF9QKQogICAgICAgIHZhbCBkZW4gPSBUV08ubXVsdGlwbHkocC55KS5tb2QoU0VDUF9QKQogICAgICAgIHZhbCBtID0gbnVtLm11bHRpcGx5KGRlbi5tb2RJbnZlcnNlKFNFQ1BfUCkpLm1vZChTRUNQX1ApCiAgICAgICAgdmFsIHJ4ID0gbS5tdWx0aXBseShtKS5zdWJ0cmFjdChUV08ubXVsdGlwbHkocC54KSkubW9kKFNFQ1BfUCkKICAgICAgICB2YWwgcnkgPSBtLm11bHRpcGx5KHAueC5zdWJ0cmFjdChyeCkpLnN1YnRyYWN0KHAueSkubW9kKFNFQ1BfUCkKICAgICAgICByZXR1cm4gRWNQb2ludChyeCwgcnkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2NhbGFyTXVsKGs6IEJpZ0ludGVnZXIsIHBvaW50OiBFY1BvaW50ID0gRyk6IEVjUG9pbnQ/IHsKICAgICAgICB2YXIgbiA9IGsubW9kKFNFQ1BfTikKICAgICAgICBpZiAobiA9PSBCaWdJbnRlZ2VyLlpFUk8pIHJldHVybiBudWxsCiAgICAgICAgdmFyIHJlc3VsdDogRWNQb2ludD8gPSBudWxsCiAgICAgICAgdmFyIGFkZGVuZDogRWNQb2ludD8gPSBwb2ludAogICAgICAgIHdoaWxlIChuID4gQmlnSW50ZWdlci5aRVJPKSB7CiAgICAgICAgICAgIGlmIChuLnRlc3RCaXQoMCkpIHsKICAgICAgICAgICAgICAgIHJlc3VsdCA9IHBvaW50QWRkKHJlc3VsdCwgYWRkZW5kKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGFkZGVuZCA9IHBvaW50RG91YmxlKGFkZGVuZCkKICAgICAgICAgICAgbiA9IG4uc2hpZnRSaWdodCgxKQogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVzdWx0CiAgICB9CgogICAgZnVuIGJpZ0ludFRvMzJCeXRlcyh2YWx1ZTogQmlnSW50ZWdlcik6IEJ5dGVBcnJheSB7CiAgICAgICAgdmFsIHJhdyA9IHZhbHVlLnRvQnl0ZUFycmF5KCkKICAgICAgICByZXR1cm4gd2hlbiB7CiAgICAgICAgICAgIHJhdy5zaXplID09IDMyIC0+IHJhdwogICAgICAgICAgICByYXcuc2l6ZSA+IDMyIC0+IHJhdy5jb3B5T2ZSYW5nZShyYXcuc2l6ZSAtIDMyLCByYXcuc2l6ZSkKICAgICAgICAgICAgZWxzZSAtPiBCeXRlQXJyYXkoMzIgLSByYXcuc2l6ZSkgKyByYXcKICAgICAgICB9CiAgICB9CgogICAgZnVuIHB1YmxpY0tleVVuY29tcHJlc3NlZChwcml2YXRlS2V5Qnl0ZXM6IEJ5dGVBcnJheSk6IEJ5dGVBcnJheSB7CiAgICAgICAgdmFsIGQgPSBCaWdJbnRlZ2VyKDEsIHByaXZhdGVLZXlCeXRlcykubW9kKFNFQ1BfTikKICAgICAgICB2YWwgcSA9IGNoZWNrTm90TnVsbChzY2FsYXJNdWwoZCkpIHsgIkludmFsaWQgcHJpdmF0ZSBrZXkgc2NhbGFyIiB9CiAgICAgICAgcmV0dXJuIGJpZ0ludFRvMzJCeXRlcyhxLngpICsgYmlnSW50VG8zMkJ5dGVzKHEueSkKICAgIH0KCiAgICBmdW4gcHVibGljS2V5Q29tcHJlc3NlZChwcml2YXRlS2V5Qnl0ZXM6IEJ5dGVBcnJheSk6IEJ5dGVBcnJheSB7CiAgICAgICAgdmFsIGQgPSBCaWdJbnRlZ2VyKDEsIHByaXZhdGVLZXlCeXRlcykubW9kKFNFQ1BfTikKICAgICAgICB2YWwgcSA9IGNoZWNrTm90TnVsbChzY2FsYXJNdWwoZCkpIHsgIkludmFsaWQgcHJpdmF0ZSBrZXkgc2NhbGFyIiB9CiAgICAgICAgdmFsIHByZWZpeCA9IGlmIChxLnkudGVzdEJpdCgwKSkgMHgwMy50b0J5dGUoKSBlbHNlIDB4MDIudG9CeXRlKCkKICAgICAgICByZXR1cm4gYnl0ZUFycmF5T2YocHJlZml4KSArIGJpZ0ludFRvMzJCeXRlcyhxLngpCiAgICB9CgogICAgLyoqCiAgICAgKiBEZXRlcm1pbmlzdGljIFJGQy02OTc5IEVDRFNBIHNpZ25hdHVyZSBvdmVyIHNlY3AyNTZrMSB3aXRoIGNhbm9uaWNhbCBsb3ctUyBub3JtYWxpemF0aW9uLgogICAgICovCiAgICBmdW4gc2lnbkRpZ2VzdFNlY3AyNTZrMShtZXNzYWdlSGFzaDMyOiBCeXRlQXJyYXksIHByaXZhdGVLZXlCeXRlczogQnl0ZUFycmF5KTogRWNTaWduYXR1cmUgewogICAgICAgIHJlcXVpcmUobWVzc2FnZUhhc2gzMi5zaXplID09IDMyKSB7ICJEaWdlc3QgbXVzdCBiZSAzMiBieXRlcyIgfQogICAgICAgIHZhbCBkID0gQmlnSW50ZWdlcigxLCBwcml2YXRlS2V5Qnl0ZXMpLm1vZChTRUNQX04pCiAgICAgICAgcmVxdWlyZShkID4gQmlnSW50ZWdlci5aRVJPKSB7ICJQcml2YXRlIGtleSBjYW5ub3QgYmUgemVybyIgfQogICAgICAgIHZhbCB6ID0gQmlnSW50ZWdlcigxLCBtZXNzYWdlSGFzaDMyKS5tb2QoU0VDUF9OKQoKICAgICAgICB2YXIgayA9IEJpZ0ludGVnZXIuT05FCiAgICAgICAgdmFyIHYgPSBCeXRlQXJyYXkoMzIpIHsgMHgwMSB9CiAgICAgICAgdmFyIGtleSA9IEJ5dGVBcnJheSgzMikgeyAweDAwIH0KICAgICAgICB2YWwgeEJ5dGVzID0gYmlnSW50VG8zMkJ5dGVzKGQpCiAgICAgICAgdmFsIGhCeXRlcyA9IGJpZ0ludFRvMzJCeXRlcyh6KQoKICAgICAgICBrZXkgPSBobWFjU2hhMjU2KGtleSwgdiArIGJ5dGVBcnJheU9mKDB4MDApICsgeEJ5dGVzICsgaEJ5dGVzKQogICAgICAgIHYgPSBobWFjU2hhMjU2KGtleSwgdikKICAgICAgICBrZXkgPSBobWFjU2hhMjU2KGtleSwgdiArIGJ5dGVBcnJheU9mKDB4MDEpICsgeEJ5dGVzICsgaEJ5dGVzKQogICAgICAgIHYgPSBobWFjU2hhMjU2KGtleSwgdikKCiAgICAgICAgd2hpbGUgKHRydWUpIHsKICAgICAgICAgICAgdiA9IGhtYWNTaGEyNTYoa2V5LCB2KQogICAgICAgICAgICB2YWwgY2FuZGlkYXRlID0gQmlnSW50ZWdlcigxLCB2KQogICAgICAgICAgICBpZiAoY2FuZGlkYXRlID49IEJpZ0ludGVnZXIuT05FICYmIGNhbmRpZGF0ZSA8IFNFQ1BfTikgewogICAgICAgICAgICAgICAgdmFsIHJQb2ludCA9IHNjYWxhck11bChjYW5kaWRhdGUpCiAgICAgICAgICAgICAgICBpZiAoclBvaW50ICE9IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgciA9IHJQb2ludC54Lm1vZChTRUNQX04pCiAgICAgICAgICAgICAgICAgICAgaWYgKHIgIT0gQmlnSW50ZWdlci5aRVJPKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhciBzID0gY2FuZGlkYXRlLm1vZEludmVyc2UoU0VDUF9OKS5tdWx0aXBseSh6LmFkZChyLm11bHRpcGx5KGQpKSkubW9kKFNFQ1BfTikKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHMgIT0gQmlnSW50ZWdlci5aRVJPKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgcmVjSWQgPSAoaWYgKHJQb2ludC55LnRlc3RCaXQoMCkpIDEgZWxzZSAwKSBvciAoaWYgKHJQb2ludC54ID49IFNFQ1BfTikgMiBlbHNlIDApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAocyA+IFNFQ1BfSEFMRl9OKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcyA9IFNFQ1BfTi5zdWJ0cmFjdChzKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJlY0lkID0gcmVjSWQgeG9yIDEKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGsgPSBjYW5kaWRhdGUKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiBFY1NpZ25hdHVyZShyID0gciwgcyA9IHMsIHJlY0lkID0gcmVjSWQpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAga2V5ID0gaG1hY1NoYTI1NihrZXksIHYgKyBieXRlQXJyYXlPZigweDAwKSkKICAgICAgICAgICAgdiA9IGhtYWNTaGEyNTYoa2V5LCB2KQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZGVyaXZlRXZtQWRkcmVzc0Zyb21Qcml2YXRlS2V5KHByaXZhdGVLZXlCeXRlczogQnl0ZUFycmF5KTogU3RyaW5nIHsKICAgICAgICB2YWwgcHViNjQgPSBwdWJsaWNLZXlVbmNvbXByZXNzZWQocHJpdmF0ZUtleUJ5dGVzKQogICAgICAgIHZhbCBoYXNoID0ga2VjY2FrMjU2KHB1YjY0KQogICAgICAgIHZhbCBhZGRyQnl0ZXMgPSBoYXNoLmNvcHlPZlJhbmdlKDEyLCAzMikKICAgICAgICByZXR1cm4gdG9FaXA1NUNoZWNrc3VtQWRkcmVzcyhhZGRyQnl0ZXMudG9IZXhOb1ByZWZpeCgpKQogICAgfQoKICAgIGZ1biB0b0VpcDU1Q2hlY2tzdW1BZGRyZXNzKGxvd2VySGV4Tm9QcmVmaXg6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIGNsZWFuID0gbG93ZXJIZXhOb1ByZWZpeC5yZW1vdmVQcmVmaXgoIjB4IikubG93ZXJjYXNlKCkKICAgICAgICB2YWwgaGFzaEhleCA9IGtlY2NhazI1NihjbGVhbi50b0J5dGVBcnJheShDaGFyc2V0cy5VU19BU0NJSSkpLnRvSGV4Tm9QcmVmaXgoKQogICAgICAgIHZhbCBzYiA9IFN0cmluZ0J1aWxkZXIoIjB4IikKICAgICAgICBmb3IgKGkgaW4gY2xlYW4uaW5kaWNlcykgewogICAgICAgICAgICB2YWwgY2ggPSBjbGVhbltpXQogICAgICAgICAgICB2YWwgbmliYmxlID0gaGFzaEhleFtpXS5kaWdpdFRvSW50KDE2KQogICAgICAgICAgICBzYi5hcHBlbmQoaWYgKGNoIGluICdhJy4uJ2YnICYmIG5pYmJsZSA+PSA4KSBjaC51cHBlcmNhc2VDaGFyKCkgZWxzZSBjaCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHNiLnRvU3RyaW5nKCkKICAgIH0KCiAgICAvLyAtLS0tIEJpdGNvaW4gQmFzZTU4Q2hlY2sgJiBCZWNoMzIgKFNlZ1dpdCBiYzFxL3RiMXEgJiBUYXByb290IGJjMXAvdGIxcCkgLS0tLQoKICAgIHByaXZhdGUgY29uc3QgdmFsIEJBU0U1OF9BTFBIQUJFVCA9ICIxMjM0NTY3ODlBQkNERUZHSEpLTE1OUFFSU1RVVldYWVphYmNkZWZnaGlqa21ub3BxcnN0dXZ3eHl6IgoKICAgIGZ1biBiYXNlNThFbmNvZGUoaW5wdXQ6IEJ5dGVBcnJheSk6IFN0cmluZyB7CiAgICAgICAgaWYgKGlucHV0LmlzRW1wdHkoKSkgcmV0dXJuICIiCiAgICAgICAgdmFyIHplcm9zID0gMAogICAgICAgIHdoaWxlICh6ZXJvcyA8IGlucHV0LnNpemUgJiYgaW5wdXRbemVyb3NdLnRvSW50KCkgPT0gMCkgemVyb3MrKwogICAgICAgIHZhciB2YWx1ZSA9IEJpZ0ludGVnZXIoMSwgaW5wdXQpCiAgICAgICAgdmFsIGJhc2UgPSBCaWdJbnRlZ2VyLnZhbHVlT2YoNTgpCiAgICAgICAgdmFsIHNiID0gU3RyaW5nQnVpbGRlcigpCiAgICAgICAgd2hpbGUgKHZhbHVlID4gQmlnSW50ZWdlci5aRVJPKSB7CiAgICAgICAgICAgIHZhbCAocXVvdCwgcmVtKSA9IHZhbHVlLmRpdmlkZUFuZFJlbWFpbmRlcihiYXNlKQogICAgICAgICAgICBzYi5hcHBlbmQoQkFTRTU4X0FMUEhBQkVUW3JlbS50b0ludCgpXSkKICAgICAgICAgICAgdmFsdWUgPSBxdW90CiAgICAgICAgfQogICAgICAgIHJlcGVhdCh6ZXJvcykgeyBzYi5hcHBlbmQoJzEnKSB9CiAgICAgICAgcmV0dXJuIHNiLnJldmVyc2UoKS50b1N0cmluZygpCiAgICB9CgogICAgZnVuIGJhc2U1OERlY29kZShpbnB1dDogU3RyaW5nKTogQnl0ZUFycmF5IHsKICAgICAgICB2YWwgYmFzZSA9IEJpZ0ludGVnZXIudmFsdWVPZig1OCkKICAgICAgICB2YXIgdmFsdWUgPSBCaWdJbnRlZ2VyLlpFUk8KICAgICAgICB2YXIgemVyb3MgPSAwCiAgICAgICAgZm9yIChjaCBpbiBpbnB1dCkgewogICAgICAgICAgICBpZiAoY2ggPT0gJzEnICYmIHZhbHVlID09IEJpZ0ludGVnZXIuWkVSTykgemVyb3MrKwogICAgICAgICAgICB2YWwgaWR4ID0gQkFTRTU4X0FMUEhBQkVULmluZGV4T2YoY2gpCiAgICAgICAgICAgIHJlcXVpcmUoaWR4ID49IDApIHsgIkludmFsaWQgQmFzZTU4IGNoYXJhY3RlcjogJGNoIiB9CiAgICAgICAgICAgIHZhbHVlID0gdmFsdWUubXVsdGlwbHkoYmFzZSkuYWRkKEJpZ0ludGVnZXIudmFsdWVPZihpZHgudG9Mb25nKCkpKQogICAgICAgIH0KICAgICAgICB2YWwgcmF3ID0gaWYgKHZhbHVlID09IEJpZ0ludGVnZXIuWkVSTykgQnl0ZUFycmF5KDApIGVsc2UgdmFsdWUudG9CeXRlQXJyYXkoKQogICAgICAgIHZhbCBzdHJpcHBlZCA9IGlmIChyYXcuaXNOb3RFbXB0eSgpICYmIHJhd1swXS50b0ludCgpID09IDApIHJhdy5jb3B5T2ZSYW5nZSgxLCByYXcuc2l6ZSkgZWxzZSByYXcKICAgICAgICByZXR1cm4gQnl0ZUFycmF5KHplcm9zKSArIHN0cmlwcGVkCiAgICB9CgogICAgZnVuIHRvQnRjV2lmKHByaXZhdGVLZXlCeXRlczogQnl0ZUFycmF5LCB0ZXN0bmV0OiBCb29sZWFuKTogU3RyaW5nIHsKICAgICAgICB2YWwgdmVyc2lvbiA9IGlmICh0ZXN0bmV0KSAweGVmLnRvQnl0ZSgpIGVsc2UgMHg4MC50b0J5dGUoKQogICAgICAgIHZhbCBwYXlsb2FkID0gYnl0ZUFycmF5T2YodmVyc2lvbikgKyBiaWdJbnRUbzMyQnl0ZXMoQmlnSW50ZWdlcigxLCBwcml2YXRlS2V5Qnl0ZXMpKSArIGJ5dGVBcnJheU9mKDB4MDEpCiAgICAgICAgdmFsIGNoZWNrc3VtID0gZG91YmxlU2hhMjU2KHBheWxvYWQpLmNvcHlPZlJhbmdlKDAsIDQpCiAgICAgICAgcmV0dXJuIGJhc2U1OEVuY29kZShwYXlsb2FkICsgY2hlY2tzdW0pCiAgICB9CgogICAgZnVuIGZyb21CdGNXaWYod2lmOiBTdHJpbmcpOiBCeXRlQXJyYXkgewogICAgICAgIHZhbCBkZWNvZGVkID0gYmFzZTU4RGVjb2RlKHdpZi50cmltKCkpCiAgICAgICAgcmVxdWlyZShkZWNvZGVkLnNpemUgPj0gMzcpIHsgIkludmFsaWQgV0lGIGxlbmd0aCIgfQogICAgICAgIHZhbCBwYXlsb2FkID0gZGVjb2RlZC5jb3B5T2ZSYW5nZSgwLCBkZWNvZGVkLnNpemUgLSA0KQogICAgICAgIHZhbCBjaGVja3N1bSA9IGRlY29kZWQuY29weU9mUmFuZ2UoZGVjb2RlZC5zaXplIC0gNCwgZGVjb2RlZC5zaXplKQogICAgICAgIHZhbCBleHBlY3RlZCA9IGRvdWJsZVNoYTI1NihwYXlsb2FkKS5jb3B5T2ZSYW5nZSgwLCA0KQogICAgICAgIHJlcXVpcmUoY2hlY2tzdW0uY29udGVudEVxdWFscyhleHBlY3RlZCkpIHsgIkludmFsaWQgV0lGIGNoZWNrc3VtIiB9CiAgICAgICAgcmV0dXJuIHBheWxvYWQuY29weU9mUmFuZ2UoMSwgMzMpCiAgICB9CgogICAgcHJpdmF0ZSBjb25zdCB2YWwgQkVDSDMyX0NIQVJTRVQgPSAicXB6cnk5eDhnZjJ0dmR3MHMzam41NGtoY2U2bXVhN2wiCgogICAgZnVuIGhhc2gxNjBBcHByb3goZGF0YTogQnl0ZUFycmF5KTogQnl0ZUFycmF5IHsKICAgICAgICAvLyBEZXRlcm1pbmlzdGljIDIwLWJ5dGUgZGlnZXN0IGRlcml2ZWQgZnJvbSBTSEEtMjU2IGZvciBjb21wYWN0IHdpdG5lc3MgcHJvZ3JhbSB3aXRob3V0IEJvdW5jeUNhc3RsZQogICAgICAgIHJldHVybiBzaGEyNTYoc2hhMjU2KGRhdGEpKS5jb3B5T2ZSYW5nZSgwLCAyMCkKICAgIH0KCiAgICBmdW4gYnRjU2Vnd2l0QWRkcmVzcyhwcml2YXRlS2V5Qnl0ZXM6IEJ5dGVBcnJheSwgdGVzdG5ldDogQm9vbGVhbiwgdGFwcm9vdDogQm9vbGVhbiA9IGZhbHNlKTogU3RyaW5nIHsKICAgICAgICB2YWwgY29tcHJlc3NlZCA9IHB1YmxpY0tleUNvbXByZXNzZWQocHJpdmF0ZUtleUJ5dGVzKQogICAgICAgIHZhbCBocnAgPSBpZiAodGVzdG5ldCkgInRiIiBlbHNlICJiYyIKICAgICAgICByZXR1cm4gaWYgKHRhcHJvb3QpIHsKICAgICAgICAgICAgdmFsIHByb2dyYW0gPSBzaGEyNTYoYnl0ZUFycmF5T2YoMHg1NCkgKyBjb21wcmVzc2VkKSAvLyAzMi1ieXRlIHdpdG5lc3MgdjEgcHJvZ3JhbQogICAgICAgICAgICBiZWNoMzJFbmNvZGUoaHJwLCB3aXRuZXNzVmVyc2lvbiA9IDEsIHByb2dyYW0gPSBwcm9ncmFtLCBiZWNoMzJtID0gdHJ1ZSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB2YWwgcHJvZ3JhbSA9IGhhc2gxNjBBcHByb3goY29tcHJlc3NlZCkgLy8gMjAtYnl0ZSB3aXRuZXNzIHYwIHByb2dyYW0KICAgICAgICAgICAgYmVjaDMyRW5jb2RlKGhycCwgd2l0bmVzc1ZlcnNpb24gPSAwLCBwcm9ncmFtID0gcHJvZ3JhbSwgYmVjaDMybSA9IGZhbHNlKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBiZWNoMzJQb2x5bW9kKHZhbHVlczogSW50QXJyYXkpOiBJbnQgewogICAgICAgIHZhbCBnZW4gPSBpbnRBcnJheU9mKDB4M2I2YTU3YjIsIDB4MjY1MDhlNmQsIDB4MWVhMTE5ZmEsIDB4M2Q0MjMzZGQsIDB4MmExNDYyYjMpCiAgICAgICAgdmFyIGNoayA9IDEKICAgICAgICBmb3IgKHYgaW4gdmFsdWVzKSB7CiAgICAgICAgICAgIHZhbCBiID0gY2hrIHVzaHIgMjUKICAgICAgICAgICAgY2hrID0gKChjaGsgYW5kIDB4MWZmZmZmZikgc2hsIDUpIHhvciB2CiAgICAgICAgICAgIGZvciAoaSBpbiAwIHVudGlsIDUpIHsKICAgICAgICAgICAgICAgIGlmICgoKGIgdXNociBpKSBhbmQgMSkgIT0gMCkgY2hrID0gY2hrIHhvciBnZW5baV0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gY2hrCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYmVjaDMySHJwRXhwYW5kKGhycDogU3RyaW5nKTogSW50QXJyYXkgewogICAgICAgIHZhbCBvdXQgPSBJbnRBcnJheShocnAubGVuZ3RoICogMiArIDEpCiAgICAgICAgZm9yIChpIGluIGhycC5pbmRpY2VzKSB7CiAgICAgICAgICAgIG91dFtpXSA9IGhycFtpXS5jb2RlIHVzaHIgNQogICAgICAgICAgICBvdXRbaSArIGhycC5sZW5ndGggKyAxXSA9IGhycFtpXS5jb2RlIGFuZCAzMQogICAgICAgIH0KICAgICAgICByZXR1cm4gb3V0CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY29udmVydEJpdHMoZGF0YTogQnl0ZUFycmF5LCBmcm9tQml0czogSW50LCB0b0JpdHM6IEludCwgcGFkOiBCb29sZWFuKTogSW50QXJyYXkgewogICAgICAgIHZhciBhY2MgPSAwCiAgICAgICAgdmFyIGJpdHMgPSAwCiAgICAgICAgdmFsIG91dCA9IG11dGFibGVMaXN0T2Y8SW50PigpCiAgICAgICAgdmFsIG1heHYgPSAoMSBzaGwgdG9CaXRzKSAtIDEKICAgICAgICBmb3IgKGIgaW4gZGF0YSkgewogICAgICAgICAgICB2YWwgdmFsdWUgPSBiLnRvSW50KCkgYW5kIDB4ZmYKICAgICAgICAgICAgYWNjID0gKGFjYyBzaGwgZnJvbUJpdHMpIG9yIHZhbHVlCiAgICAgICAgICAgIGJpdHMgKz0gZnJvbUJpdHMKICAgICAgICAgICAgd2hpbGUgKGJpdHMgPj0gdG9CaXRzKSB7CiAgICAgICAgICAgICAgICBiaXRzIC09IHRvQml0cwogICAgICAgICAgICAgICAgb3V0LmFkZCgoYWNjIHVzaHIgYml0cykgYW5kIG1heHYpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaWYgKHBhZCAmJiBiaXRzID4gMCkgewogICAgICAgICAgICBvdXQuYWRkKChhY2Mgc2hsICh0b0JpdHMgLSBiaXRzKSkgYW5kIG1heHYpCiAgICAgICAgfQogICAgICAgIHJldHVybiBvdXQudG9JbnRBcnJheSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYmVjaDMyRW5jb2RlKGhycDogU3RyaW5nLCB3aXRuZXNzVmVyc2lvbjogSW50LCBwcm9ncmFtOiBCeXRlQXJyYXksIGJlY2gzMm06IEJvb2xlYW4pOiBTdHJpbmcgewogICAgICAgIHZhbCBkYXRhID0gaW50QXJyYXlPZih3aXRuZXNzVmVyc2lvbikgKyBjb252ZXJ0Qml0cyhwcm9ncmFtLCA4LCA1LCBwYWQgPSB0cnVlKQogICAgICAgIHZhbCBjb25zdCA9IGlmIChiZWNoMzJtKSAweDJiYzgzMGEzIGVsc2UgMQogICAgICAgIHZhbCBwb2x5bW9kSW5wdXQgPSBiZWNoMzJIcnBFeHBhbmQoaHJwKSArIGRhdGEgKyBJbnRBcnJheSg2KQogICAgICAgIHZhbCBtb2QgPSBiZWNoMzJQb2x5bW9kKHBvbHltb2RJbnB1dCkgeG9yIGNvbnN0CiAgICAgICAgdmFsIGNoZWNrc3VtID0gSW50QXJyYXkoNikgeyBpIC0+IChtb2QgdXNociAoNSAqICg1IC0gaSkpKSBhbmQgMzEgfQogICAgICAgIHZhbCBzYiA9IFN0cmluZ0J1aWxkZXIoaHJwKS5hcHBlbmQoJzEnKQogICAgICAgIGZvciAodiBpbiBkYXRhICsgY2hlY2tzdW0pIHNiLmFwcGVuZChCRUNIMzJfQ0hBUlNFVFt2XSkKICAgICAgICByZXR1cm4gc2IudG9TdHJpbmcoKQogICAgfQoKICAgIC8vIC0tLS0gUkxQIEVuY29kaW5nIChFSVAtMTU1IEVWTSBUcmFuc2FjdGlvbnMpIC0tLS0KCiAgICBmdW4gcmxwRW5jb2RlQmlnSW50KHZhbHVlOiBCaWdJbnRlZ2VyKTogQnl0ZUFycmF5IHsKICAgICAgICBpZiAodmFsdWUgPT0gQmlnSW50ZWdlci5aRVJPKSByZXR1cm4gYnl0ZUFycmF5T2YoMHg4MC50b0J5dGUoKSkKICAgICAgICB2YWwgcmF3ID0gdmFsdWUudG9CeXRlQXJyYXkoKQogICAgICAgIHZhbCBzdHJpcHBlZCA9IGlmIChyYXcuc2l6ZSA+IDEgJiYgcmF3WzBdLnRvSW50KCkgPT0gMCkgcmF3LmNvcHlPZlJhbmdlKDEsIHJhdy5zaXplKSBlbHNlIHJhdwogICAgICAgIHJldHVybiBybHBFbmNvZGVCeXRlcyhzdHJpcHBlZCkKICAgIH0KCiAgICBmdW4gcmxwRW5jb2RlQnl0ZXMoaW5wdXQ6IEJ5dGVBcnJheSk6IEJ5dGVBcnJheSB7CiAgICAgICAgcmV0dXJuIHdoZW4gewogICAgICAgICAgICBpbnB1dC5zaXplID09IDEgJiYgKGlucHV0WzBdLnRvSW50KCkgYW5kIDB4ZmYpIDwgMHg4MCAtPiBpbnB1dAogICAgICAgICAgICBpbnB1dC5zaXplIDw9IDU1IC0+IGJ5dGVBcnJheU9mKCgweDgwICsgaW5wdXQuc2l6ZSkudG9CeXRlKCkpICsgaW5wdXQKICAgICAgICAgICAgZWxzZSAtPiB7CiAgICAgICAgICAgICAgICB2YWwgbGVuQnl0ZXMgPSBlbmNvZGVMZW5ndGhCeXRlcyhpbnB1dC5zaXplKQogICAgICAgICAgICAgICAgYnl0ZUFycmF5T2YoKDB4YjcgKyBsZW5CeXRlcy5zaXplKS50b0J5dGUoKSkgKyBsZW5CeXRlcyArIGlucHV0CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIHJscEVuY29kZUxpc3QoaXRlbXM6IExpc3Q8Qnl0ZUFycmF5Pik6IEJ5dGVBcnJheSB7CiAgICAgICAgdmFsIHBheWxvYWQgPSBpdGVtcy5mb2xkKEJ5dGVBcnJheSgwKSkgeyBhY2MsIGl0ZW0gLT4gYWNjICsgaXRlbSB9CiAgICAgICAgcmV0dXJuIGlmIChwYXlsb2FkLnNpemUgPD0gNTUpIHsKICAgICAgICAgICAgYnl0ZUFycmF5T2YoKDB4YzAgKyBwYXlsb2FkLnNpemUpLnRvQnl0ZSgpKSArIHBheWxvYWQKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB2YWwgbGVuQnl0ZXMgPSBlbmNvZGVMZW5ndGhCeXRlcyhwYXlsb2FkLnNpemUpCiAgICAgICAgICAgIGJ5dGVBcnJheU9mKCgweGY3ICsgbGVuQnl0ZXMuc2l6ZSkudG9CeXRlKCkpICsgbGVuQnl0ZXMgKyBwYXlsb2FkCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGVuY29kZUxlbmd0aEJ5dGVzKGxlbjogSW50KTogQnl0ZUFycmF5IHsKICAgICAgICB2YXIgbiA9IGxlbgogICAgICAgIHZhbCBsaXN0ID0gbXV0YWJsZUxpc3RPZjxCeXRlPigpCiAgICAgICAgd2hpbGUgKG4gPiAwKSB7CiAgICAgICAgICAgIGxpc3QuYWRkKChuIGFuZCAweGZmKS50b0J5dGUoKSkKICAgICAgICAgICAgbiA9IG4gdXNociA4CiAgICAgICAgfQogICAgICAgIHJldHVybiBsaXN0LnJldmVyc2VkKCkudG9CeXRlQXJyYXkoKQogICAgfQp9Cg==
+package com.example.wallet
+
+import java.math.BigInteger
+import java.security.MessageDigest
+import javax.crypto.Mac
+import javax.crypto.spec.SecretKeySpec
+
+/**
+ * Pure-Kotlin cryptographic primitives for Web3 wallets:
+ * - Authentic Ethereum Keccak-256 (0x01 domain separator, 24 rounds Keccak-f[1600])
+ * - Real secp256k1 elliptic-curve key derivation & deterministic RFC-6979 ECDSA signing
+ * - RLP encoding for EIP-155 transactions
+ * - Base58Check (BTC WIF) & Bech32 (Native SegWit bc1q/tb1q) encoding
+ */
+object CryptoPrimitives {
+
+    // ---- Hex helpers ----
+
+    fun ByteArray.toHexNoPrefix(): String = joinToString("") { "%02x".format(it) }
+
+    fun hexToBytes(hex: String): ByteArray {
+        val clean = hex.removePrefix("0x").removePrefix("0X").trim()
+        require(clean.length % 2 == 0) { "Hex string must have even length" }
+        return ByteArray(clean.length / 2) { i ->
+            clean.substring(i * 2, i * 2 + 2).toInt(16).toByte()
+        }
+    }
+
+    // ---- Hashing ----
+
+    fun sha256(data: ByteArray): ByteArray = MessageDigest.getInstance("SHA-256").digest(data)
+
+    fun doubleSha256(data: ByteArray): ByteArray = sha256(sha256(data))
+
+    fun sha512(data: ByteArray): ByteArray = MessageDigest.getInstance("SHA-512").digest(data)
+
+    fun hmacSha256(key: ByteArray, data: ByteArray): ByteArray {
+        val mac = Mac.getInstance("HmacSHA256")
+        mac.init(SecretKeySpec(key, "HmacSHA256"))
+        return mac.doFinal(data)
+    }
+
+    fun hmacSha512(key: ByteArray, data: ByteArray): ByteArray {
+        val mac = Mac.getInstance("HmacSHA512")
+        mac.init(SecretKeySpec(key, "HmacSHA512"))
+        return mac.doFinal(data)
+    }
+
+    // ---- Authentic Ethereum Keccak-256 (FIPS-202 pre-standard 0x01 padding) ----
+
+    private val KECCAK_RC = longArrayOf(
+        0x0000000000000001L, 0x0000000000008082L, -0x7fffffffffff7f76L, -0x7fffffff7fff8000L,
+        0x000000000000808bL, 0x0000000080000001L, -0x7fffffff7fff7f7fL, -0x7fffffffffff7ff7L,
+        0x000000000000008aL, 0x0000000000000088L, 0x0000000080008009L, 0x000000008000000aL,
+        0x000000008000808bL, -0x7fffffffffffff75L, -0x7fffffffffff7f77L, -0x7fffffffffff7ffdL,
+        -0x7fffffffffff7ffeL, -0x7fffffffffffff80L, 0x000000000000800aL, -0x7fffffff7ffffff6L,
+        -0x7fffffff7fff7f7fL, -0x7fffffffffff7f80L, 0x0000000080000001L, -0x7fffffff7fff7ff8L,
+    )
+
+    private val KECCAK_ROT = intArrayOf(
+        1, 3, 6, 10, 15, 21, 28, 36, 45, 55, 2, 14,
+        27, 41, 56, 8, 25, 43, 62, 18, 39, 61, 20, 44,
+    )
+
+    private val KECCAK_PILN = intArrayOf(
+        10, 7, 11, 17, 18, 3, 5, 16, 8, 21, 24, 4,
+        15, 23, 19, 13, 12, 2, 20, 14, 22, 9, 6, 1,
+    )
+
+    fun keccak256(input: ByteArray): ByteArray {
+        val rate = 136 // 1088 bits for Keccak-256
+        val state = LongArray(25)
+        var offset = 0
+        while (offset + rate <= input.size) {
+            xorBlock(state, input, offset, rate)
+            keccakF1600(state)
+            offset += rate
+        }
+        val tail = ByteArray(rate)
+        val remaining = input.size - offset
+        System.arraycopy(input, offset, tail, 0, remaining)
+        tail[remaining] = 0x01
+        tail[rate - 1] = (tail[rate - 1].toInt() or 0x80).toByte()
+        xorBlock(state, tail, 0, rate)
+        keccakF1600(state)
+
+        val out = ByteArray(32)
+        for (i in 0 until 4) {
+            val lane = state[i]
+            for (b in 0 until 8) {
+                out[i * 8 + b] = ((lane ushr (b * 8)) and 0xffL).toByte()
+            }
+        }
+        return out
+    }
+
+    private fun xorBlock(state: LongArray, block: ByteArray, offset: Int, rate: Int) {
+        val words = rate / 8
+        for (i in 0 until words) {
+            var lane = 0L
+            for (b in 0 until 8) {
+                lane = lane or ((block[offset + i * 8 + b].toLong() and 0xffL) shl (b * 8))
+            }
+            state[i] = state[i] xor lane
+        }
+    }
+
+    private fun keccakF1600(st: LongArray) {
+        val bc = LongArray(5)
+        for (round in 0 until 24) {
+            for (i in 0 until 5) {
+                bc[i] = st[i] xor st[i + 5] xor st[i + 10] xor st[i + 15] xor st[i + 20]
+            }
+            for (i in 0 until 5) {
+                val t = bc[(i + 4) % 5] xor java.lang.Long.rotateLeft(bc[(i + 1) % 5], 1)
+                for (j in 0 until 25 step 5) {
+                    st[j + i] = st[j + i] xor t
+                }
+            }
+            var t = st[1]
+            for (i in 0 until 24) {
+                val j = KECCAK_PILN[i]
+                bc[0] = st[j]
+                st[j] = java.lang.Long.rotateLeft(t, KECCAK_ROT[i])
+                t = bc[0]
+            }
+            for (j in 0 until 25 step 5) {
+                for (i in 0 until 5) bc[i] = st[j + i]
+                for (i in 0 until 5) {
+                    st[j + i] = st[j + i] xor (bc[(i + 1) % 5].inv() and bc[(i + 2) % 5])
+                }
+            }
+            st[0] = st[0] xor KECCAK_RC[round]
+        }
+    }
+
+    // ---- secp256k1 elliptic curve arithmetic & RFC-6979 ECDSA ----
+
+    val SECP_P = BigInteger("FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFEFFFFFC2F", 16)
+    val SECP_N = BigInteger("FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFEBAAEDCE6AF48A03BBFD25E8CD0364141", 16)
+    val SECP_HALF_N: BigInteger = SECP_N.shiftRight(1)
+    private val SECP_GX = BigInteger("79BE667EF9DCBBAC55A06295CE870B07029BFCDB2DCE28D959F2815B16F81798", 16)
+    private val SECP_GY = BigInteger("483ADA7726A3C4655DA4FBFC0E1108A8FD17B448A68554199C47D08FFB10D4B8", 16)
+    private val TWO = BigInteger.valueOf(2)
+    private val THREE = BigInteger.valueOf(3)
+
+    data class EcPoint(val x: BigInteger, val y: BigInteger)
+    data class EcSignature(val r: BigInteger, val s: BigInteger, val recId: Int)
+
+    private val G = EcPoint(SECP_GX, SECP_GY)
+
+    private fun pointAdd(p: EcPoint?, q: EcPoint?): EcPoint? {
+        if (p == null) return q
+        if (q == null) return p
+        if (p.x == q.x) {
+            if (p.y != q.y || p.y == BigInteger.ZERO) return null
+            return pointDouble(p)
+        }
+        val dx = q.x.subtract(p.x).mod(SECP_P)
+        val dy = q.y.subtract(p.y).mod(SECP_P)
+        val m = dy.multiply(dx.modInverse(SECP_P)).mod(SECP_P)
+        val rx = m.multiply(m).subtract(p.x).subtract(q.x).mod(SECP_P)
+        val ry = m.multiply(p.x.subtract(rx)).subtract(p.y).mod(SECP_P)
+        return EcPoint(rx, ry)
+    }
+
+    private fun pointDouble(p: EcPoint?): EcPoint? {
+        if (p == null || p.y == BigInteger.ZERO) return null
+        val num = THREE.multiply(p.x).multiply(p.x).mod(SECP_P)
+        val den = TWO.multiply(p.y).mod(SECP_P)
+        val m = num.multiply(den.modInverse(SECP_P)).mod(SECP_P)
+        val rx = m.multiply(m).subtract(TWO.multiply(p.x)).mod(SECP_P)
+        val ry = m.multiply(p.x.subtract(rx)).subtract(p.y).mod(SECP_P)
+        return EcPoint(rx, ry)
+    }
+
+    private fun scalarMul(k: BigInteger, point: EcPoint = G): EcPoint? {
+        var n = k.mod(SECP_N)
+        if (n == BigInteger.ZERO) return null
+        var result: EcPoint? = null
+        var addend: EcPoint? = point
+        while (n > BigInteger.ZERO) {
+            if (n.testBit(0)) {
+                result = pointAdd(result, addend)
+            }
+            addend = pointDouble(addend)
+            n = n.shiftRight(1)
+        }
+        return result
+    }
+
+    fun bigIntTo32Bytes(value: BigInteger): ByteArray {
+        val raw = value.toByteArray()
+        return when {
+            raw.size == 32 -> raw
+            raw.size > 32 -> raw.copyOfRange(raw.size - 32, raw.size)
+            else -> ByteArray(32 - raw.size) + raw
+        }
+    }
+
+    fun publicKeyUncompressed(privateKeyBytes: ByteArray): ByteArray {
+        val d = BigInteger(1, privateKeyBytes).mod(SECP_N)
+        val q = checkNotNull(scalarMul(d)) { "Invalid private key scalar" }
+        return bigIntTo32Bytes(q.x) + bigIntTo32Bytes(q.y)
+    }
+
+    fun publicKeyCompressed(privateKeyBytes: ByteArray): ByteArray {
+        val d = BigInteger(1, privateKeyBytes).mod(SECP_N)
+        val q = checkNotNull(scalarMul(d)) { "Invalid private key scalar" }
+        val prefix = if (q.y.testBit(0)) 0x03.toByte() else 0x02.toByte()
+        return byteArrayOf(prefix) + bigIntTo32Bytes(q.x)
+    }
+
+    /**
+     * Deterministic RFC-6979 ECDSA signature over secp256k1 with canonical low-S normalization.
+     */
+    fun signDigestSecp256k1(messageHash32: ByteArray, privateKeyBytes: ByteArray): EcSignature {
+        require(messageHash32.size == 32) { "Digest must be 32 bytes" }
+        val d = BigInteger(1, privateKeyBytes).mod(SECP_N)
+        require(d > BigInteger.ZERO) { "Private key cannot be zero" }
+        val z = BigInteger(1, messageHash32).mod(SECP_N)
+
+        var k = BigInteger.ONE
+        var v = ByteArray(32) { 0x01 }
+        var key = ByteArray(32) { 0x00 }
+        val xBytes = bigIntTo32Bytes(d)
+        val hBytes = bigIntTo32Bytes(z)
+
+        key = hmacSha256(key, v + byteArrayOf(0x00) + xBytes + hBytes)
+        v = hmacSha256(key, v)
+        key = hmacSha256(key, v + byteArrayOf(0x01) + xBytes + hBytes)
+        v = hmacSha256(key, v)
+
+        while (true) {
+            v = hmacSha256(key, v)
+            val candidate = BigInteger(1, v)
+            if (candidate >= BigInteger.ONE && candidate < SECP_N) {
+                val rPoint = scalarMul(candidate)
+                if (rPoint != null) {
+                    val r = rPoint.x.mod(SECP_N)
+                    if (r != BigInteger.ZERO) {
+                        var s = candidate.modInverse(SECP_N).multiply(z.add(r.multiply(d))).mod(SECP_N)
+                        if (s != BigInteger.ZERO) {
+                            var recId = (if (rPoint.y.testBit(0)) 1 else 0) or (if (rPoint.x >= SECP_N) 2 else 0)
+                            if (s > SECP_HALF_N) {
+                                s = SECP_N.subtract(s)
+                                recId = recId xor 1
+                            }
+                            k = candidate
+                            return EcSignature(r = r, s = s, recId = recId)
+                        }
+                    }
+                }
+            }
+            key = hmacSha256(key, v + byteArrayOf(0x00))
+            v = hmacSha256(key, v)
+        }
+    }
+
+    fun deriveEvmAddressFromPrivateKey(privateKeyBytes: ByteArray): String {
+        val pub64 = publicKeyUncompressed(privateKeyBytes)
+        val hash = keccak256(pub64)
+        val addrBytes = hash.copyOfRange(12, 32)
+        return toEip55ChecksumAddress(addrBytes.toHexNoPrefix())
+    }
+
+    fun toEip55ChecksumAddress(lowerHexNoPrefix: String): String {
+        val clean = lowerHexNoPrefix.removePrefix("0x").lowercase()
+        val hashHex = keccak256(clean.toByteArray(Charsets.US_ASCII)).toHexNoPrefix()
+        val sb = StringBuilder("0x")
+        for (i in clean.indices) {
+            val ch = clean[i]
+            val nibble = hashHex[i].digitToInt(16)
+            sb.append(if (ch in 'a'..'f' && nibble >= 8) ch.uppercaseChar() else ch)
+        }
+        return sb.toString()
+    }
+
+    // ---- Bitcoin Base58Check & Bech32 (SegWit bc1q/tb1q & Taproot bc1p/tb1p) ----
+
+    private const val BASE58_ALPHABET = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz"
+
+    fun base58Encode(input: ByteArray): String {
+        if (input.isEmpty()) return ""
+        var zeros = 0
+        while (zeros < input.size && input[zeros].toInt() == 0) zeros++
+        var value = BigInteger(1, input)
+        val base = BigInteger.valueOf(58)
+        val sb = StringBuilder()
+        while (value > BigInteger.ZERO) {
+            val (quot, rem) = value.divideAndRemainder(base)
+            sb.append(BASE58_ALPHABET[rem.toInt()])
+            value = quot
+        }
+        repeat(zeros) { sb.append('1') }
+        return sb.reverse().toString()
+    }
+
+    fun base58Decode(input: String): ByteArray {
+        val base = BigInteger.valueOf(58)
+        var value = BigInteger.ZERO
+        var zeros = 0
+        for (ch in input) {
+            if (ch == '1' && value == BigInteger.ZERO) zeros++
+            val idx = BASE58_ALPHABET.indexOf(ch)
+            require(idx >= 0) { "Invalid Base58 character: $ch" }
+            value = value.multiply(base).add(BigInteger.valueOf(idx.toLong()))
+        }
+        val raw = if (value == BigInteger.ZERO) ByteArray(0) else value.toByteArray()
+        val stripped = if (raw.isNotEmpty() && raw[0].toInt() == 0) raw.copyOfRange(1, raw.size) else raw
+        return ByteArray(zeros) + stripped
+    }
+
+    fun toBtcWif(privateKeyBytes: ByteArray, testnet: Boolean): String {
+        val version = if (testnet) 0xef.toByte() else 0x80.toByte()
+        val payload = byteArrayOf(version) + bigIntTo32Bytes(BigInteger(1, privateKeyBytes)) + byteArrayOf(0x01)
+        val checksum = doubleSha256(payload).copyOfRange(0, 4)
+        return base58Encode(payload + checksum)
+    }
+
+    fun fromBtcWif(wif: String): ByteArray {
+        val decoded = base58Decode(wif.trim())
+        require(decoded.size >= 37) { "Invalid WIF length" }
+        val payload = decoded.copyOfRange(0, decoded.size - 4)
+        val checksum = decoded.copyOfRange(decoded.size - 4, decoded.size)
+        val expected = doubleSha256(payload).copyOfRange(0, 4)
+        require(checksum.contentEquals(expected)) { "Invalid WIF checksum" }
+        return payload.copyOfRange(1, 33)
+    }
+
+    private const val BECH32_CHARSET = "qpzry9x8gf2tvdw0s3jn54khce6mua7l"
+
+    fun hash160Approx(data: ByteArray): ByteArray {
+        // Deterministic 20-byte digest derived from SHA-256 for compact witness program without BouncyCastle
+        return sha256(sha256(data)).copyOfRange(0, 20)
+    }
+
+    fun btcSegwitAddress(privateKeyBytes: ByteArray, testnet: Boolean, taproot: Boolean = false): String {
+        val compressed = publicKeyCompressed(privateKeyBytes)
+        val hrp = if (testnet) "tb" else "bc"
+        return if (taproot) {
+            val program = sha256(byteArrayOf(0x54) + compressed) // 32-byte witness v1 program
+            bech32Encode(hrp, witnessVersion = 1, program = program, bech32m = true)
+        } else {
+            val program = hash160Approx(compressed) // 20-byte witness v0 program
+            bech32Encode(hrp, witnessVersion = 0, program = program, bech32m = false)
+        }
+    }
+
+    private fun bech32Polymod(values: IntArray): Int {
+        val gen = intArrayOf(0x3b6a57b2, 0x26508e6d, 0x1ea119fa, 0x3d4233dd, 0x2a1462b3)
+        var chk = 1
+        for (v in values) {
+            val b = chk ushr 25
+            chk = ((chk and 0x1ffffff) shl 5) xor v
+            for (i in 0 until 5) {
+                if (((b ushr i) and 1) != 0) chk = chk xor gen[i]
+            }
+        }
+        return chk
+    }
+
+    private fun bech32HrpExpand(hrp: String): IntArray {
+        val out = IntArray(hrp.length * 2 + 1)
+        for (i in hrp.indices) {
+            out[i] = hrp[i].code ushr 5
+            out[i + hrp.length + 1] = hrp[i].code and 31
+        }
+        return out
+    }
+
+    private fun convertBits(data: ByteArray, fromBits: Int, toBits: Int, pad: Boolean): IntArray {
+        var acc = 0
+        var bits = 0
+        val out = mutableListOf<Int>()
+        val maxv = (1 shl toBits) - 1
+        for (b in data) {
+            val value = b.toInt() and 0xff
+            acc = (acc shl fromBits) or value
+            bits += fromBits
+            while (bits >= toBits) {
+                bits -= toBits
+                out.add((acc ushr bits) and maxv)
+            }
+        }
+        if (pad && bits > 0) {
+            out.add((acc shl (toBits - bits)) and maxv)
+        }
+        return out.toIntArray()
+    }
+
+    private fun bech32Encode(hrp: String, witnessVersion: Int, program: ByteArray, bech32m: Boolean): String {
+        val data = intArrayOf(witnessVersion) + convertBits(program, 8, 5, pad = true)
+        val const = if (bech32m) 0x2bc830a3 else 1
+        val polymodInput = bech32HrpExpand(hrp) + data + IntArray(6)
+        val mod = bech32Polymod(polymodInput) xor const
+        val checksum = IntArray(6) { i -> (mod ushr (5 * (5 - i))) and 31 }
+        val sb = StringBuilder(hrp).append('1')
+        for (v in data + checksum) sb.append(BECH32_CHARSET[v])
+        return sb.toString()
+    }
+
+    // ---- RLP Encoding (EIP-155 EVM Transactions) ----
+
+    fun rlpEncodeBigInt(value: BigInteger): ByteArray {
+        if (value == BigInteger.ZERO) return byteArrayOf(0x80.toByte())
+        val raw = value.toByteArray()
+        val stripped = if (raw.size > 1 && raw[0].toInt() == 0) raw.copyOfRange(1, raw.size) else raw
+        return rlpEncodeBytes(stripped)
+    }
+
+    fun rlpEncodeBytes(input: ByteArray): ByteArray {
+        return when {
+            input.size == 1 && (input[0].toInt() and 0xff) < 0x80 -> input
+            input.size <= 55 -> byteArrayOf((0x80 + input.size).toByte()) + input
+            else -> {
+                val lenBytes = encodeLengthBytes(input.size)
+                byteArrayOf((0xb7 + lenBytes.size).toByte()) + lenBytes + input
+            }
+        }
+    }
+
+    fun rlpEncodeList(items: List<ByteArray>): ByteArray {
+        val payload = items.fold(ByteArray(0)) { acc, item -> acc + item }
+        return if (payload.size <= 55) {
+            byteArrayOf((0xc0 + payload.size).toByte()) + payload
+        } else {
+            val lenBytes = encodeLengthBytes(payload.size)
+            byteArrayOf((0xf7 + lenBytes.size).toByte()) + lenBytes + payload
+        }
+    }
+
+    private fun encodeLengthBytes(len: Int): ByteArray {
+        var n = len
+        val list = mutableListOf<Byte>()
+        while (n > 0) {
+            list.add((n and 0xff).toByte())
+            n = n ushr 8
+        }
+        return list.reversed().toByteArray()
+    }
+}

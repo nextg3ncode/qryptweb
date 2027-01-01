@@ -1,1 +1,184 @@
-cGFja2FnZSBjb20uZXhhbXBsZS5zZWN1cml0eQoKaW1wb3J0IGFuZHJvaWQubmV0LlVyaQppbXBvcnQgYW5kcm9pZC53ZWJraXQuQ29va2llTWFuYWdlcgppbXBvcnQgYW5kcm9pZC53ZWJraXQuV2ViVmlldwppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuQ29uY3VycmVudEhhc2hNYXAKCi8qKgogKiBQZXItVGFiICYgUGVyLU9yaWdpbiBFcGhlbWVyYWwgQ29va2llIENvbnRhaW5lciBNYW5hZ2VyLgogKgogKiBJc29sYXRlcyBjb29raWVzIGJldHdlZW4gYnJvd3NlciB0YWJzIGFuZCBibG9ja3MgdGhpcmQtcGFydHkgY29va2llcyB1bmNvbmRpdGlvbmFsbHkuCiAqIFdoZW4gc3dpdGNoaW5nIHRhYnMsIGZsdXNoZXMgdGhlIHByb2Nlc3MtZ2xvYmFsIFdlYlZpZXcgQ29va2llTWFuYWdlciBhbmQgcmVzdG9yZXMgb25seQogKiB0aGUgdGFyZ2V0IHRhYidzIGlzb2xhdGVkIG9yaWdpbi1zY29wZWQgY29va2llcyBmcm9tIHZvbGF0aWxlIFJBTS4KICovCmNsYXNzIENvb2tpZUNvbnRhaW5lck1hbmFnZXIgewoKICAgIC8vIGNvbnRhaW5lcklkIC0+IChvcmlnaW5Ib3N0IC0+IGxpc3Qgb2YgcmF3IFNldC1Db29raWUgc3RyaW5ncykKICAgIHByaXZhdGUgdmFsIGNvbnRhaW5lcnMgPSBDb25jdXJyZW50SGFzaE1hcDxTdHJpbmcsIENvbmN1cnJlbnRIYXNoTWFwPFN0cmluZywgTGlzdDxTdHJpbmc+Pj4oKQoKICAgIEBWb2xhdGlsZQogICAgcHJpdmF0ZSB2YXIgYWN0aXZlQ29udGFpbmVySWQ6IFN0cmluZz8gPSBudWxsCgogICAgZnVuIGNvbmZpZ3VyZVdlYlZpZXdDb29raWVzKAogICAgICAgIHdlYlZpZXc6IFdlYlZpZXcsCiAgICAgICAgaXNvbGF0aW9uRW5hYmxlZDogQm9vbGVhbiwKICAgICAgICBkaXNhYmxlQ29va2llczogQm9vbGVhbiA9IGZhbHNlLAogICAgKSB7CiAgICAgICAgdmFsIGNtID0gQ29va2llTWFuYWdlci5nZXRJbnN0YW5jZSgpCiAgICAgICAgaWYgKGRpc2FibGVDb29raWVzKSB7CiAgICAgICAgICAgIGNtLnNldEFjY2VwdENvb2tpZShmYWxzZSkKICAgICAgICAgICAgY20uc2V0QWNjZXB0VGhpcmRQYXJ0eUNvb2tpZXMod2ViVmlldywgZmFsc2UpCiAgICAgICAgICAgIGNtLnJlbW92ZUFsbENvb2tpZXMobnVsbCkKICAgICAgICAgICAgY20ucmVtb3ZlU2Vzc2lvbkNvb2tpZXMobnVsbCkKICAgICAgICAgICAgY20uZmx1c2goKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGNtLnNldEFjY2VwdENvb2tpZSh0cnVlKQogICAgICAgICAgICAvLyBVbmNvbmRpdGlvbmFsbHkgYmxvY2sgdGhpcmQtcGFydHkgY3Jvc3Mtc2l0ZSBjb29raWVzCiAgICAgICAgICAgIGNtLnNldEFjY2VwdFRoaXJkUGFydHlDb29raWVzKHdlYlZpZXcsIGZhbHNlKQogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIENhcHR1cmVzIGNvb2tpZXMgZm9yIHRoZSBvdXRnb2luZyB0YWIncyBvcmlnaW5zLCBmbHVzaGVzIENvb2tpZU1hbmFnZXIsIGFuZCByZXN0b3JlcwogICAgICogb25seSB0aGUgaW5jb21pbmcgdGFiJ3MgaXNvbGF0ZWQgY29va2llcy4KICAgICAqLwogICAgZnVuIGFjdGl2YXRlQ29udGFpbmVyKAogICAgICAgIGluY29taW5nQ29udGFpbmVySWQ6IFN0cmluZywKICAgICAgICBrbm93blVybHNGb3JJbmNvbWluZzogTGlzdDxTdHJpbmc+LAogICAgICAgIG91dGdvaW5nVXJsczogTGlzdDxTdHJpbmc+LAogICAgICAgIGlzb2xhdGlvbkVuYWJsZWQ6IEJvb2xlYW4sCiAgICAgICAgZGlzYWJsZUNvb2tpZXNGb3JJbmNvbWluZzogQm9vbGVhbiA9IGZhbHNlLAogICAgKSB7CiAgICAgICAgdmFsIGNtID0gQ29va2llTWFuYWdlci5nZXRJbnN0YW5jZSgpCiAgICAgICAgdmFsIHByZXZpb3VzID0gYWN0aXZlQ29udGFpbmVySWQKCiAgICAgICAgLy8gV2hlbiBib3RoIHRhYnMgcGFydGljaXBhdGUgaW4gdGhlIHNhbWUgc2hhcmVkIGlzb2xhdGlvbiBjb250YWluZXIsIGtlZXAgbGVhcm5lZCBjb29raWVzIGxpdmUKICAgICAgICBpZiAoIWRpc2FibGVDb29raWVzRm9ySW5jb21pbmcgJiYgcHJldmlvdXMgIT0gbnVsbCAmJiBwcmV2aW91cyA9PSBpbmNvbWluZ0NvbnRhaW5lcklkKSB7CiAgICAgICAgICAgIGlmIChpc29sYXRpb25FbmFibGVkICYmIGluY29taW5nQ29udGFpbmVySWQgPT0gU0hBUkVEX1BPT0xfQ09OVEFJTkVSX0lEKSB7CiAgICAgICAgICAgICAgICBzbmFwc2hvdENvbnRhaW5lckNvb2tpZXMoaW5jb21pbmdDb250YWluZXJJZCwgb3V0Z29pbmdVcmxzLCBjbSkKICAgICAgICAgICAgfQogICAgICAgICAgICBhY3RpdmVDb250YWluZXJJZCA9IGluY29taW5nQ29udGFpbmVySWQKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQoKICAgICAgICBpZiAoKGlzb2xhdGlvbkVuYWJsZWQgfHwgZGlzYWJsZUNvb2tpZXNGb3JJbmNvbWluZykgJiYgcHJldmlvdXMgIT0gbnVsbCAmJiBwcmV2aW91cyAhPSBpbmNvbWluZ0NvbnRhaW5lcklkKSB7CiAgICAgICAgICAgIHNuYXBzaG90Q29udGFpbmVyQ29va2llcyhwcmV2aW91cywgb3V0Z29pbmdVcmxzLCBjbSkKICAgICAgICAgICAgY20ucmVtb3ZlQWxsQ29va2llcyhudWxsKQogICAgICAgICAgICBjbS5yZW1vdmVTZXNzaW9uQ29va2llcyhudWxsKQogICAgICAgICAgICBjbS5mbHVzaCgpCgogICAgICAgICAgICBpZiAoIWRpc2FibGVDb29raWVzRm9ySW5jb21pbmcpIHsKICAgICAgICAgICAgICAgIHZhbCBpbmNvbWluZ01hcCA9IGNvbnRhaW5lcnNbaW5jb21pbmdDb250YWluZXJJZF0KICAgICAgICAgICAgICAgIGlmIChpbmNvbWluZ01hcCAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIHVybHNUb1Jlc3RvcmUgPSAoa25vd25VcmxzRm9ySW5jb21pbmcgKyBpbmNvbWluZ01hcC5rZXlzKS5kaXN0aW5jdCgpCiAgICAgICAgICAgICAgICAgICAgZm9yICh1cmwgaW4gdXJsc1RvUmVzdG9yZSkgewogICAgICAgICAgICAgICAgICAgICAgICB2YWwgaG9zdCA9IGV4dHJhY3RPcmlnaW5LZXkodXJsKSA/OiBjb250aW51ZQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgY29va2llcyA9IGluY29taW5nTWFwW2hvc3RdLm9yRW1wdHkoKQogICAgICAgICAgICAgICAgICAgICAgICBjb29raWVzLmZvckVhY2ggeyBjb29raWVIZWFkZXIgLT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNtLnNldENvb2tpZShob3N0LCBjb29raWVIZWFkZXIpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgY20uZmx1c2goKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGFjdGl2ZUNvbnRhaW5lcklkID0gaW5jb21pbmdDb250YWluZXJJZAogICAgfQoKICAgIC8qKgogICAgICogUHVyZS1SQU0gaGVscGVyIHRvIHJlY29yZC9sZWFybiBvcmlnaW4gY29va2llcyBkaXJlY3RseSAodXNlZCBieSBXZWJWaWV3IGFuZCB1bml0IHRlc3RzKS4KICAgICAqLwogICAgZnVuIHJlY29yZE9yaWdpbkNvb2tpZXNEaXJlY3QoY29udGFpbmVySWQ6IFN0cmluZywgdXJsOiBTdHJpbmcsIGNvb2tpZXM6IExpc3Q8U3RyaW5nPikgewogICAgICAgIGlmIChjb250YWluZXJJZC5pc0JsYW5rKCkgfHwgY29va2llcy5pc0VtcHR5KCkpIHJldHVybgogICAgICAgIHZhbCBob3N0ID0gZXh0cmFjdE9yaWdpbktleSh1cmwpID86IHJldHVybgogICAgICAgIHZhbCBjb250YWluZXJNYXAgPSBjb250YWluZXJzLmdldE9yUHV0KGNvbnRhaW5lcklkKSB7IENvbmN1cnJlbnRIYXNoTWFwKCkgfQogICAgICAgIHZhbCBleGlzdGluZyA9IGNvbnRhaW5lck1hcFtob3N0XS5vckVtcHR5KCkKICAgICAgICBjb250YWluZXJNYXBbaG9zdF0gPSAoZXhpc3RpbmcgKyBjb29raWVzKS5tYXAgeyBpdC50cmltKCkgfS5maWx0ZXIgeyBpdC5pc05vdEVtcHR5KCkgfS5kaXN0aW5jdCgpCiAgICB9CgogICAgZnVuIGdldExlYXJuZWRDb29raWVzKGNvbnRhaW5lcklkOiBTdHJpbmcsIHVybDogU3RyaW5nKTogTGlzdDxTdHJpbmc+IHsKICAgICAgICB2YWwgaG9zdCA9IGV4dHJhY3RPcmlnaW5LZXkodXJsKSA/OiByZXR1cm4gZW1wdHlMaXN0KCkKICAgICAgICByZXR1cm4gY29udGFpbmVyc1tjb250YWluZXJJZF0/LmdldChob3N0KS5vckVtcHR5KCkKICAgIH0KCiAgICAvKioKICAgICAqIE1lcmdlcyBsZWFybmVkIGNvb2tpZXMgZnJvbSBhbiBpc29sYXRlZCB0YWIgaW50byB0aGUgc2hhcmVkIGlzb2xhdGlvbiBwb29sCiAgICAgKiBzbyBvdGhlciB0YWJzIHBhcnRpY2lwYXRpbmcgaW4gU2hhcmUgSXNvbGF0aW9uIE1vZGUgY2FuIHJldXNlIHRoZW0uCiAgICAgKi8KICAgIGZ1biBtZXJnZUNvbnRhaW5lckludG9TaGFyZWRQb29sKHNvdXJjZUNvbnRhaW5lcklkOiBTdHJpbmcpIHsKICAgICAgICBpZiAoc291cmNlQ29udGFpbmVySWQgPT0gU0hBUkVEX1BPT0xfQ09OVEFJTkVSX0lEKSByZXR1cm4KICAgICAgICB2YWwgc291cmNlID0gY29udGFpbmVyc1tzb3VyY2VDb250YWluZXJJZF0gPzogcmV0dXJuCiAgICAgICAgdmFsIHNoYXJlZCA9IGNvbnRhaW5lcnMuZ2V0T3JQdXQoU0hBUkVEX1BPT0xfQ09OVEFJTkVSX0lEKSB7IENvbmN1cnJlbnRIYXNoTWFwKCkgfQogICAgICAgIHNvdXJjZS5mb3JFYWNoIHsgKG9yaWdpbiwgY29va2llcykgLT4KICAgICAgICAgICAgdmFsIGN1cnJlbnQgPSBzaGFyZWRbb3JpZ2luXS5vckVtcHR5KCkKICAgICAgICAgICAgc2hhcmVkW29yaWdpbl0gPSAoY3VycmVudCArIGNvb2tpZXMpLmRpc3RpbmN0KCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGdldFNoYXJlZFBvb2xPcmlnaW5Db3VudCgpOiBJbnQgPSBjb250YWluZXJzW1NIQVJFRF9QT09MX0NPTlRBSU5FUl9JRF0/LnNpemUgPzogMAoKICAgIGZ1biByZWNvcmRDdXJyZW50UGFnZUNvb2tpZXMoY29udGFpbmVySWQ6IFN0cmluZywgdXJsOiBTdHJpbmcpIHsKICAgICAgICB2YWwgaG9zdCA9IGV4dHJhY3RPcmlnaW5LZXkodXJsKSA/OiByZXR1cm4KICAgICAgICB2YWwgY20gPSBDb29raWVNYW5hZ2VyLmdldEluc3RhbmNlKCkKICAgICAgICB2YWwgcmF3ID0gY20uZ2V0Q29va2llKHVybCkgPzogcmV0dXJuCiAgICAgICAgdmFsIHBhcnRzID0gcmF3LnNwbGl0KCI7IikubWFwIHsgaXQudHJpbSgpIH0uZmlsdGVyIHsgaXQuaXNOb3RFbXB0eSgpIH0KICAgICAgICBpZiAocGFydHMuaXNFbXB0eSgpKSByZXR1cm4KCiAgICAgICAgdmFsIGNvbnRhaW5lck1hcCA9IGNvbnRhaW5lcnMuZ2V0T3JQdXQoY29udGFpbmVySWQpIHsgQ29uY3VycmVudEhhc2hNYXAoKSB9CiAgICAgICAgY29udGFpbmVyTWFwW2hvc3RdID0gcGFydHMKICAgIH0KCiAgICBmdW4gZ2V0T3JpZ2luQ291bnRGb3JDb250YWluZXIoY29udGFpbmVySWQ6IFN0cmluZyk6IEludCB7CiAgICAgICAgcmV0dXJuIGNvbnRhaW5lcnNbY29udGFpbmVySWRdPy5zaXplID86IDAKICAgIH0KCiAgICBmdW4gZGVzdHJveUNvbnRhaW5lcihjb250YWluZXJJZDogU3RyaW5nKSB7CiAgICAgICAgLy8gTmV2ZXIgZGVzdHJveSB0aGUgc2hhcmVkIHBvb2wgd2hlbiBjbG9zaW5nIGEgc2luZ2xlIHRhYiB0aGF0IHBhcnRpY2lwYXRlZCBpbiBpdAogICAgICAgIGlmIChjb250YWluZXJJZCA9PSBTSEFSRURfUE9PTF9DT05UQUlORVJfSUQpIHJldHVybgogICAgICAgIGNvbnRhaW5lcnMucmVtb3ZlKGNvbnRhaW5lcklkKQogICAgICAgIGlmIChhY3RpdmVDb250YWluZXJJZCA9PSBjb250YWluZXJJZCkgewogICAgICAgICAgICB2YWwgY20gPSBDb29raWVNYW5hZ2VyLmdldEluc3RhbmNlKCkKICAgICAgICAgICAgY20ucmVtb3ZlQWxsQ29va2llcyhudWxsKQogICAgICAgICAgICBjbS5mbHVzaCgpCiAgICAgICAgICAgIGFjdGl2ZUNvbnRhaW5lcklkID0gbnVsbAogICAgICAgIH0KICAgIH0KCiAgICBmdW4gd2lwZUFsbENvbnRhaW5lcnMoKSB7CiAgICAgICAgY29udGFpbmVycy5jbGVhcigpCiAgICAgICAgYWN0aXZlQ29udGFpbmVySWQgPSBudWxsCiAgICAgICAgdmFsIGNtID0gQ29va2llTWFuYWdlci5nZXRJbnN0YW5jZSgpCiAgICAgICAgY20ucmVtb3ZlQWxsQ29va2llcyhudWxsKQogICAgICAgIGNtLnJlbW92ZVNlc3Npb25Db29raWVzKG51bGwpCiAgICAgICAgY20uZmx1c2goKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNuYXBzaG90Q29udGFpbmVyQ29va2llcygKICAgICAgICBjb250YWluZXJJZDogU3RyaW5nLAogICAgICAgIHVybHM6IExpc3Q8U3RyaW5nPiwKICAgICAgICBjbTogQ29va2llTWFuYWdlciwKICAgICkgewogICAgICAgIHZhbCBjb250YWluZXJNYXAgPSBjb250YWluZXJzLmdldE9yUHV0KGNvbnRhaW5lcklkKSB7IENvbmN1cnJlbnRIYXNoTWFwKCkgfQogICAgICAgIGZvciAodXJsIGluIHVybHMpIHsKICAgICAgICAgICAgdmFsIGhvc3QgPSBleHRyYWN0T3JpZ2luS2V5KHVybCkgPzogY29udGludWUKICAgICAgICAgICAgdmFsIHJhdyA9IGNtLmdldENvb2tpZSh1cmwpCiAgICAgICAgICAgIGlmICghcmF3LmlzTnVsbE9yQmxhbmsoKSkgewogICAgICAgICAgICAgICAgdmFsIGZyZXNoID0gcmF3LnNwbGl0KCI7IikubWFwIHsgaXQudHJpbSgpIH0uZmlsdGVyIHsgaXQuaXNOb3RFbXB0eSgpIH0KICAgICAgICAgICAgICAgIHZhbCBtZXJnZWQgPSAoY29udGFpbmVyTWFwW2hvc3RdLm9yRW1wdHkoKSArIGZyZXNoKS5kaXN0aW5jdCgpCiAgICAgICAgICAgICAgICBjb250YWluZXJNYXBbaG9zdF0gPSBtZXJnZWQKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBleHRyYWN0T3JpZ2luS2V5KHVybDogU3RyaW5nKTogU3RyaW5nPyB7CiAgICAgICAgdmFsIHVyaSA9IHJ1bkNhdGNoaW5nIHsgVXJpLnBhcnNlKHVybCkgfS5nZXRPck51bGwoKSA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCBzY2hlbWUgPSB1cmkuc2NoZW1lPy5sb3dlcmNhc2UoKSA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCBob3N0ID0gdXJpLmhvc3Q/Lmxvd2VyY2FzZSgpID86IHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuICIkc2NoZW1lOi8vJGhvc3QiCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIFNIQVJFRF9QT09MX0NPTlRBSU5FUl9JRCA9ICJzaGFyZWRfcG9vbCIKICAgIH0KfQo=
+package com.example.security
+
+import android.net.Uri
+import android.webkit.CookieManager
+import android.webkit.WebView
+import java.util.concurrent.ConcurrentHashMap
+
+/**
+ * Per-Tab & Per-Origin Ephemeral Cookie Container Manager.
+ *
+ * Isolates cookies between browser tabs and blocks third-party cookies unconditionally.
+ * When switching tabs, flushes the process-global WebView CookieManager and restores only
+ * the target tab's isolated origin-scoped cookies from volatile RAM.
+ */
+class CookieContainerManager {
+
+    // containerId -> (originHost -> list of raw Set-Cookie strings)
+    private val containers = ConcurrentHashMap<String, ConcurrentHashMap<String, List<String>>>()
+
+    @Volatile
+    private var activeContainerId: String? = null
+
+    fun configureWebViewCookies(
+        webView: WebView,
+        isolationEnabled: Boolean,
+        disableCookies: Boolean = false,
+    ) {
+        val cm = CookieManager.getInstance()
+        if (disableCookies) {
+            cm.setAcceptCookie(false)
+            cm.setAcceptThirdPartyCookies(webView, false)
+            cm.removeAllCookies(null)
+            cm.removeSessionCookies(null)
+            cm.flush()
+        } else {
+            cm.setAcceptCookie(true)
+            // Unconditionally block third-party cross-site cookies
+            cm.setAcceptThirdPartyCookies(webView, false)
+        }
+    }
+
+    /**
+     * Captures cookies for the outgoing tab's origins, flushes CookieManager, and restores
+     * only the incoming tab's isolated cookies.
+     */
+    fun activateContainer(
+        incomingContainerId: String,
+        knownUrlsForIncoming: List<String>,
+        outgoingUrls: List<String>,
+        isolationEnabled: Boolean,
+        disableCookiesForIncoming: Boolean = false,
+    ) {
+        val cm = CookieManager.getInstance()
+        val previous = activeContainerId
+
+        // When both tabs participate in the same shared isolation container, keep learned cookies live
+        if (!disableCookiesForIncoming && previous != null && previous == incomingContainerId) {
+            if (isolationEnabled && incomingContainerId == SHARED_POOL_CONTAINER_ID) {
+                snapshotContainerCookies(incomingContainerId, outgoingUrls, cm)
+            }
+            activeContainerId = incomingContainerId
+            return
+        }
+
+        if ((isolationEnabled || disableCookiesForIncoming) && previous != null && previous != incomingContainerId) {
+            snapshotContainerCookies(previous, outgoingUrls, cm)
+            cm.removeAllCookies(null)
+            cm.removeSessionCookies(null)
+            cm.flush()
+
+            if (!disableCookiesForIncoming) {
+                val incomingMap = containers[incomingContainerId]
+                if (incomingMap != null) {
+                    val urlsToRestore = (knownUrlsForIncoming + incomingMap.keys).distinct()
+                    for (url in urlsToRestore) {
+                        val host = extractOriginKey(url) ?: continue
+                        val cookies = incomingMap[host].orEmpty()
+                        cookies.forEach { cookieHeader ->
+                            cm.setCookie(host, cookieHeader)
+                        }
+                    }
+                    cm.flush()
+                }
+            }
+        }
+        activeContainerId = incomingContainerId
+    }
+
+    /**
+     * Pure-RAM helper to record/learn origin cookies directly (used by WebView and unit tests).
+     */
+    fun recordOriginCookiesDirect(containerId: String, url: String, cookies: List<String>) {
+        if (containerId.isBlank() || cookies.isEmpty()) return
+        val host = extractOriginKey(url) ?: return
+        val containerMap = containers.getOrPut(containerId) { ConcurrentHashMap() }
+        val existing = containerMap[host].orEmpty()
+        containerMap[host] = (existing + cookies).map { it.trim() }.filter { it.isNotEmpty() }.distinct()
+    }
+
+    fun getLearnedCookies(containerId: String, url: String): List<String> {
+        val host = extractOriginKey(url) ?: return emptyList()
+        return containers[containerId]?.get(host).orEmpty()
+    }
+
+    /**
+     * Merges learned cookies from an isolated tab into the shared isolation pool
+     * so other tabs participating in Share Isolation Mode can reuse them.
+     */
+    fun mergeContainerIntoSharedPool(sourceContainerId: String) {
+        if (sourceContainerId == SHARED_POOL_CONTAINER_ID) return
+        val source = containers[sourceContainerId] ?: return
+        val shared = containers.getOrPut(SHARED_POOL_CONTAINER_ID) { ConcurrentHashMap() }
+        source.forEach { (origin, cookies) ->
+            val current = shared[origin].orEmpty()
+            shared[origin] = (current + cookies).distinct()
+        }
+    }
+
+    fun getSharedPoolOriginCount(): Int = containers[SHARED_POOL_CONTAINER_ID]?.size ?: 0
+
+    fun recordCurrentPageCookies(containerId: String, url: String) {
+        val host = extractOriginKey(url) ?: return
+        val cm = CookieManager.getInstance()
+        val raw = cm.getCookie(url) ?: return
+        val parts = raw.split(";").map { it.trim() }.filter { it.isNotEmpty() }
+        if (parts.isEmpty()) return
+
+        val containerMap = containers.getOrPut(containerId) { ConcurrentHashMap() }
+        containerMap[host] = parts
+    }
+
+    fun getOriginCountForContainer(containerId: String): Int {
+        return containers[containerId]?.size ?: 0
+    }
+
+    fun destroyContainer(containerId: String) {
+        // Never destroy the shared pool when closing a single tab that participated in it
+        if (containerId == SHARED_POOL_CONTAINER_ID) return
+        containers.remove(containerId)
+        if (activeContainerId == containerId) {
+            val cm = CookieManager.getInstance()
+            cm.removeAllCookies(null)
+            cm.flush()
+            activeContainerId = null
+        }
+    }
+
+    fun wipeAllContainers() {
+        containers.clear()
+        activeContainerId = null
+        val cm = CookieManager.getInstance()
+        cm.removeAllCookies(null)
+        cm.removeSessionCookies(null)
+        cm.flush()
+    }
+
+    private fun snapshotContainerCookies(
+        containerId: String,
+        urls: List<String>,
+        cm: CookieManager,
+    ) {
+        val containerMap = containers.getOrPut(containerId) { ConcurrentHashMap() }
+        for (url in urls) {
+            val host = extractOriginKey(url) ?: continue
+            val raw = cm.getCookie(url)
+            if (!raw.isNullOrBlank()) {
+                val fresh = raw.split(";").map { it.trim() }.filter { it.isNotEmpty() }
+                val merged = (containerMap[host].orEmpty() + fresh).distinct()
+                containerMap[host] = merged
+            }
+        }
+    }
+
+    private fun extractOriginKey(url: String): String? {
+        val uri = runCatching { Uri.parse(url) }.getOrNull() ?: return null
+        val scheme = uri.scheme?.lowercase() ?: return null
+        val host = uri.host?.lowercase() ?: return null
+        return "$scheme://$host"
+    }
+
+    companion object {
+        const val SHARED_POOL_CONTAINER_ID = "shared_pool"
+    }
+}

@@ -1,1 +1,259 @@
-cGFja2FnZSBjb20uZXhhbXBsZS51aS5jb21wb25lbnRzCgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKaW1wb3J0IGFuZHJvaWQubmV0Lmh0dHAuU3NsRXJyb3IKaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAKaW1wb3J0IGFuZHJvaWQud2Via2l0LlJlbmRlclByb2Nlc3NHb25lRGV0YWlsCmltcG9ydCBhbmRyb2lkLndlYmtpdC5Tc2xFcnJvckhhbmRsZXIKaW1wb3J0IGFuZHJvaWQud2Via2l0LldlYkNocm9tZUNsaWVudAppbXBvcnQgYW5kcm9pZC53ZWJraXQuV2ViUmVzb3VyY2VSZXF1ZXN0CmltcG9ydCBhbmRyb2lkLndlYmtpdC5XZWJSZXNvdXJjZVJlc3BvbnNlCmltcG9ydCBhbmRyb2lkLndlYmtpdC5XZWJTZXR0aW5ncwppbXBvcnQgYW5kcm9pZC53ZWJraXQuV2ViVmlldwppbXBvcnQgYW5kcm9pZC53ZWJraXQuV2ViVmlld0NsaWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5rZXkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudmlld2ludGVyb3AuQW5kcm9pZFZpZXcKaW1wb3J0IGNvbS5leGFtcGxlLmRhdGEuQnJvd3NlclRhYgppbXBvcnQgY29tLmV4YW1wbGUuZGF0YS5WYXVsdFByb2ZpbGUKaW1wb3J0IGNvbS5leGFtcGxlLnVpLkJyb3dzZXJWaWV3TW9kZWwKCkBTdXBwcmVzc0xpbnQoIlNldEphdmFTY3JpcHRFbmFibGVkIikKQENvbXBvc2FibGUKZnVuIFdlYlZpZXdwb3J0KAogICAgdGFiOiBCcm93c2VyVGFiLAogICAgcHJvZmlsZTogVmF1bHRQcm9maWxlLAogICAgdmlld01vZGVsOiBCcm93c2VyVmlld01vZGVsLAogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIsCikgewogICAga2V5KHRhYi50YWJJZCkgewogICAgICAgIEFuZHJvaWRWaWV3KAogICAgICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyLAogICAgICAgICAgICBmYWN0b3J5ID0geyBjb250ZXh0IC0+CiAgICAgICAgICAgICAgICB2YWwgZXhpc3RpbmcgPSB2aWV3TW9kZWwuZ2V0UmVnaXN0ZXJlZFdlYlZpZXcodGFiLnRhYklkKQogICAgICAgICAgICAgICAgaWYgKGV4aXN0aW5nICE9IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICAoZXhpc3RpbmcucGFyZW50IGFzPyBWaWV3R3JvdXApPy5yZW1vdmVWaWV3KGV4aXN0aW5nKQogICAgICAgICAgICAgICAgICAgIGFwcGx5SGFyZGVuZWRTZXR0aW5ncyhleGlzdGluZywgdGFiLCBwcm9maWxlLCB2aWV3TW9kZWwpCiAgICAgICAgICAgICAgICAgICAgZXhpc3RpbmcKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgV2ViVmlldyhjb250ZXh0KS5hcHBseSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGxheW91dFBhcmFtcyA9IFZpZXdHcm91cC5MYXlvdXRQYXJhbXMoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuTUFUQ0hfUEFSRU5ULAogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgIHNldEJhY2tncm91bmRDb2xvcigweEZGMDQwNzBGLnRvSW50KCkpCiAgICAgICAgICAgICAgICAgICAgICAgIGZpbHRlclRvdWNoZXNXaGVuT2JzY3VyZWQgPSB0YWIuaXNBbm9ueW1pdHlUYWIgJiYgcHJvZmlsZS5zY3JlZW5TaGllbGRFbmFibGVkCiAgICAgICAgICAgICAgICAgICAgICAgIGFwcGx5SGFyZGVuZWRTZXR0aW5ncyh0aGlzLCB0YWIsIHByb2ZpbGUsIHZpZXdNb2RlbCkKCiAgICAgICAgICAgICAgICAgICAgICAgIHdlYkNocm9tZUNsaWVudCA9IG9iamVjdCA6IFdlYkNocm9tZUNsaWVudCgpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblByb2dyZXNzQ2hhbmdlZCh2aWV3OiBXZWJWaWV3PywgbmV3UHJvZ3Jlc3M6IEludCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZpZXdNb2RlbC51cGRhdGVUYWJQYWdlU3RhdGUoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRhYklkID0gdGFiLnRhYklkLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwcm9ncmVzcyA9IG5ld1Byb2dyZXNzLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpc0xvYWRpbmcgPSBuZXdQcm9ncmVzcyA8IDEwMCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uUmVjZWl2ZWRUaXRsZSh2aWV3OiBXZWJWaWV3PywgdGl0bGU6IFN0cmluZz8pIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2aWV3TW9kZWwudXBkYXRlVGFiUGFnZVN0YXRlKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0YWJJZCA9IHRhYi50YWJJZCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSB0aXRsZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgICAgIHdlYlZpZXdDbGllbnQgPSBvYmplY3QgOiBXZWJWaWV3Q2xpZW50KCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIHNob3VsZEludGVyY2VwdFJlcXVlc3QoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmlldzogV2ViVmlldz8sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVxdWVzdDogV2ViUmVzb3VyY2VSZXF1ZXN0PywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICk6IFdlYlJlc291cmNlUmVzcG9uc2U/IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAocmVxdWVzdCA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiBudWxsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCByZXFVcmwgPSByZXF1ZXN0LnVybC50b1N0cmluZygpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHByb2ZpbGUuaHR0cHNPbmx5RW5hYmxlZCAmJiBwcm9maWxlLmFudGlNaXRtR3VhcmRFbmFibGVkICYmCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICFyZXF1ZXN0LmlzRm9yTWFpbkZyYW1lICYmIHJlcVVybC5zdGFydHNXaXRoKCJodHRwOi8vIiwgaWdub3JlQ2FzZSA9IHRydWUpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBob3N0ID0gcmVxdWVzdC51cmwuaG9zdC5vckVtcHR5KCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmlld01vZGVsLnJlY29yZE1pdG1Eb3duZ3JhZGVCbG9ja2VkKGhvc3QpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiB2aWV3TW9kZWwuYWRCbG9ja0VuZ2luZS5lbXB0eUJsb2NrZWRSZXNwb25zZSgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmICghcHJvZmlsZS5hZEJsb2NrRW5hYmxlZCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gc3VwZXIuc2hvdWxkSW50ZXJjZXB0UmVxdWVzdCh2aWV3LCByZXF1ZXN0KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgcmVzdWx0ID0gdmlld01vZGVsLmFkQmxvY2tFbmdpbmUuZXZhbHVhdGVSZXF1ZXN0KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB1cmwgPSByZXFVcmwsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlzTWFpbkZyYW1lID0gcmVxdWVzdC5pc0Zvck1haW5GcmFtZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHJlc3VsdC5ibG9ja2VkKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZpZXdNb2RlbC5yZWNvcmRCbG9ja2VkSW5UYWIoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0YWJJZCA9IHRhYi50YWJJZCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlzQWQgPSByZXN1bHQuY2F0ZWdvcnkgIT0gIlRSQUNLRVIiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiB2aWV3TW9kZWwuYWRCbG9ja0VuZ2luZS5lbXB0eUJsb2NrZWRSZXNwb25zZSgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiBzdXBlci5zaG91bGRJbnRlcmNlcHRSZXF1ZXN0KHZpZXcsIHJlcXVlc3QpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIHNob3VsZE92ZXJyaWRlVXJsTG9hZGluZygKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2aWV3OiBXZWJWaWV3PywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXF1ZXN0OiBXZWJSZXNvdXJjZVJlcXVlc3Q/LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgKTogQm9vbGVhbiB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHJhd1VybCA9IHJlcXVlc3Q/LnVybD8udG9TdHJpbmcoKSA/OiByZXR1cm4gZmFsc2UKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgbG93ZXIgPSByYXdVcmwubG93ZXJjYXNlKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoIWxvd2VyLnN0YXJ0c1dpdGgoImh0dHBzOi8vIikgJiYgIWxvd2VyLnN0YXJ0c1dpdGgoImh0dHA6Ly8iKSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gdHJ1ZQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgY2xlYW5VcmwgPSB2aWV3TW9kZWwuYWRCbG9ja0VuZ2luZS5zdHJpcFRyYWNraW5nUGFyYW1zKHJhd1VybCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgdXBncmFkZWQgPSBpZiAocHJvZmlsZS5odHRwc09ubHlFbmFibGVkICYmIGNsZWFuVXJsLnN0YXJ0c1dpdGgoImh0dHA6Ly8iKSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAocHJvZmlsZS5hbnRpTWl0bUd1YXJkRW5hYmxlZCAmJiByZXF1ZXN0Py5pc1JlZGlyZWN0ID09IHRydWUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZpZXdNb2RlbC5yZWNvcmRNaXRtRG93bmdyYWRlQmxvY2tlZChyZXF1ZXN0LnVybD8uaG9zdC5vckVtcHR5KCkpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgImh0dHBzOi8vIiArIGNsZWFuVXJsLnJlbW92ZVByZWZpeCgiaHR0cDovLyIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY2xlYW5VcmwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHVwZ3JhZGVkICE9IHJhd1VybCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2aWV3Py5sb2FkVXJsKHVwZ3JhZGVkKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gdHJ1ZQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gZmFsc2UKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gb25SZWNlaXZlZFNzbEVycm9yKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZpZXc6IFdlYlZpZXc/LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGhhbmRsZXI6IFNzbEVycm9ySGFuZGxlcj8sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZXJyb3I6IFNzbEVycm9yPywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGhhbmRsZXI/LmNhbmNlbCgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGZhaWxpbmdIb3N0ID0gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBqYXZhLm5ldC5VUkkoZXJyb3I/LnVybCA/OiB2aWV3Py51cmwub3JFbXB0eSgpKS5ob3N0Lm9yRW1wdHkoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0uZ2V0T3JEZWZhdWx0KCIiKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZpZXdNb2RlbC5yZWNvcmRNaXRtU3NsQmxvY2tlZChmYWlsaW5nSG9zdCwgZXJyb3IpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmlldz8uc3RvcExvYWRpbmcoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblBhZ2VTdGFydGVkKHZpZXc6IFdlYlZpZXc/LCB1cmw6IFN0cmluZz8sIGZhdmljb246IEJpdG1hcD8pIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdXBlci5vblBhZ2VTdGFydGVkKHZpZXcsIHVybCwgZmF2aWNvbikKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2aWV3TW9kZWwudXBkYXRlVGFiUGFnZVN0YXRlKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0YWJJZCA9IHRhYi50YWJJZCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdXJsID0gdXJsLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpc0xvYWRpbmcgPSB0cnVlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjYW5Hb0JhY2sgPSB2aWV3Py5jYW5Hb0JhY2soKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY2FuR29Gb3J3YXJkID0gdmlldz8uY2FuR29Gb3J3YXJkKCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblBhZ2VGaW5pc2hlZCh2aWV3OiBXZWJWaWV3PywgdXJsOiBTdHJpbmc/KSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc3VwZXIub25QYWdlRmluaXNoZWQodmlldywgdXJsKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBzdHJpY3RNb2RlID0gdGFiLmlzQW5vbnltaXR5VGFiCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHNoaWVsZFNjcmlwdCA9IHZpZXdNb2RlbC5hZEJsb2NrRW5naW5lLmJ1aWxkUHJpdmFjeUluamVjdGlvblNjcmlwdCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYWRCbG9ja0VuYWJsZWQgPSBwcm9maWxlLmFkQmxvY2tFbmFibGVkLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBkYXJrTW9kZVdlYkVuYWJsZWQgPSBwcm9maWxlLmRhcmtNb2RlV2ViRW5hYmxlZCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaHR0cHNPbmx5RW5hYmxlZCA9IHByb2ZpbGUuaHR0cHNPbmx5RW5hYmxlZCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc3RyaWN0QW5vbnltaXR5ID0gc3RyaWN0TW9kZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgd2ViUnRjU2hpZWxkRW5hYmxlZCA9IHByb2ZpbGUud2ViUnRjU2hpZWxkRW5hYmxlZCB8fCBzdHJpY3RNb2RlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbnRpRmluZ2VycHJpbnRFbmFibGVkID0gcHJvZmlsZS5hbnRpRmluZ2VycHJpbnRFbmFibGVkIHx8IHN0cmljdE1vZGUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBvcHVwQmxvY2tFbmFibGVkID0gcHJvZmlsZS5wb3B1cEJsb2NrRW5hYmxlZCB8fCBzdHJpY3RNb2RlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBncGNIZWFkZXJFbmFibGVkID0gcHJvZmlsZS5ncGNIZWFkZXJFbmFibGVkIHx8IHN0cmljdE1vZGUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZpZXc/LmV2YWx1YXRlSmF2YXNjcmlwdChzaGllbGRTY3JpcHQsIG51bGwpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmlld01vZGVsLnVwZGF0ZVRhYlBhZ2VTdGF0ZSgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGFiSWQgPSB0YWIudGFiSWQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVybCA9IHVybCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSB2aWV3Py50aXRsZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaXNMb2FkaW5nID0gZmFsc2UsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHByb2dyZXNzID0gMTAwLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjYW5Hb0JhY2sgPSB2aWV3Py5jYW5Hb0JhY2soKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY2FuR29Gb3J3YXJkID0gdmlldz8uY2FuR29Gb3J3YXJkKCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblJlbmRlclByb2Nlc3NHb25lKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZpZXc6IFdlYlZpZXc/LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRldGFpbDogUmVuZGVyUHJvY2Vzc0dvbmVEZXRhaWw/LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgKTogQm9vbGVhbiB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmlld01vZGVsLnJlY292ZXJDcmFzaGVkV2ViVmlldyh0YWIudGFiSWQpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICAgICAgdmlld01vZGVsLnJlZ2lzdGVyV2ViVmlldyh0YWIudGFiSWQsIHRoaXMpCiAgICAgICAgICAgICAgICAgICAgICAgIGlmICh0YWIudXJsLmlzTm90QmxhbmsoKSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGhlYWRlcnMgPSBpZiAocHJvZmlsZS5ncGNIZWFkZXJFbmFibGVkKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbWFwT2YoIkROVCIgdG8gIjEiLCAiU2VjLUdQQyIgdG8gIjEiKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIGVtcHR5TWFwKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxvYWRVcmwodGFiLnVybCwgaGVhZGVycykKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSwKICAgICAgICAgICAgdXBkYXRlID0geyB3ZWJWaWV3IC0+CiAgICAgICAgICAgICAgICBhcHBseUhhcmRlbmVkU2V0dGluZ3Mod2ViVmlldywgdGFiLCBwcm9maWxlLCB2aWV3TW9kZWwpCiAgICAgICAgICAgICAgICBpZiAodGFiLnVybC5pc05vdEJsYW5rKCkgJiYgd2ViVmlldy51cmwuaXNOdWxsT3JCbGFuaygpKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIGhlYWRlcnMgPSBpZiAocHJvZmlsZS5ncGNIZWFkZXJFbmFibGVkKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIG1hcE9mKCJETlQiIHRvICIxIiwgIlNlYy1HUEMiIHRvICIxIikKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgZW1wdHlNYXAoKQogICAgICAgICAgICAgICAgICAgIHdlYlZpZXcubG9hZFVybCh0YWIudXJsLCBoZWFkZXJzKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9LAogICAgICAgICkKICAgIH0KfQoKQFN1cHByZXNzTGludCgiU2V0SmF2YVNjcmlwdEVuYWJsZWQiKQpwcml2YXRlIGZ1biBhcHBseUhhcmRlbmVkU2V0dGluZ3MoCiAgICB3ZWJWaWV3OiBXZWJWaWV3LAogICAgdGFiOiBCcm93c2VyVGFiLAogICAgcHJvZmlsZTogVmF1bHRQcm9maWxlLAogICAgdmlld01vZGVsOiBCcm93c2VyVmlld01vZGVsLAopIHsKICAgIC8vIFNjb3BlIHRvdWNoLW9ic2N1cmUgLyBzY3JlZW4gc2hpZWxkIHN0cmljdGx5IHRvIHByaXZhdGUvYW5vbnltaXR5IHRhYnMgKE9GRiBvbiBQdWJsaWMgJiBFeHBsb3JlciB0YWJzKQogICAgd2ViVmlldy5maWx0ZXJUb3VjaGVzV2hlbk9ic2N1cmVkID0gdGFiLmlzQW5vbnltaXR5VGFiICYmIHByb2ZpbGUuc2NyZWVuU2hpZWxkRW5hYmxlZAogICAgdmFsIHplcm9Db29raWUgPSB0YWIuaXNaZXJvQ29va2llV2FsbGV0VGFiCiAgICB2aWV3TW9kZWwuY29va2llQ29udGFpbmVyTWFuYWdlci5jb25maWd1cmVXZWJWaWV3Q29va2llcygKICAgICAgICB3ZWJWaWV3ID0gd2ViVmlldywKICAgICAgICBpc29sYXRpb25FbmFibGVkID0gcHJvZmlsZS5jb29raWVJc29sYXRpb25FbmFibGVkIHx8IHRhYi5pc0Fub255bWl0eVRhYiB8fCB6ZXJvQ29va2llLAogICAgICAgIGRpc2FibGVDb29raWVzID0gemVyb0Nvb2tpZSwKICAgICkKICAgIHdlYlZpZXcuc2V0dGluZ3MuYXBwbHkgewogICAgICAgIGphdmFTY3JpcHRFbmFibGVkID0gdHJ1ZQogICAgICAgIGRvbVN0b3JhZ2VFbmFibGVkID0gIXRhYi5pc0Fub255bWl0eVRhYiAmJiAhemVyb0Nvb2tpZQogICAgICAgIEBTdXBwcmVzcygiREVQUkVDQVRJT04iKQogICAgICAgIGRhdGFiYXNlRW5hYmxlZCA9IGZhbHNlCiAgICAgICAgQFN1cHByZXNzKCJERVBSRUNBVElPTiIpCiAgICAgICAgc2F2ZUZvcm1EYXRhID0gZmFsc2UKICAgICAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgICAgICBzYXZlUGFzc3dvcmQgPSBmYWxzZQogICAgICAgIGFsbG93RmlsZUFjY2VzcyA9IGZhbHNlCiAgICAgICAgYWxsb3dDb250ZW50QWNjZXNzID0gZmFsc2UKICAgICAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgICAgICBhbGxvd0ZpbGVBY2Nlc3NGcm9tRmlsZVVSTHMgPSBmYWxzZQogICAgICAgIEBTdXBwcmVzcygiREVQUkVDQVRJT04iKQogICAgICAgIGFsbG93VW5pdmVyc2FsQWNjZXNzRnJvbUZpbGVVUkxzID0gZmFsc2UKICAgICAgICBtaXhlZENvbnRlbnRNb2RlID0gV2ViU2V0dGluZ3MuTUlYRURfQ09OVEVOVF9ORVZFUl9BTExPVwogICAgICAgIHNldEdlb2xvY2F0aW9uRW5hYmxlZChmYWxzZSkKICAgICAgICBtZWRpYVBsYXliYWNrUmVxdWlyZXNVc2VyR2VzdHVyZSA9IHRydWUKICAgICAgICB1c2VXaWRlVmlld1BvcnQgPSB0cnVlCiAgICAgICAgbG9hZFdpdGhPdmVydmlld01vZGUgPSB0cnVlCiAgICAgICAgYnVpbHRJblpvb21Db250cm9scyA9IHRydWUKICAgICAgICBkaXNwbGF5Wm9vbUNvbnRyb2xzID0gZmFsc2UKICAgICAgICBjYWNoZU1vZGUgPSBpZiAocHJvZmlsZS5jb21wYWN0TWVtb3J5RW5hYmxlZCB8fCB0YWIuaXNBbm9ueW1pdHlUYWIpIHsKICAgICAgICAgICAgV2ViU2V0dGluZ3MuTE9BRF9OT19DQUNIRQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIFdlYlNldHRpbmdzLkxPQURfREVGQVVMVAogICAgICAgIH0KICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuTykgewogICAgICAgICAgICBzYWZlQnJvd3NpbmdFbmFibGVkID0gdHJ1ZQogICAgICAgIH0KICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuVElSQU1JU1UpIHsKICAgICAgICAgICAgaXNBbGdvcml0aG1pY0RhcmtlbmluZ0FsbG93ZWQgPSBwcm9maWxlLmRhcmtNb2RlV2ViRW5hYmxlZAogICAgICAgIH0gZWxzZSBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuUSkgewogICAgICAgICAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgICAgICAgICAgZm9yY2VEYXJrID0gaWYgKHByb2ZpbGUuZGFya01vZGVXZWJFbmFibGVkKSBXZWJTZXR0aW5ncy5GT1JDRV9EQVJLX09OIGVsc2UgV2ViU2V0dGluZ3MuRk9SQ0VfREFSS19PRkYKICAgICAgICB9CiAgICB9Cn0K
+package com.example.ui.components
+
+import android.annotation.SuppressLint
+import android.graphics.Bitmap
+import android.net.http.SslError
+import android.os.Build
+import android.view.ViewGroup
+import android.webkit.RenderProcessGoneDetail
+import android.webkit.SslErrorHandler
+import android.webkit.WebChromeClient
+import android.webkit.WebResourceRequest
+import android.webkit.WebResourceResponse
+import android.webkit.WebSettings
+import android.webkit.WebView
+import android.webkit.WebViewClient
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.key
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.viewinterop.AndroidView
+import com.example.data.BrowserTab
+import com.example.data.VaultProfile
+import com.example.ui.BrowserViewModel
+
+@SuppressLint("SetJavaScriptEnabled")
+@Composable
+fun WebViewport(
+    tab: BrowserTab,
+    profile: VaultProfile,
+    viewModel: BrowserViewModel,
+    modifier: Modifier = Modifier,
+) {
+    key(tab.tabId) {
+        AndroidView(
+            modifier = modifier,
+            factory = { context ->
+                val existing = viewModel.getRegisteredWebView(tab.tabId)
+                if (existing != null) {
+                    (existing.parent as? ViewGroup)?.removeView(existing)
+                    applyHardenedSettings(existing, tab, profile, viewModel)
+                    existing
+                } else {
+                    WebView(context).apply {
+                        layoutParams = ViewGroup.LayoutParams(
+                            ViewGroup.LayoutParams.MATCH_PARENT,
+                            ViewGroup.LayoutParams.MATCH_PARENT,
+                        )
+                        setBackgroundColor(0xFF04070F.toInt())
+                        filterTouchesWhenObscured = tab.isAnonymityTab && profile.screenShieldEnabled
+                        applyHardenedSettings(this, tab, profile, viewModel)
+
+                        webChromeClient = object : WebChromeClient() {
+                            override fun onProgressChanged(view: WebView?, newProgress: Int) {
+                                viewModel.updateTabPageState(
+                                    tabId = tab.tabId,
+                                    progress = newProgress,
+                                    isLoading = newProgress < 100,
+                                )
+                            }
+
+                            override fun onReceivedTitle(view: WebView?, title: String?) {
+                                viewModel.updateTabPageState(
+                                    tabId = tab.tabId,
+                                    title = title,
+                                )
+                            }
+                        }
+
+                        webViewClient = object : WebViewClient() {
+                            override fun shouldInterceptRequest(
+                                view: WebView?,
+                                request: WebResourceRequest?,
+                            ): WebResourceResponse? {
+                                if (request == null) {
+                                    return null
+                                }
+                                val reqUrl = request.url.toString()
+                                if (profile.httpsOnlyEnabled && profile.antiMitmGuardEnabled &&
+                                    !request.isForMainFrame && reqUrl.startsWith("http://", ignoreCase = true)
+                                ) {
+                                    val host = request.url.host.orEmpty()
+                                    viewModel.recordMitmDowngradeBlocked(host)
+                                    return viewModel.adBlockEngine.emptyBlockedResponse()
+                                }
+                                if (!profile.adBlockEnabled) {
+                                    return super.shouldInterceptRequest(view, request)
+                                }
+                                val result = viewModel.adBlockEngine.evaluateRequest(
+                                    url = reqUrl,
+                                    isMainFrame = request.isForMainFrame,
+                                )
+                                if (result.blocked) {
+                                    viewModel.recordBlockedInTab(
+                                        tabId = tab.tabId,
+                                        isAd = result.category != "TRACKER",
+                                    )
+                                    return viewModel.adBlockEngine.emptyBlockedResponse()
+                                }
+                                return super.shouldInterceptRequest(view, request)
+                            }
+
+                            override fun shouldOverrideUrlLoading(
+                                view: WebView?,
+                                request: WebResourceRequest?,
+                            ): Boolean {
+                                val rawUrl = request?.url?.toString() ?: return false
+                                val lower = rawUrl.lowercase()
+                                if (!lower.startsWith("https://") && !lower.startsWith("http://")) {
+                                    return true
+                                }
+                                val cleanUrl = viewModel.adBlockEngine.stripTrackingParams(rawUrl)
+                                val upgraded = if (profile.httpsOnlyEnabled && cleanUrl.startsWith("http://")) {
+                                    if (profile.antiMitmGuardEnabled && request?.isRedirect == true) {
+                                        viewModel.recordMitmDowngradeBlocked(request.url?.host.orEmpty())
+                                    }
+                                    "https://" + cleanUrl.removePrefix("http://")
+                                } else {
+                                    cleanUrl
+                                }
+                                if (upgraded != rawUrl) {
+                                    view?.loadUrl(upgraded)
+                                    return true
+                                }
+                                return false
+                            }
+
+                            override fun onReceivedSslError(
+                                view: WebView?,
+                                handler: SslErrorHandler?,
+                                error: SslError?,
+                            ) {
+                                handler?.cancel()
+                                val failingHost = runCatching {
+                                    java.net.URI(error?.url ?: view?.url.orEmpty()).host.orEmpty()
+                                }.getOrDefault("")
+                                viewModel.recordMitmSslBlocked(failingHost, error)
+                                view?.stopLoading()
+                            }
+
+                            override fun onPageStarted(view: WebView?, url: String?, favicon: Bitmap?) {
+                                super.onPageStarted(view, url, favicon)
+                                viewModel.updateTabPageState(
+                                    tabId = tab.tabId,
+                                    url = url,
+                                    isLoading = true,
+                                    canGoBack = view?.canGoBack(),
+                                    canGoForward = view?.canGoForward(),
+                                )
+                            }
+
+                            override fun onPageFinished(view: WebView?, url: String?) {
+                                super.onPageFinished(view, url)
+                                val strictMode = tab.isAnonymityTab
+                                val shieldScript = viewModel.adBlockEngine.buildPrivacyInjectionScript(
+                                    adBlockEnabled = profile.adBlockEnabled,
+                                    darkModeWebEnabled = profile.darkModeWebEnabled,
+                                    httpsOnlyEnabled = profile.httpsOnlyEnabled,
+                                    strictAnonymity = strictMode,
+                                    webRtcShieldEnabled = profile.webRtcShieldEnabled || strictMode,
+                                    antiFingerprintEnabled = profile.antiFingerprintEnabled || strictMode,
+                                    popupBlockEnabled = profile.popupBlockEnabled || strictMode,
+                                    gpcHeaderEnabled = profile.gpcHeaderEnabled || strictMode,
+                                )
+                                view?.evaluateJavascript(shieldScript, null)
+                                viewModel.updateTabPageState(
+                                    tabId = tab.tabId,
+                                    url = url,
+                                    title = view?.title,
+                                    isLoading = false,
+                                    progress = 100,
+                                    canGoBack = view?.canGoBack(),
+                                    canGoForward = view?.canGoForward(),
+                                )
+                            }
+
+                            override fun onRenderProcessGone(
+                                view: WebView?,
+                                detail: RenderProcessGoneDetail?,
+                            ): Boolean {
+                                viewModel.recoverCrashedWebView(tab.tabId)
+                                return true
+                            }
+                        }
+
+                        viewModel.registerWebView(tab.tabId, this)
+                        if (tab.url.isNotBlank()) {
+                            val headers = if (profile.gpcHeaderEnabled) {
+                                mapOf("DNT" to "1", "Sec-GPC" to "1")
+                            } else emptyMap()
+                            loadUrl(tab.url, headers)
+                        }
+                    }
+                }
+            },
+            update = { webView ->
+                applyHardenedSettings(webView, tab, profile, viewModel)
+                if (tab.url.isNotBlank() && webView.url.isNullOrBlank()) {
+                    val headers = if (profile.gpcHeaderEnabled) {
+                        mapOf("DNT" to "1", "Sec-GPC" to "1")
+                    } else emptyMap()
+                    webView.loadUrl(tab.url, headers)
+                }
+            },
+        )
+    }
+}
+
+@SuppressLint("SetJavaScriptEnabled")
+private fun applyHardenedSettings(
+    webView: WebView,
+    tab: BrowserTab,
+    profile: VaultProfile,
+    viewModel: BrowserViewModel,
+) {
+    // Scope touch-obscure / screen shield strictly to private/anonymity tabs (OFF on Public & Explorer tabs)
+    webView.filterTouchesWhenObscured = tab.isAnonymityTab && profile.screenShieldEnabled
+    val zeroCookie = tab.isZeroCookieWalletTab
+    viewModel.cookieContainerManager.configureWebViewCookies(
+        webView = webView,
+        isolationEnabled = profile.cookieIsolationEnabled || tab.isAnonymityTab || zeroCookie,
+        disableCookies = zeroCookie,
+    )
+    webView.settings.apply {
+        javaScriptEnabled = true
+        domStorageEnabled = !tab.isAnonymityTab && !zeroCookie
+        @Suppress("DEPRECATION")
+        databaseEnabled = false
+        @Suppress("DEPRECATION")
+        saveFormData = false
+        @Suppress("DEPRECATION")
+        savePassword = false
+        allowFileAccess = false
+        allowContentAccess = false
+        @Suppress("DEPRECATION")
+        allowFileAccessFromFileURLs = false
+        @Suppress("DEPRECATION")
+        allowUniversalAccessFromFileURLs = false
+        mixedContentMode = WebSettings.MIXED_CONTENT_NEVER_ALLOW
+        setGeolocationEnabled(false)
+        mediaPlaybackRequiresUserGesture = true
+        useWideViewPort = true
+        loadWithOverviewMode = true
+        builtInZoomControls = true
+        displayZoomControls = false
+        cacheMode = if (profile.compactMemoryEnabled || tab.isAnonymityTab) {
+            WebSettings.LOAD_NO_CACHE
+        } else {
+            WebSettings.LOAD_DEFAULT
+        }
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            safeBrowsingEnabled = true
+        }
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            isAlgorithmicDarkeningAllowed = profile.darkModeWebEnabled
+        } else if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+            @Suppress("DEPRECATION")
+            forceDark = if (profile.darkModeWebEnabled) WebSettings.FORCE_DARK_ON else WebSettings.FORCE_DARK_OFF
+        }
+    }
+}

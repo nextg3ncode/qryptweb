@@ -1,1 +1,340 @@
-cGFja2FnZSBjb20uZXhhbXBsZS5zZWN1cml0eQoKaW1wb3J0IGFuZHJvaWQuYXBwLkFjdGl2aXR5CmltcG9ydCBhbmRyb2lkLmFwcC5LZXlndWFyZE1hbmFnZXIKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkLmhhcmR3YXJlLmJpb21ldHJpY3MuQmlvbWV0cmljTWFuYWdlcgppbXBvcnQgYW5kcm9pZC5oYXJkd2FyZS5iaW9tZXRyaWNzLkJpb21ldHJpY1Byb21wdAppbXBvcnQgYW5kcm9pZC5oYXJkd2FyZS5kaXNwbGF5LkRpc3BsYXlNYW5hZ2VyCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkLm9zLkNhbmNlbGxhdGlvblNpZ25hbAppbXBvcnQgYW5kcm9pZC5zZWN1cml0eS5rZXlzdG9yZS5LZXlHZW5QYXJhbWV0ZXJTcGVjCmltcG9ydCBhbmRyb2lkLnNlY3VyaXR5LmtleXN0b3JlLktleVByb3BlcnRpZXMKaW1wb3J0IGFuZHJvaWQudmlldy5EaXNwbGF5CmltcG9ydCBhbmRyb2lkLnZpZXcuV2luZG93TWFuYWdlcgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuTXV0YWJsZVN0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuU3RhdGVGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5hc1N0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cudXBkYXRlCmltcG9ydCBqYXZhLnNlY3VyaXR5Lk1lc3NhZ2VEaWdlc3QKaW1wb3J0IGphdmF4LmNyeXB0by5TZWNyZXRLZXkKCmRhdGEgY2xhc3MgU2NyZWVuR3VhcmRTdGF0dXMoCiAgICB2YWwgZmxhZ1NlY3VyZUFjdGl2ZTogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIGhpZGVPdmVybGF5V2luZG93c0FjdGl2ZTogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIHJlY2VudHNIaWRkZW5BY3RpdmU6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCB0b3VjaE9ic2N1cmVGaWx0ZXJBY3RpdmU6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBleHRlcm5hbERpc3BsYXlEZXRlY3RlZDogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIGV4dGVybmFsRGlzcGxheU5hbWVzOiBMaXN0PFN0cmluZz4gPSBlbXB0eUxpc3QoKSwKICAgIHZhbCBzY3JlZW5SZWNvcmRpbmdEZXRlY3RlZDogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIHNjcmVlbnNob3RBdHRlbXB0Q291bnQ6IEludCA9IDAsCiAgICB2YWwgaXNQYWdlR3VhcmRMb2NrZWQ6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBsb2NrUmVhc29uOiBTdHJpbmc/ID0gbnVsbCwKKSB7CiAgICB2YWwgYWN0aXZlTGF5ZXJDb3VudDogSW50CiAgICAgICAgZ2V0KCkgPSBsaXN0T2YoCiAgICAgICAgICAgIGZsYWdTZWN1cmVBY3RpdmUsCiAgICAgICAgICAgIGhpZGVPdmVybGF5V2luZG93c0FjdGl2ZSwKICAgICAgICAgICAgcmVjZW50c0hpZGRlbkFjdGl2ZSwKICAgICAgICAgICAgdG91Y2hPYnNjdXJlRmlsdGVyQWN0aXZlLAogICAgICAgICAgICB0cnVlLCAvLyBEaXNwbGF5TWFuYWdlciBleHRlcm5hbC92aXJ0dWFsIGNhc3Qgc2VudGluZWwgYWx3YXlzIGFjdGl2ZQogICAgICAgICAgICB0cnVlLCAvLyBMaWZlY3ljbGUgZm9jdXMtbG9zcyAvIGJhY2tncm91bmQgY3VydGFpbiBhbHdheXMgYXJtZWQgd2hlbiBsb2NrIGVuYWJsZWQKICAgICAgICApLmNvdW50IHsgaXQgfQp9CgovKioKICogTXVsdGktTGF5ZXIgU2NyZWVuLCBBbnRpLVNjcmVlbnNoYXJlLCBBbnRpLU92ZXJsYXkgJiBPd25lci1Pbmx5IEd1YXJkIFBhZ2UgTG9jayBFbmdpbmUuCiAqCiAqIEVuZm9yY2VzOgogKiAxLiBXaW5kb3dNYW5hZ2VyLkxheW91dFBhcmFtcy5GTEFHX1NFQ1VSRSAoYmxvY2tzIHNjcmVlbnNob3RzLCBzY3JlZW4gcmVjb3JkaW5nLCBjYXN0aW5nLCBSZWNlbnRzIHByZXZpZXcpLgogKiAyLiBXaW5kb3cuc2V0SGlkZU92ZXJsYXlXaW5kb3dzKHRydWUpIChBUEkgMzErLCBibG9ja3MgdGhpcmQtcGFydHkgb3ZlcmxheS9zY3JhcGluZyB3aW5kb3dzKS4KICogMy4gQWN0aXZpdHkuc2V0UmVjZW50c1NjcmVlbnNob3RFbmFibGVkKGZhbHNlKSAoQVBJIDMzKywgc3RyaXBzIFJlY2VudHMgc25hcHNob3RzKS4KICogNC4gVmlldy5maWx0ZXJUb3VjaGVzV2hlbk9ic2N1cmVkID0gdHJ1ZSAoZHJvcHMgb2JzY3VyZWQgdGFwamFja2luZyB0b3VjaGVzKS4KICogNS4gRGlzcGxheU1hbmFnZXIgZXh0ZXJuYWwvdmlydHVhbC9wcmVzZW50YXRpb24gZGlzcGxheSBzZW50aW5lbCAobG9ja3MgcGFnZSBpZiBjYXN0L3ZpcnR1YWwgZGlzcGxheSBhdHRhY2hlZCkuCiAqIDYuIEFjdGl2aXR5LlNjcmVlbkNhcHR1cmVDYWxsYmFjayAoQVBJIDM0KykgJiBXaW5kb3dNYW5hZ2VyLmFkZFNjcmVlblJlY29yZGluZ0NhbGxiYWNrIChBUEkgMzUrKS4KICogNy4gT3duZXItb25seSBHdWFyZCBQYWdlIExvY2sgKGF1dG8tbG9ja3Mgb24gZXh0ZXJuYWwgY2FwdHVyZSwgZGlzcGxheSBwcm9qZWN0aW9uLCBvciBiYWNrZ3JvdW5kIHN3aXRjaCkuCiAqLwpjbGFzcyBBbm9ueW1pdHlTY3JlZW5HdWFyZChwcml2YXRlIHZhbCBhcHBDb250ZXh0OiBDb250ZXh0KSB7CgogICAgcHJpdmF0ZSB2YWwgX3N0YXR1cyA9IE11dGFibGVTdGF0ZUZsb3coU2NyZWVuR3VhcmRTdGF0dXMoKSkKICAgIHZhbCBzdGF0dXM6IFN0YXRlRmxvdzxTY3JlZW5HdWFyZFN0YXR1cz4gPSBfc3RhdHVzLmFzU3RhdGVGbG93KCkKCiAgICBwcml2YXRlIHZhbCBkaXNwbGF5TWFuYWdlciA9IGFwcENvbnRleHQuZ2V0U3lzdGVtU2VydmljZShEaXNwbGF5TWFuYWdlcjo6Y2xhc3MuamF2YSkKICAgIHByaXZhdGUgdmFyIGRpc3BsYXlMaXN0ZW5lcjogRGlzcGxheU1hbmFnZXIuRGlzcGxheUxpc3RlbmVyPyA9IG51bGwKCiAgICBwcml2YXRlIHZhciBzY3JlZW5DYXB0dXJlQ2FsbGJhY2s6IEFueT8gPSBudWxsCiAgICBwcml2YXRlIHZhciBzY3JlZW5SZWNvcmRpbmdDYWxsYmFjazogQW55PyA9IG51bGwKCiAgICBAVm9sYXRpbGUKICAgIHByaXZhdGUgdmFyIHByaXZhdGVUYWJBY3RpdmU6IEJvb2xlYW4gPSBmYWxzZQoKICAgIGZ1biBzZXRQcml2YXRlVGFiQWN0aXZlKGFjdGl2ZTogQm9vbGVhbikgewogICAgICAgIHByaXZhdGVUYWJBY3RpdmUgPSBhY3RpdmUKICAgIH0KCiAgICBmdW4gaXNQcml2YXRlVGFiQWN0aXZlKCk6IEJvb2xlYW4gPSBwcml2YXRlVGFiQWN0aXZlCgogICAgZnVuIHJlZnJlc2hFeHRlcm5hbERpc3BsYXlzKGF1dG9Mb2NrT25UaHJlYXQ6IEJvb2xlYW4pIHsKICAgICAgICB2YWwgZGlzcGxheXMgPSBkaXNwbGF5TWFuYWdlcj8uZGlzcGxheXMub3JFbXB0eSgpCiAgICAgICAgdmFsIHN1c3BpY2lvdXMgPSBkaXNwbGF5cy5maWx0ZXIgeyBkaXNwbGF5IC0+CiAgICAgICAgICAgIGRpc3BsYXkuZGlzcGxheUlkICE9IERpc3BsYXkuREVGQVVMVF9ESVNQTEFZICYmCiAgICAgICAgICAgICAgICAoZGlzcGxheS5mbGFncyBhbmQgRGlzcGxheS5GTEFHX1BSRVNFTlRBVElPTiAhPSAwIHx8CiAgICAgICAgICAgICAgICAgICAgZGlzcGxheS5mbGFncyBhbmQgRGlzcGxheS5GTEFHX1BSSVZBVEUgPT0gMCB8fAogICAgICAgICAgICAgICAgICAgIGRpc3BsYXkubmFtZS5jb250YWlucygidmlydHVhbCIsIGlnbm9yZUNhc2UgPSB0cnVlKSB8fAogICAgICAgICAgICAgICAgICAgIGRpc3BsYXkubmFtZS5jb250YWlucygiY2FzdCIsIGlnbm9yZUNhc2UgPSB0cnVlKSB8fAogICAgICAgICAgICAgICAgICAgIGRpc3BsYXkubmFtZS5jb250YWlucygic2NyZWVuIiwgaWdub3JlQ2FzZSA9IHRydWUpIHx8CiAgICAgICAgICAgICAgICAgICAgZGlzcGxheS5uYW1lLmNvbnRhaW5zKCJtaXJyb3IiLCBpZ25vcmVDYXNlID0gdHJ1ZSkpCiAgICAgICAgfQogICAgICAgIHZhbCBkZXRlY3RlZCA9IHN1c3BpY2lvdXMuaXNOb3RFbXB0eSgpCiAgICAgICAgdmFsIG5hbWVzID0gc3VzcGljaW91cy5tYXAgeyBpdC5uYW1lLmlmQmxhbmsgeyAiRGlzcGxheSAjJHtpdC5kaXNwbGF5SWR9IiB9IH0KICAgICAgICBfc3RhdHVzLnVwZGF0ZSB7IGN1cnJlbnQgLT4KICAgICAgICAgICAgdmFsIHNob3VsZExvY2sgPSBjdXJyZW50LmlzUGFnZUd1YXJkTG9ja2VkIHx8IChhdXRvTG9ja09uVGhyZWF0ICYmIGRldGVjdGVkKQogICAgICAgICAgICB2YWwgcmVhc29uID0gd2hlbiB7CiAgICAgICAgICAgICAgICBkZXRlY3RlZCAtPiAiRXh0ZXJuYWwgLyBzY3JlZW5zaGFyZSBkaXNwbGF5IGRldGVjdGVkICgke25hbWVzLmpvaW5Ub1N0cmluZygpfSkiCiAgICAgICAgICAgICAgICBlbHNlIC0+IGN1cnJlbnQubG9ja1JlYXNvbgogICAgICAgICAgICB9CiAgICAgICAgICAgIGN1cnJlbnQuY29weSgKICAgICAgICAgICAgICAgIGV4dGVybmFsRGlzcGxheURldGVjdGVkID0gZGV0ZWN0ZWQsCiAgICAgICAgICAgICAgICBleHRlcm5hbERpc3BsYXlOYW1lcyA9IG5hbWVzLAogICAgICAgICAgICAgICAgaXNQYWdlR3VhcmRMb2NrZWQgPSBzaG91bGRMb2NrLAogICAgICAgICAgICAgICAgbG9ja1JlYXNvbiA9IHJlYXNvbiwKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gYXBwbHlBY3Rpdml0eVdpbmRvd1Byb3RlY3Rpb25zKAogICAgICAgIGFjdGl2aXR5OiBBY3Rpdml0eSwKICAgICAgICBlbmZvcmNlTXVsdGlMYXllclByb3RlY3Rpb246IEJvb2xlYW4sCiAgICApIHsKICAgICAgICB2YWwgd2luZG93ID0gYWN0aXZpdHkud2luZG93ID86IHJldHVybgogICAgICAgIGlmIChlbmZvcmNlTXVsdGlMYXllclByb3RlY3Rpb24pIHsKICAgICAgICAgICAgd2luZG93LmFkZEZsYWdzKFdpbmRvd01hbmFnZXIuTGF5b3V0UGFyYW1zLkZMQUdfU0VDVVJFKQogICAgICAgICAgICB3aW5kb3cuZGVjb3JWaWV3LmZpbHRlclRvdWNoZXNXaGVuT2JzY3VyZWQgPSB0cnVlCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgd2luZG93LmNsZWFyRmxhZ3MoV2luZG93TWFuYWdlci5MYXlvdXRQYXJhbXMuRkxBR19TRUNVUkUpCiAgICAgICAgICAgIHdpbmRvdy5kZWNvclZpZXcuZmlsdGVyVG91Y2hlc1doZW5PYnNjdXJlZCA9IGZhbHNlCiAgICAgICAgfQoKICAgICAgICB2YXIgaGlkZU92ZXJsYXlzQXBwbGllZCA9IGZhbHNlCiAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLlMpIHsKICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgd2luZG93LnNldEhpZGVPdmVybGF5V2luZG93cyhlbmZvcmNlTXVsdGlMYXllclByb3RlY3Rpb24pCiAgICAgICAgICAgICAgICBoaWRlT3ZlcmxheXNBcHBsaWVkID0gZW5mb3JjZU11bHRpTGF5ZXJQcm90ZWN0aW9uCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHZhciByZWNlbnRzSGlkZGVuID0gZmFsc2UKICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuVElSQU1JU1UpIHsKICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgYWN0aXZpdHkuc2V0UmVjZW50c1NjcmVlbnNob3RFbmFibGVkKCFlbmZvcmNlTXVsdGlMYXllclByb3RlY3Rpb24pCiAgICAgICAgICAgICAgICByZWNlbnRzSGlkZGVuID0gZW5mb3JjZU11bHRpTGF5ZXJQcm90ZWN0aW9uCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIF9zdGF0dXMudXBkYXRlIHsKICAgICAgICAgICAgaXQuY29weSgKICAgICAgICAgICAgICAgIGZsYWdTZWN1cmVBY3RpdmUgPSBlbmZvcmNlTXVsdGlMYXllclByb3RlY3Rpb24sCiAgICAgICAgICAgICAgICBoaWRlT3ZlcmxheVdpbmRvd3NBY3RpdmUgPSBoaWRlT3ZlcmxheXNBcHBsaWVkLAogICAgICAgICAgICAgICAgcmVjZW50c0hpZGRlbkFjdGl2ZSA9IHJlY2VudHNIaWRkZW4sCiAgICAgICAgICAgICAgICB0b3VjaE9ic2N1cmVGaWx0ZXJBY3RpdmUgPSBlbmZvcmNlTXVsdGlMYXllclByb3RlY3Rpb24sCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHJlZ2lzdGVyU3lzdGVtQ2FsbGJhY2tzKAogICAgICAgIGFjdGl2aXR5OiBBY3Rpdml0eSwKICAgICAgICBvbkd1YXJkTG9ja1RyaWdnZXJlZDogKFN0cmluZykgLT4gVW5pdCwKICAgICkgewogICAgICAgIC8vIDEuIERpc3BsYXlNYW5hZ2VyIGxpc3RlbmVyIGZvciBleHRlcm5hbC92aXJ0dWFsL2Nhc3RpbmcgZGlzcGxheXMKICAgICAgICBpZiAoZGlzcGxheUxpc3RlbmVyID09IG51bGwgJiYgZGlzcGxheU1hbmFnZXIgIT0gbnVsbCkgewogICAgICAgICAgICB2YWwgbGlzdGVuZXIgPSBvYmplY3QgOiBEaXNwbGF5TWFuYWdlci5EaXNwbGF5TGlzdGVuZXIgewogICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uRGlzcGxheUFkZGVkKGRpc3BsYXlJZDogSW50KSB7CiAgICAgICAgICAgICAgICAgICAgcmVmcmVzaEV4dGVybmFsRGlzcGxheXMoYXV0b0xvY2tPblRocmVhdCA9IHByaXZhdGVUYWJBY3RpdmUpCiAgICAgICAgICAgICAgICAgICAgaWYgKHByaXZhdGVUYWJBY3RpdmUgJiYgX3N0YXR1cy52YWx1ZS5leHRlcm5hbERpc3BsYXlEZXRlY3RlZCkgewogICAgICAgICAgICAgICAgICAgICAgICBvbkd1YXJkTG9ja1RyaWdnZXJlZCgiRXh0ZXJuYWwgLyBzY3JlZW4tY2FzdCBkaXNwbGF5IGF0dGFjaGVkIikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uRGlzcGxheVJlbW92ZWQoZGlzcGxheUlkOiBJbnQpIHsKICAgICAgICAgICAgICAgICAgICByZWZyZXNoRXh0ZXJuYWxEaXNwbGF5cyhhdXRvTG9ja09uVGhyZWF0ID0gZmFsc2UpCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uRGlzcGxheUNoYW5nZWQoZGlzcGxheUlkOiBJbnQpIHsKICAgICAgICAgICAgICAgICAgICByZWZyZXNoRXh0ZXJuYWxEaXNwbGF5cyhhdXRvTG9ja09uVGhyZWF0ID0gcHJpdmF0ZVRhYkFjdGl2ZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBkaXNwbGF5TGlzdGVuZXIgPSBsaXN0ZW5lcgogICAgICAgICAgICBkaXNwbGF5TWFuYWdlci5yZWdpc3RlckRpc3BsYXlMaXN0ZW5lcihsaXN0ZW5lciwgbnVsbCkKICAgICAgICAgICAgcmVmcmVzaEV4dGVybmFsRGlzcGxheXMoYXV0b0xvY2tPblRocmVhdCA9IHByaXZhdGVUYWJBY3RpdmUpCiAgICAgICAgfQoKICAgICAgICAvLyAyLiBBbmRyb2lkIDE0KyBTY3JlZW5zaG90IGNhcHR1cmUgY2FsbGJhY2sgKG9ubHkgbG9ja3Mgd2hlbiBwcml2YXRlIHRhYiBpcyBhY3RpdmUpCiAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLlVQU0lERV9ET1dOX0NBS0UgJiYgc2NyZWVuQ2FwdHVyZUNhbGxiYWNrID09IG51bGwpIHsKICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgdmFsIGNiID0gQWN0aXZpdHkuU2NyZWVuQ2FwdHVyZUNhbGxiYWNrIHsKICAgICAgICAgICAgICAgICAgICBpZiAocHJpdmF0ZVRhYkFjdGl2ZSkgewogICAgICAgICAgICAgICAgICAgICAgICBfc3RhdHVzLnVwZGF0ZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpdC5jb3B5KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNjcmVlbnNob3RBdHRlbXB0Q291bnQgPSBpdC5zY3JlZW5zaG90QXR0ZW1wdENvdW50ICsgMSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpc1BhZ2VHdWFyZExvY2tlZCA9IHRydWUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbG9ja1JlYXNvbiA9ICJTY3JlZW5zaG90IGF0dGVtcHQgZGV0ZWN0ZWQg4oCUIEd1YXJkIFBhZ2UgTG9jayBlbmdhZ2VkIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBvbkd1YXJkTG9ja1RyaWdnZXJlZCgiU2NyZWVuc2hvdCBhdHRlbXB0IGJsb2NrZWQgYnkgR3VhcmQgUGFnZSBMb2NrIikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBhY3Rpdml0eS5yZWdpc3RlclNjcmVlbkNhcHR1cmVDYWxsYmFjayhhY3Rpdml0eS5tYWluRXhlY3V0b3IsIGNiKQogICAgICAgICAgICAgICAgc2NyZWVuQ2FwdHVyZUNhbGxiYWNrID0gY2IKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgLy8gMy4gQW5kcm9pZCAxNSsgU2NyZWVuIFJlY29yZGluZyB2aXNpYmlsaXR5IGNhbGxiYWNrIChvbmx5IGxvY2tzIHdoZW4gcHJpdmF0ZSB0YWIgaXMgYWN0aXZlKQogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5WQU5JTExBX0lDRV9DUkVBTSAmJiBzY3JlZW5SZWNvcmRpbmdDYWxsYmFjayA9PSBudWxsKSB7CiAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIHZhbCB3bSA9IGFjdGl2aXR5LndpbmRvd01hbmFnZXIKICAgICAgICAgICAgICAgIHZhbCBjYiA9IGphdmEudXRpbC5mdW5jdGlvbi5Db25zdW1lcjxJbnQ+IHsgc3RhdGUgLT4KICAgICAgICAgICAgICAgICAgICB2YWwgcmVjb3JkaW5nID0gc3RhdGUgPT0gV2luZG93TWFuYWdlci5TQ1JFRU5fUkVDT1JESU5HX1NUQVRFX1ZJU0lCTEUKICAgICAgICAgICAgICAgICAgICBfc3RhdHVzLnVwZGF0ZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGl0LmNvcHkoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzY3JlZW5SZWNvcmRpbmdEZXRlY3RlZCA9IHJlY29yZGluZywKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlzUGFnZUd1YXJkTG9ja2VkID0gaXQuaXNQYWdlR3VhcmRMb2NrZWQgfHwgKHByaXZhdGVUYWJBY3RpdmUgJiYgcmVjb3JkaW5nKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxvY2tSZWFzb24gPSBpZiAocHJpdmF0ZVRhYkFjdGl2ZSAmJiByZWNvcmRpbmcpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAiQWN0aXZlIHNjcmVlbiByZWNvcmRpbmcgZGV0ZWN0ZWQg4oCUIHByaXZhdGUgdGFiIGNvbnRlbnQgc2VhbGVkIgogICAgICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpdC5sb2NrUmVhc29uCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGlmIChwcml2YXRlVGFiQWN0aXZlICYmIHJlY29yZGluZykgewogICAgICAgICAgICAgICAgICAgICAgICBvbkd1YXJkTG9ja1RyaWdnZXJlZCgiQWN0aXZlIHNjcmVlbiByZWNvcmRpbmcgZGV0ZWN0ZWQg4oCUIHByaXZhdGUgdGFiIHNlYWxlZCIpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdmFsIGluaXRpYWxTdGF0ZSA9IHdtLmFkZFNjcmVlblJlY29yZGluZ0NhbGxiYWNrKGFjdGl2aXR5Lm1haW5FeGVjdXRvciwgY2IpCiAgICAgICAgICAgICAgICBjYi5hY2NlcHQoaW5pdGlhbFN0YXRlKQogICAgICAgICAgICAgICAgc2NyZWVuUmVjb3JkaW5nQ2FsbGJhY2sgPSBjYgogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biB1bnJlZ2lzdGVyU3lzdGVtQ2FsbGJhY2tzKGFjdGl2aXR5OiBBY3Rpdml0eSkgewogICAgICAgIGRpc3BsYXlMaXN0ZW5lcj8ubGV0IHsgbGlzdGVuZXIgLT4KICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgeyBkaXNwbGF5TWFuYWdlcj8udW5yZWdpc3RlckRpc3BsYXlMaXN0ZW5lcihsaXN0ZW5lcikgfQogICAgICAgICAgICBkaXNwbGF5TGlzdGVuZXIgPSBudWxsCiAgICAgICAgfQogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5VUFNJREVfRE9XTl9DQUtFKSB7CiAgICAgICAgICAgIChzY3JlZW5DYXB0dXJlQ2FsbGJhY2sgYXM/IEFjdGl2aXR5LlNjcmVlbkNhcHR1cmVDYWxsYmFjayk/LmxldCB7IGNiIC0+CiAgICAgICAgICAgICAgICBydW5DYXRjaGluZyB7IGFjdGl2aXR5LnVucmVnaXN0ZXJTY3JlZW5DYXB0dXJlQ2FsbGJhY2soY2IpIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBzY3JlZW5DYXB0dXJlQ2FsbGJhY2sgPSBudWxsCiAgICAgICAgfQogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5WQU5JTExBX0lDRV9DUkVBTSkgewogICAgICAgICAgICBAU3VwcHJlc3MoIlVOQ0hFQ0tFRF9DQVNUIikKICAgICAgICAgICAgKHNjcmVlblJlY29yZGluZ0NhbGxiYWNrIGFzPyBqYXZhLnV0aWwuZnVuY3Rpb24uQ29uc3VtZXI8SW50Pik/LmxldCB7IGNiIC0+CiAgICAgICAgICAgICAgICBydW5DYXRjaGluZyB7IGFjdGl2aXR5LndpbmRvd01hbmFnZXIucmVtb3ZlU2NyZWVuUmVjb3JkaW5nQ2FsbGJhY2soY2IpIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBzY3JlZW5SZWNvcmRpbmdDYWxsYmFjayA9IG51bGwKICAgICAgICB9CiAgICB9CgogICAgZnVuIGxvY2tHdWFyZFBhZ2UocmVhc29uOiBTdHJpbmcpIHsKICAgICAgICBfc3RhdHVzLnVwZGF0ZSB7CiAgICAgICAgICAgIGl0LmNvcHkoCiAgICAgICAgICAgICAgICBpc1BhZ2VHdWFyZExvY2tlZCA9IHRydWUsCiAgICAgICAgICAgICAgICBsb2NrUmVhc29uID0gcmVhc29uLAogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQoKICAgIGZ1biB1bmxvY2tHdWFyZFBhZ2VJZlNhZmUoKTogQm9vbGVhbiB7CiAgICAgICAgcmVmcmVzaEV4dGVybmFsRGlzcGxheXMoYXV0b0xvY2tPblRocmVhdCA9IGZhbHNlKQogICAgICAgIHZhbCBjdXJyZW50ID0gX3N0YXR1cy52YWx1ZQogICAgICAgIGlmIChjdXJyZW50LnNjcmVlblJlY29yZGluZ0RldGVjdGVkIHx8IGN1cnJlbnQuZXh0ZXJuYWxEaXNwbGF5RGV0ZWN0ZWQpIHsKICAgICAgICAgICAgX3N0YXR1cy51cGRhdGUgewogICAgICAgICAgICAgICAgaXQuY29weSgKICAgICAgICAgICAgICAgICAgICBpc1BhZ2VHdWFyZExvY2tlZCA9IHRydWUsCiAgICAgICAgICAgICAgICAgICAgbG9ja1JlYXNvbiA9IGlmIChjdXJyZW50LnNjcmVlblJlY29yZGluZ0RldGVjdGVkKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICJTdG9wIGV4dGVybmFsIHNjcmVlbiByZWNvcmRpbmcgYmVmb3JlIHVubG9ja2luZyB0YWIiCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgIkRpc2Nvbm5lY3QgZXh0ZXJuYWwvdmlydHVhbCBzY3JlZW5zaGFyZSBkaXNwbGF5IGJlZm9yZSB1bmxvY2tpbmcgdGFiIgogICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIGZhbHNlCiAgICAgICAgfQogICAgICAgIF9zdGF0dXMudXBkYXRlIHsKICAgICAgICAgICAgaXQuY29weSgKICAgICAgICAgICAgICAgIGlzUGFnZUd1YXJkTG9ja2VkID0gZmFsc2UsCiAgICAgICAgICAgICAgICBsb2NrUmVhc29uID0gbnVsbCwKICAgICAgICAgICAgKQogICAgICAgIH0KICAgICAgICByZXR1cm4gdHJ1ZQogICAgfQoKICAgIGZ1biBoYXNoR3VhcmRQaW4ocGluOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCBkaWdlc3QgPSBNZXNzYWdlRGlnZXN0LmdldEluc3RhbmNlKCJTSEEtMjU2IikKICAgICAgICAgICAgLmRpZ2VzdCgoInFyeXB0X2d1YXJkX3YxXyIgKyBwaW4udHJpbSgpKS50b0J5dGVBcnJheShDaGFyc2V0cy5VVEZfOCkpCiAgICAgICAgcmV0dXJuIGRpZ2VzdC5qb2luVG9TdHJpbmcoIiIpIHsgIiUwMngiLmZvcm1hdChpdCkgfQogICAgfQoKICAgIGZ1biB2ZXJpZnlHdWFyZFBpbihpbnB1dFBpbjogU3RyaW5nLCBleHBlY3RlZEhhc2g6IFN0cmluZz8pOiBCb29sZWFuIHsKICAgICAgICBpZiAoZXhwZWN0ZWRIYXNoLmlzTnVsbE9yQmxhbmsoKSkgcmV0dXJuIGZhbHNlCiAgICAgICAgdmFsIGFjdHVhbCA9IGhhc2hHdWFyZFBpbihpbnB1dFBpbikKICAgICAgICByZXR1cm4gTWVzc2FnZURpZ2VzdC5pc0VxdWFsKGFjdHVhbC50b0J5dGVBcnJheSgpLCBleHBlY3RlZEhhc2gudG9CeXRlQXJyYXkoKSkKICAgIH0KCiAgICBmdW4gY2FuVXNlQmlvbWV0cmljT3JEZXZpY2VDcmVkZW50aWFsKGNvbnRleHQ6IENvbnRleHQpOiBCb29sZWFuIHsKICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuUikgewogICAgICAgICAgICB2YWwgYm0gPSBjb250ZXh0LmdldFN5c3RlbVNlcnZpY2UoQmlvbWV0cmljTWFuYWdlcjo6Y2xhc3MuamF2YSkgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgICAgIHZhbCByZXMgPSBibS5jYW5BdXRoZW50aWNhdGUoCiAgICAgICAgICAgICAgICBCaW9tZXRyaWNNYW5hZ2VyLkF1dGhlbnRpY2F0b3JzLkJJT01FVFJJQ19TVFJPTkcgb3IKICAgICAgICAgICAgICAgICAgICBCaW9tZXRyaWNNYW5hZ2VyLkF1dGhlbnRpY2F0b3JzLkJJT01FVFJJQ19XRUFLIG9yCiAgICAgICAgICAgICAgICAgICAgQmlvbWV0cmljTWFuYWdlci5BdXRoZW50aWNhdG9ycy5ERVZJQ0VfQ1JFREVOVElBTAogICAgICAgICAgICApCiAgICAgICAgICAgIHJldHVybiByZXMgPT0gQmlvbWV0cmljTWFuYWdlci5CSU9NRVRSSUNfU1VDQ0VTUwogICAgICAgIH0KICAgICAgICB2YWwga20gPSBjb250ZXh0LmdldFN5c3RlbVNlcnZpY2UoS2V5Z3VhcmRNYW5hZ2VyOjpjbGFzcy5qYXZhKQogICAgICAgIHJldHVybiBrbT8uaXNEZXZpY2VTZWN1cmUgPT0gdHJ1ZQogICAgfQoKICAgIGZ1biBhdXRoZW50aWNhdGVPd25lcigKICAgICAgICBhY3Rpdml0eTogQWN0aXZpdHksCiAgICAgICAgb25TdWNjZXNzOiAoKSAtPiBVbml0LAogICAgICAgIG9uRXJyb3I6IChTdHJpbmcpIC0+IFVuaXQsCiAgICApIHsKICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuUiAmJiBjYW5Vc2VCaW9tZXRyaWNPckRldmljZUNyZWRlbnRpYWwoYWN0aXZpdHkpKSB7CiAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIHZhbCBwcm9tcHQgPSBCaW9tZXRyaWNQcm9tcHQuQnVpbGRlcihhY3Rpdml0eSkKICAgICAgICAgICAgICAgICAgICAuc2V0VGl0bGUoIlFyeXB0V2ViIE93bmVyIEd1YXJkIExvY2siKQogICAgICAgICAgICAgICAgICAgIC5zZXRTdWJ0aXRsZSgiVmVyaWZ5IGlkZW50aXR5IHRvIHVuc2VhbCBwcm90ZWN0ZWQgdGFiIGNvbnRlbnQiKQogICAgICAgICAgICAgICAgICAgIC5zZXRBbGxvd2VkQXV0aGVudGljYXRvcnMoCiAgICAgICAgICAgICAgICAgICAgICAgIEJpb21ldHJpY01hbmFnZXIuQXV0aGVudGljYXRvcnMuQklPTUVUUklDX1NUUk9ORyBvcgogICAgICAgICAgICAgICAgICAgICAgICAgICAgQmlvbWV0cmljTWFuYWdlci5BdXRoZW50aWNhdG9ycy5CSU9NRVRSSUNfV0VBSyBvcgogICAgICAgICAgICAgICAgICAgICAgICAgICAgQmlvbWV0cmljTWFuYWdlci5BdXRoZW50aWNhdG9ycy5ERVZJQ0VfQ1JFREVOVElBTAogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAuYnVpbGQoKQogICAgICAgICAgICAgICAgcHJvbXB0LmF1dGhlbnRpY2F0ZSgKICAgICAgICAgICAgICAgICAgICBDYW5jZWxsYXRpb25TaWduYWwoKSwKICAgICAgICAgICAgICAgICAgICBhY3Rpdml0eS5tYWluRXhlY3V0b3IsCiAgICAgICAgICAgICAgICAgICAgb2JqZWN0IDogQmlvbWV0cmljUHJvbXB0LkF1dGhlbnRpY2F0aW9uQ2FsbGJhY2soKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvbkF1dGhlbnRpY2F0aW9uU3VjY2VlZGVkKHJlc3VsdDogQmlvbWV0cmljUHJvbXB0LkF1dGhlbnRpY2F0aW9uUmVzdWx0PykgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25TdWNjZXNzKCkKICAgICAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uQXV0aGVudGljYXRpb25FcnJvcihlcnJvckNvZGU6IEludCwgZXJyU3RyaW5nOiBDaGFyU2VxdWVuY2U/KSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkVycm9yKGVyclN0cmluZz8udG9TdHJpbmcoKSA/OiAiT3duZXIgYXV0aGVudGljYXRpb24gY2FuY2VsbGVkIikKICAgICAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uQXV0aGVudGljYXRpb25GYWlsZWQoKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkVycm9yKCJCaW9tZXRyaWMgb3IgY3JlZGVudGlhbCBkaWQgbm90IG1hdGNoIikKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0ub25GYWlsdXJlIHsgZXJyIC0+CiAgICAgICAgICAgICAgICBvbkVycm9yKGVyci5sb2NhbGl6ZWRNZXNzYWdlID86ICJCaW9tZXRyaWMgcHJvbXB0IHVuYXZhaWxhYmxlIikKICAgICAgICAgICAgfQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIG9uRXJyb3IoIk5vIGRldmljZSBiaW9tZXRyaWMvUElOIGVucm9sbGVkIOKAlCB1c2UgR3VhcmQgUElOIG9yIHF1aWNrIG93bmVyIHZlcmlmeSIpCiAgICAgICAgfQogICAgfQp9Cg==
+package com.example.security
+
+import android.app.Activity
+import android.app.KeyguardManager
+import android.content.Context
+import android.content.Intent
+import android.hardware.biometrics.BiometricManager
+import android.hardware.biometrics.BiometricPrompt
+import android.hardware.display.DisplayManager
+import android.os.Build
+import android.os.CancellationSignal
+import android.security.keystore.KeyGenParameterSpec
+import android.security.keystore.KeyProperties
+import android.view.Display
+import android.view.WindowManager
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.update
+import java.security.MessageDigest
+import javax.crypto.SecretKey
+
+data class ScreenGuardStatus(
+    val flagSecureActive: Boolean = false,
+    val hideOverlayWindowsActive: Boolean = false,
+    val recentsHiddenActive: Boolean = false,
+    val touchObscureFilterActive: Boolean = false,
+    val externalDisplayDetected: Boolean = false,
+    val externalDisplayNames: List<String> = emptyList(),
+    val screenRecordingDetected: Boolean = false,
+    val screenshotAttemptCount: Int = 0,
+    val isPageGuardLocked: Boolean = false,
+    val lockReason: String? = null,
+) {
+    val activeLayerCount: Int
+        get() = listOf(
+            flagSecureActive,
+            hideOverlayWindowsActive,
+            recentsHiddenActive,
+            touchObscureFilterActive,
+            true, // DisplayManager external/virtual cast sentinel always active
+            true, // Lifecycle focus-loss / background curtain always armed when lock enabled
+        ).count { it }
+}
+
+/**
+ * Multi-Layer Screen, Anti-Screenshare, Anti-Overlay & Owner-Only Guard Page Lock Engine.
+ *
+ * Enforces:
+ * 1. WindowManager.LayoutParams.FLAG_SECURE (blocks screenshots, screen recording, casting, Recents preview).
+ * 2. Window.setHideOverlayWindows(true) (API 31+, blocks third-party overlay/scraping windows).
+ * 3. Activity.setRecentsScreenshotEnabled(false) (API 33+, strips Recents snapshots).
+ * 4. View.filterTouchesWhenObscured = true (drops obscured tapjacking touches).
+ * 5. DisplayManager external/virtual/presentation display sentinel (locks page if cast/virtual display attached).
+ * 6. Activity.ScreenCaptureCallback (API 34+) & WindowManager.addScreenRecordingCallback (API 35+).
+ * 7. Owner-only Guard Page Lock (auto-locks on external capture, display projection, or background switch).
+ */
+class AnonymityScreenGuard(private val appContext: Context) {
+
+    private val _status = MutableStateFlow(ScreenGuardStatus())
+    val status: StateFlow<ScreenGuardStatus> = _status.asStateFlow()
+
+    private val displayManager = appContext.getSystemService(DisplayManager::class.java)
+    private var displayListener: DisplayManager.DisplayListener? = null
+
+    private var screenCaptureCallback: Any? = null
+    private var screenRecordingCallback: Any? = null
+
+    @Volatile
+    private var privateTabActive: Boolean = false
+
+    fun setPrivateTabActive(active: Boolean) {
+        privateTabActive = active
+    }
+
+    fun isPrivateTabActive(): Boolean = privateTabActive
+
+    fun refreshExternalDisplays(autoLockOnThreat: Boolean) {
+        val displays = displayManager?.displays.orEmpty()
+        val suspicious = displays.filter { display ->
+            display.displayId != Display.DEFAULT_DISPLAY &&
+                (display.flags and Display.FLAG_PRESENTATION != 0 ||
+                    display.flags and Display.FLAG_PRIVATE == 0 ||
+                    display.name.contains("virtual", ignoreCase = true) ||
+                    display.name.contains("cast", ignoreCase = true) ||
+                    display.name.contains("screen", ignoreCase = true) ||
+                    display.name.contains("mirror", ignoreCase = true))
+        }
+        val detected = suspicious.isNotEmpty()
+        val names = suspicious.map { it.name.ifBlank { "Display #${it.displayId}" } }
+        _status.update { current ->
+            val shouldLock = current.isPageGuardLocked || (autoLockOnThreat && detected)
+            val reason = when {
+                detected -> "External / screenshare display detected (${names.joinToString()})"
+                else -> current.lockReason
+            }
+            current.copy(
+                externalDisplayDetected = detected,
+                externalDisplayNames = names,
+                isPageGuardLocked = shouldLock,
+                lockReason = reason,
+            )
+        }
+    }
+
+    fun applyActivityWindowProtections(
+        activity: Activity,
+        enforceMultiLayerProtection: Boolean,
+    ) {
+        val window = activity.window ?: return
+        if (enforceMultiLayerProtection) {
+            window.addFlags(WindowManager.LayoutParams.FLAG_SECURE)
+            window.decorView.filterTouchesWhenObscured = true
+        } else {
+            window.clearFlags(WindowManager.LayoutParams.FLAG_SECURE)
+            window.decorView.filterTouchesWhenObscured = false
+        }
+
+        var hideOverlaysApplied = false
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+            runCatching {
+                window.setHideOverlayWindows(enforceMultiLayerProtection)
+                hideOverlaysApplied = enforceMultiLayerProtection
+            }
+        }
+
+        var recentsHidden = false
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            runCatching {
+                activity.setRecentsScreenshotEnabled(!enforceMultiLayerProtection)
+                recentsHidden = enforceMultiLayerProtection
+            }
+        }
+
+        _status.update {
+            it.copy(
+                flagSecureActive = enforceMultiLayerProtection,
+                hideOverlayWindowsActive = hideOverlaysApplied,
+                recentsHiddenActive = recentsHidden,
+                touchObscureFilterActive = enforceMultiLayerProtection,
+            )
+        }
+    }
+
+    fun registerSystemCallbacks(
+        activity: Activity,
+        onGuardLockTriggered: (String) -> Unit,
+    ) {
+        // 1. DisplayManager listener for external/virtual/casting displays
+        if (displayListener == null && displayManager != null) {
+            val listener = object : DisplayManager.DisplayListener {
+                override fun onDisplayAdded(displayId: Int) {
+                    refreshExternalDisplays(autoLockOnThreat = privateTabActive)
+                    if (privateTabActive && _status.value.externalDisplayDetected) {
+                        onGuardLockTriggered("External / screen-cast display attached")
+                    }
+                }
+
+                override fun onDisplayRemoved(displayId: Int) {
+                    refreshExternalDisplays(autoLockOnThreat = false)
+                }
+
+                override fun onDisplayChanged(displayId: Int) {
+                    refreshExternalDisplays(autoLockOnThreat = privateTabActive)
+                }
+            }
+            displayListener = listener
+            displayManager.registerDisplayListener(listener, null)
+            refreshExternalDisplays(autoLockOnThreat = privateTabActive)
+        }
+
+        // 2. Android 14+ Screenshot capture callback (only locks when private tab is active)
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE && screenCaptureCallback == null) {
+            runCatching {
+                val cb = Activity.ScreenCaptureCallback {
+                    if (privateTabActive) {
+                        _status.update {
+                            it.copy(
+                                screenshotAttemptCount = it.screenshotAttemptCount + 1,
+                                isPageGuardLocked = true,
+                                lockReason = "Screenshot attempt detected — Guard Page Lock engaged",
+                            )
+                        }
+                        onGuardLockTriggered("Screenshot attempt blocked by Guard Page Lock")
+                    }
+                }
+                activity.registerScreenCaptureCallback(activity.mainExecutor, cb)
+                screenCaptureCallback = cb
+            }
+        }
+
+        // 3. Android 15+ Screen Recording visibility callback (only locks when private tab is active)
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.VANILLA_ICE_CREAM && screenRecordingCallback == null) {
+            runCatching {
+                val wm = activity.windowManager
+                val cb = java.util.function.Consumer<Int> { state ->
+                    val recording = state == WindowManager.SCREEN_RECORDING_STATE_VISIBLE
+                    _status.update {
+                        it.copy(
+                            screenRecordingDetected = recording,
+                            isPageGuardLocked = it.isPageGuardLocked || (privateTabActive && recording),
+                            lockReason = if (privateTabActive && recording) {
+                                "Active screen recording detected — private tab content sealed"
+                            } else {
+                                it.lockReason
+                            },
+                        )
+                    }
+                    if (privateTabActive && recording) {
+                        onGuardLockTriggered("Active screen recording detected — private tab sealed")
+                    }
+                }
+                val initialState = wm.addScreenRecordingCallback(activity.mainExecutor, cb)
+                cb.accept(initialState)
+                screenRecordingCallback = cb
+            }
+        }
+    }
+
+    fun unregisterSystemCallbacks(activity: Activity) {
+        displayListener?.let { listener ->
+            runCatching { displayManager?.unregisterDisplayListener(listener) }
+            displayListener = null
+        }
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+            (screenCaptureCallback as? Activity.ScreenCaptureCallback)?.let { cb ->
+                runCatching { activity.unregisterScreenCaptureCallback(cb) }
+            }
+            screenCaptureCallback = null
+        }
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.VANILLA_ICE_CREAM) {
+            @Suppress("UNCHECKED_CAST")
+            (screenRecordingCallback as? java.util.function.Consumer<Int>)?.let { cb ->
+                runCatching { activity.windowManager.removeScreenRecordingCallback(cb) }
+            }
+            screenRecordingCallback = null
+        }
+    }
+
+    fun lockGuardPage(reason: String) {
+        _status.update {
+            it.copy(
+                isPageGuardLocked = true,
+                lockReason = reason,
+            )
+        }
+    }
+
+    fun unlockGuardPageIfSafe(): Boolean {
+        refreshExternalDisplays(autoLockOnThreat = false)
+        val current = _status.value
+        if (current.screenRecordingDetected || current.externalDisplayDetected) {
+            _status.update {
+                it.copy(
+                    isPageGuardLocked = true,
+                    lockReason = if (current.screenRecordingDetected) {
+                        "Stop external screen recording before unlocking tab"
+                    } else {
+                        "Disconnect external/virtual screenshare display before unlocking tab"
+                    },
+                )
+            }
+            return false
+        }
+        _status.update {
+            it.copy(
+                isPageGuardLocked = false,
+                lockReason = null,
+            )
+        }
+        return true
+    }
+
+    fun hashGuardPin(pin: String): String {
+        val digest = MessageDigest.getInstance("SHA-256")
+            .digest(("qrypt_guard_v1_" + pin.trim()).toByteArray(Charsets.UTF_8))
+        return digest.joinToString("") { "%02x".format(it) }
+    }
+
+    fun verifyGuardPin(inputPin: String, expectedHash: String?): Boolean {
+        if (expectedHash.isNullOrBlank()) return false
+        val actual = hashGuardPin(inputPin)
+        return MessageDigest.isEqual(actual.toByteArray(), expectedHash.toByteArray())
+    }
+
+    fun canUseBiometricOrDeviceCredential(context: Context): Boolean {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+            val bm = context.getSystemService(BiometricManager::class.java) ?: return false
+            val res = bm.canAuthenticate(
+                BiometricManager.Authenticators.BIOMETRIC_STRONG or
+                    BiometricManager.Authenticators.BIOMETRIC_WEAK or
+                    BiometricManager.Authenticators.DEVICE_CREDENTIAL
+            )
+            return res == BiometricManager.BIOMETRIC_SUCCESS
+        }
+        val km = context.getSystemService(KeyguardManager::class.java)
+        return km?.isDeviceSecure == true
+    }
+
+    fun authenticateOwner(
+        activity: Activity,
+        onSuccess: () -> Unit,
+        onError: (String) -> Unit,
+    ) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R && canUseBiometricOrDeviceCredential(activity)) {
+            runCatching {
+                val prompt = BiometricPrompt.Builder(activity)
+                    .setTitle("QryptWeb Owner Guard Lock")
+                    .setSubtitle("Verify identity to unseal protected tab content")
+                    .setAllowedAuthenticators(
+                        BiometricManager.Authenticators.BIOMETRIC_STRONG or
+                            BiometricManager.Authenticators.BIOMETRIC_WEAK or
+                            BiometricManager.Authenticators.DEVICE_CREDENTIAL
+                    )
+                    .build()
+                prompt.authenticate(
+                    CancellationSignal(),
+                    activity.mainExecutor,
+                    object : BiometricPrompt.AuthenticationCallback() {
+                        override fun onAuthenticationSucceeded(result: BiometricPrompt.AuthenticationResult?) {
+                            onSuccess()
+                        }
+
+                        override fun onAuthenticationError(errorCode: Int, errString: CharSequence?) {
+                            onError(errString?.toString() ?: "Owner authentication cancelled")
+                        }
+
+                        override fun onAuthenticationFailed() {
+                            onError("Biometric or credential did not match")
+                        }
+                    },
+                )
+            }.onFailure { err ->
+                onError(err.localizedMessage ?: "Biometric prompt unavailable")
+            }
+        } else {
+            onError("No device biometric/PIN enrolled — use Guard PIN or quick owner verify")
+        }
+    }
+}

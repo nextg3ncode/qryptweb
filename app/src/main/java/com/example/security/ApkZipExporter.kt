@@ -1,1 +1,113 @@
-cGFja2FnZSBjb20uZXhhbXBsZS5zZWN1cml0eQoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQucG0uUGFja2FnZU1hbmFnZXIKaW1wb3J0IGFuZHJvaWQubmV0LlVyaQppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aENvbnRleHQKaW1wb3J0IGphdmEuaW8uQnVmZmVyZWRPdXRwdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5pby5GaWxlSW5wdXRTdHJlYW0KaW1wb3J0IGphdmEuc2VjdXJpdHkuTWVzc2FnZURpZ2VzdAppbXBvcnQgamF2YS51dGlsLnppcC5aaXBFbnRyeQppbXBvcnQgamF2YS51dGlsLnppcC5aaXBPdXRwdXRTdHJlYW0KCmRhdGEgY2xhc3MgQXBrRXhwb3J0UmVzdWx0KAogICAgdmFsIGZpbGVDb3VudDogSW50LAogICAgdmFsIHRvdGFsQXBrQnl0ZXM6IExvbmcsCiAgICB2YWwgYmFzZUFwa1NoYTI1NjogU3RyaW5nLAogICAgdmFsIHZlcnNpb25OYW1lOiBTdHJpbmcsCikKCi8qKgogKiBFeHBvcnRzIHRoZSBjdXJyZW50bHkgaW5zdGFsbGVkIFFyeXB0V2ViIGJyb3dzZXIgQVBLIChhbmQgYW55IHNwbGl0IEFQS3MpIGFsb25nIHdpdGgKICogYSBTSEEtMjU2IHZlcmlmaWNhdGlvbiBtYW5pZmVzdCBkaXJlY3RseSBpbnRvIGEgc3RhbmRhcmQgLnppcCBhcmNoaXZlIHZpYSBTdG9yYWdlIEFjY2VzcyBGcmFtZXdvcmsuCiAqLwpvYmplY3QgQXBrWmlwRXhwb3J0ZXIgewoKICAgIHN1c3BlbmQgZnVuIGV4cG9ydFRvWmlwVXJpKAogICAgICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICAgICAgZGVzdGluYXRpb25Vcmk6IFVyaSwKICAgICk6IFJlc3VsdDxBcGtFeHBvcnRSZXN1bHQ+ID0gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsKICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHZhbCBwbSA9IGNvbnRleHQucGFja2FnZU1hbmFnZXIKICAgICAgICAgICAgdmFsIGFwcEluZm8gPSBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuVElSQU1JU1UpIHsKICAgICAgICAgICAgICAgIHBtLmdldEFwcGxpY2F0aW9uSW5mbyhjb250ZXh0LnBhY2thZ2VOYW1lLCBQYWNrYWdlTWFuYWdlci5BcHBsaWNhdGlvbkluZm9GbGFncy5vZigwKSkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIEBTdXBwcmVzcygiREVQUkVDQVRJT04iKQogICAgICAgICAgICAgICAgcG0uZ2V0QXBwbGljYXRpb25JbmZvKGNvbnRleHQucGFja2FnZU5hbWUsIDApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIHBrZ0luZm8gPSBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuVElSQU1JU1UpIHsKICAgICAgICAgICAgICAgIHBtLmdldFBhY2thZ2VJbmZvKGNvbnRleHQucGFja2FnZU5hbWUsIFBhY2thZ2VNYW5hZ2VyLlBhY2thZ2VJbmZvRmxhZ3Mub2YoMCkpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgICAgICAgICAgICAgIHBtLmdldFBhY2thZ2VJbmZvKGNvbnRleHQucGFja2FnZU5hbWUsIDApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIHZlcnNpb25OYW1lID0gcGtnSW5mby52ZXJzaW9uTmFtZSA/OiAiMS4wIgoKICAgICAgICAgICAgdmFsIGFwa0ZpbGVzID0gYnVpbGRMaXN0IHsKICAgICAgICAgICAgICAgIGFwcEluZm8uc291cmNlRGlyPy5sZXQgeyBwYXRoIC0+CiAgICAgICAgICAgICAgICAgICAgdmFsIGZpbGUgPSBGaWxlKHBhdGgpCiAgICAgICAgICAgICAgICAgICAgaWYgKGZpbGUuZXhpc3RzKCkgJiYgZmlsZS5jYW5SZWFkKCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgYWRkKCJRcnlwdFdlYi12JHZlcnNpb25OYW1lLWJhc2UuYXBrIiB0byBmaWxlKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGFwcEluZm8uc3BsaXRTb3VyY2VEaXJzPy5mb3JFYWNoSW5kZXhlZCB7IGluZGV4LCBzcGxpdFBhdGggLT4KICAgICAgICAgICAgICAgICAgICB2YWwgZmlsZSA9IEZpbGUoc3BsaXRQYXRoKQogICAgICAgICAgICAgICAgICAgIGlmIChmaWxlLmV4aXN0cygpICYmIGZpbGUuY2FuUmVhZCgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGFkZCgiUXJ5cHRXZWItdiR2ZXJzaW9uTmFtZS1zcGxpdC0ke2luZGV4ICsgMX0tJHtmaWxlLm5hbWV9IiB0byBmaWxlKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgcmVxdWlyZShhcGtGaWxlcy5pc05vdEVtcHR5KCkpIHsgIkluc3RhbGxlZCBBUEsgZmlsZSBjb3VsZCBub3QgYmUgcmVhZCBmcm9tIGRldmljZS4iIH0KCiAgICAgICAgICAgIHZhbCBvdXRwdXRTdHJlYW0gPSBjb250ZXh0LmNvbnRlbnRSZXNvbHZlci5vcGVuT3V0cHV0U3RyZWFtKGRlc3RpbmF0aW9uVXJpKQogICAgICAgICAgICAgICAgPzogZXJyb3IoIlVuYWJsZSB0byBvcGVuIGRlc3RpbmF0aW9uIHppcCBmaWxlIGZvciB3cml0aW5nLiIpCgogICAgICAgICAgICB2YXIgdG90YWxCeXRlcyA9IDBMCiAgICAgICAgICAgIHZhciBiYXNlU2hhMjU2ID0gIiIKICAgICAgICAgICAgdmFsIGNoZWNrc3VtUmVwb3J0ID0gU3RyaW5nQnVpbGRlcigpCiAgICAgICAgICAgIGNoZWNrc3VtUmVwb3J0LmFwcGVuZExpbmUoIlFyeXB0V2ViIEJyb3dzZXIgQVBLIEFyY2hpdmUiKQogICAgICAgICAgICBjaGVja3N1bVJlcG9ydC5hcHBlbmRMaW5lKCJQYWNrYWdlOiAke2NvbnRleHQucGFja2FnZU5hbWV9IikKICAgICAgICAgICAgY2hlY2tzdW1SZXBvcnQuYXBwZW5kTGluZSgiVmVyc2lvbjogJHZlcnNpb25OYW1lIikKICAgICAgICAgICAgY2hlY2tzdW1SZXBvcnQuYXBwZW5kTGluZSgiRmlsZXM6IikKCiAgICAgICAgICAgIG91dHB1dFN0cmVhbS51c2UgeyByYXdPdXQgLT4KICAgICAgICAgICAgICAgIFppcE91dHB1dFN0cmVhbShCdWZmZXJlZE91dHB1dFN0cmVhbShyYXdPdXQpKS51c2UgeyB6aXBPdXQgLT4KICAgICAgICAgICAgICAgICAgICB2YWwgYnVmZmVyID0gQnl0ZUFycmF5KDMyICogMTAyNCkKICAgICAgICAgICAgICAgICAgICBhcGtGaWxlcy5mb3JFYWNoSW5kZXhlZCB7IGluZGV4LCAoZW50cnlOYW1lLCBmaWxlKSAtPgogICAgICAgICAgICAgICAgICAgICAgICB2YWwgZGlnZXN0ID0gTWVzc2FnZURpZ2VzdC5nZXRJbnN0YW5jZSgiU0hBLTI1NiIpCiAgICAgICAgICAgICAgICAgICAgICAgIHppcE91dC5wdXROZXh0RW50cnkoWmlwRW50cnkoZW50cnlOYW1lKSkKICAgICAgICAgICAgICAgICAgICAgICAgRmlsZUlucHV0U3RyZWFtKGZpbGUpLnVzZSB7IGlucHV0IC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCByZWFkID0gaW5wdXQucmVhZChidWZmZXIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHJlYWQgPD0gMCkgYnJlYWsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB6aXBPdXQud3JpdGUoYnVmZmVyLCAwLCByZWFkKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRpZ2VzdC51cGRhdGUoYnVmZmVyLCAwLCByZWFkKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRvdGFsQnl0ZXMgKz0gcmVhZAogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIHppcE91dC5jbG9zZUVudHJ5KCkKCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBzaGFIZXggPSBkaWdlc3QuZGlnZXN0KCkuam9pblRvU3RyaW5nKCIiKSB7ICIlMDJ4Ii5mb3JtYXQoaXQpIH0KICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGluZGV4ID09IDApIGJhc2VTaGEyNTYgPSBzaGFIZXgKICAgICAgICAgICAgICAgICAgICAgICAgY2hlY2tzdW1SZXBvcnQuYXBwZW5kTGluZSgiLSAkZW50cnlOYW1lICgke2ZpbGUubGVuZ3RoKCl9IGJ5dGVzKSBTSEEtMjU2OiAkc2hhSGV4IikKICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgIHppcE91dC5wdXROZXh0RW50cnkoWmlwRW50cnkoIlNIQTI1NlNVTVMudHh0IikpCiAgICAgICAgICAgICAgICAgICAgemlwT3V0LndyaXRlKGNoZWNrc3VtUmVwb3J0LnRvU3RyaW5nKCkudG9CeXRlQXJyYXkoQ2hhcnNldHMuVVRGXzgpKQogICAgICAgICAgICAgICAgICAgIHppcE91dC5jbG9zZUVudHJ5KCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgQXBrRXhwb3J0UmVzdWx0KAogICAgICAgICAgICAgICAgZmlsZUNvdW50ID0gYXBrRmlsZXMuc2l6ZSwKICAgICAgICAgICAgICAgIHRvdGFsQXBrQnl0ZXMgPSB0b3RhbEJ5dGVzLAogICAgICAgICAgICAgICAgYmFzZUFwa1NoYTI1NiA9IGJhc2VTaGEyNTYsCiAgICAgICAgICAgICAgICB2ZXJzaW9uTmFtZSA9IHZlcnNpb25OYW1lLAogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQp9Cg==
+package com.example.security
+
+import android.content.Context
+import android.content.pm.PackageManager
+import android.net.Uri
+import android.os.Build
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import java.io.BufferedOutputStream
+import java.io.File
+import java.io.FileInputStream
+import java.security.MessageDigest
+import java.util.zip.ZipEntry
+import java.util.zip.ZipOutputStream
+
+data class ApkExportResult(
+    val fileCount: Int,
+    val totalApkBytes: Long,
+    val baseApkSha256: String,
+    val versionName: String,
+)
+
+/**
+ * Exports the currently installed QryptWeb browser APK (and any split APKs) along with
+ * a SHA-256 verification manifest directly into a standard .zip archive via Storage Access Framework.
+ */
+object ApkZipExporter {
+
+    suspend fun exportToZipUri(
+        context: Context,
+        destinationUri: Uri,
+    ): Result<ApkExportResult> = withContext(Dispatchers.IO) {
+        runCatching {
+            val pm = context.packageManager
+            val appInfo = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                pm.getApplicationInfo(context.packageName, PackageManager.ApplicationInfoFlags.of(0))
+            } else {
+                @Suppress("DEPRECATION")
+                pm.getApplicationInfo(context.packageName, 0)
+            }
+            val pkgInfo = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                pm.getPackageInfo(context.packageName, PackageManager.PackageInfoFlags.of(0))
+            } else {
+                @Suppress("DEPRECATION")
+                pm.getPackageInfo(context.packageName, 0)
+            }
+            val versionName = pkgInfo.versionName ?: "1.0"
+
+            val apkFiles = buildList {
+                appInfo.sourceDir?.let { path ->
+                    val file = File(path)
+                    if (file.exists() && file.canRead()) {
+                        add("QryptWeb-v$versionName-base.apk" to file)
+                    }
+                }
+                appInfo.splitSourceDirs?.forEachIndexed { index, splitPath ->
+                    val file = File(splitPath)
+                    if (file.exists() && file.canRead()) {
+                        add("QryptWeb-v$versionName-split-${index + 1}-${file.name}" to file)
+                    }
+                }
+            }
+
+            require(apkFiles.isNotEmpty()) { "Installed APK file could not be read from device." }
+
+            val outputStream = context.contentResolver.openOutputStream(destinationUri)
+                ?: error("Unable to open destination zip file for writing.")
+
+            var totalBytes = 0L
+            var baseSha256 = ""
+            val checksumReport = StringBuilder()
+            checksumReport.appendLine("QryptWeb Browser APK Archive")
+            checksumReport.appendLine("Package: ${context.packageName}")
+            checksumReport.appendLine("Version: $versionName")
+            checksumReport.appendLine("Files:")
+
+            outputStream.use { rawOut ->
+                ZipOutputStream(BufferedOutputStream(rawOut)).use { zipOut ->
+                    val buffer = ByteArray(32 * 1024)
+                    apkFiles.forEachIndexed { index, (entryName, file) ->
+                        val digest = MessageDigest.getInstance("SHA-256")
+                        zipOut.putNextEntry(ZipEntry(entryName))
+                        FileInputStream(file).use { input ->
+                            while (true) {
+                                val read = input.read(buffer)
+                                if (read <= 0) break
+                                zipOut.write(buffer, 0, read)
+                                digest.update(buffer, 0, read)
+                                totalBytes += read
+                            }
+                        }
+                        zipOut.closeEntry()
+
+                        val shaHex = digest.digest().joinToString("") { "%02x".format(it) }
+                        if (index == 0) baseSha256 = shaHex
+                        checksumReport.appendLine("- $entryName (${file.length()} bytes) SHA-256: $shaHex")
+                    }
+
+                    zipOut.putNextEntry(ZipEntry("SHA256SUMS.txt"))
+                    zipOut.write(checksumReport.toString().toByteArray(Charsets.UTF_8))
+                    zipOut.closeEntry()
+                }
+            }
+
+            ApkExportResult(
+                fileCount = apkFiles.size,
+                totalApkBytes = totalBytes,
+                baseApkSha256 = baseSha256,
+                versionName = versionName,
+            )
+        }
+    }
+}

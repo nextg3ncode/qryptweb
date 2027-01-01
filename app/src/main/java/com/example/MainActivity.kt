@@ -1,1 +1,188 @@
-cGFja2FnZSBjb20uZXhhbXBsZQoKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS5Db21wb25lbnRBY3Rpdml0eQppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkuU3lzdGVtQmFyU3R5bGUKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LmNvbXBvc2Uuc2V0Q29udGVudAppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkuZW5hYmxlRWRnZVRvRWRnZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5EaXNwb3NhYmxlRWZmZWN0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuTGF1bmNoZWRFZmZlY3QKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmtleQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zYXZlYWJsZS5yZW1lbWJlclNhdmVhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxDb250ZXh0CmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuTGlmZWN5Y2xlCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuTGlmZWN5Y2xlRXZlbnRPYnNlcnZlcgppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLlZpZXdNb2RlbFByb3ZpZGVyLkFuZHJvaWRWaWV3TW9kZWxGYWN0b3J5LkNvbXBhbmlvbi5BUFBMSUNBVElPTl9LRVkKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5jb21wb3NlLkxvY2FsTGlmZWN5Y2xlT3duZXIKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5jb21wb3NlLmNvbGxlY3RBc1N0YXRlV2l0aExpZmVjeWNsZQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLnZpZXdtb2RlbC5jb21wb3NlLnZpZXdNb2RlbAppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLnZpZXdtb2RlbC5pbml0aWFsaXplcgppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLnZpZXdtb2RlbC52aWV3TW9kZWxGYWN0b3J5CmltcG9ydCBjb20uZXhhbXBsZS5hdXRoLldlbGNvbWVTY3JlZW4KaW1wb3J0IGNvbS5leGFtcGxlLmNyeXB0by5RdWFudHVtTmV0d29ya0d1YXJkCmltcG9ydCBjb20uZXhhbXBsZS5jcnlwdG8uWmVyb0tub3dsZWRnZVZhdWx0CmltcG9ydCBjb20uZXhhbXBsZS5kYXRhLkxvY2FsVmF1bHRTdG9yZQppbXBvcnQgY29tLmV4YW1wbGUuZGF0YS5WYXVsdFJlcG9zaXRvcnkKaW1wb3J0IGNvbS5leGFtcGxlLnNlY3VyaXR5LkFkQmxvY2tFbmdpbmUKaW1wb3J0IGNvbS5leGFtcGxlLnNlY3VyaXR5LkFub255bWl0eVNjcmVlbkd1YXJkCmltcG9ydCBjb20uZXhhbXBsZS5zZWN1cml0eS5Db29raWVDb250YWluZXJNYW5hZ2VyCmltcG9ydCBjb20uZXhhbXBsZS5zZWN1cml0eS5OdWtlUHJvdG9jb2wKaW1wb3J0IGNvbS5leGFtcGxlLnNlcnZpY2UuUXVhbnR1bVNoaWVsZFNlcnZpY2UKaW1wb3J0IGNvbS5leGFtcGxlLnVpLkJyb3dzZXJTY3JlZW4KaW1wb3J0IGNvbS5leGFtcGxlLnVpLkJyb3dzZXJWaWV3TW9kZWwKaW1wb3J0IGNvbS5leGFtcGxlLnVpLnRoZW1lLlFyeXB0V2ViVGhlbWUKaW1wb3J0IGNvbS5nb29nbGUuZmlyZWJhc2UuRmlyZWJhc2UKaW1wb3J0IGNvbS5nb29nbGUuZmlyZWJhc2UuYXV0aC5GaXJlYmFzZUF1dGgKaW1wb3J0IGNvbS5nb29nbGUuZmlyZWJhc2UuYXV0aC5hdXRoCmltcG9ydCBjb20uZ29vZ2xlLmZpcmViYXNlLmZpcmVzdG9yZS5GaXJlYmFzZUZpcmVzdG9yZQoKY2xhc3MgTWFpbkFjdGl2aXR5IDogQ29tcG9uZW50QWN0aXZpdHkoKSB7CgogICAgcHJpdmF0ZSB2YWwgc2NyZWVuR3VhcmQgYnkgbGF6eSB7IEFub255bWl0eVNjcmVlbkd1YXJkKGFwcGxpY2F0aW9uQ29udGV4dCkgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsKICAgICAgICBzdXBlci5vbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGUpCiAgICAgICAgZW5hYmxlRWRnZVRvRWRnZSgKICAgICAgICAgICAgc3RhdHVzQmFyU3R5bGUgPSBTeXN0ZW1CYXJTdHlsZS5kYXJrKGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3IuVFJBTlNQQVJFTlQpLAogICAgICAgICAgICBuYXZpZ2F0aW9uQmFyU3R5bGUgPSBTeXN0ZW1CYXJTdHlsZS5kYXJrKGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3IuVFJBTlNQQVJFTlQpLAogICAgICAgICkKICAgICAgICBzY3JlZW5HdWFyZC5hcHBseUFjdGl2aXR5V2luZG93UHJvdGVjdGlvbnModGhpcywgZW5mb3JjZU11bHRpTGF5ZXJQcm90ZWN0aW9uID0gZmFsc2UpCgogICAgICAgIHNldENvbnRlbnQgewogICAgICAgICAgICBRcnlwdFdlYlRoZW1lIHsKICAgICAgICAgICAgICAgIFFyeXB0V2ViUm9vdCgKICAgICAgICAgICAgICAgICAgICBhY3Rpdml0eSA9IHRoaXMsCiAgICAgICAgICAgICAgICAgICAgc2NyZWVuR3VhcmQgPSBzY3JlZW5HdWFyZCwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25TdGFydCgpIHsKICAgICAgICBzdXBlci5vblN0YXJ0KCkKICAgICAgICBzY3JlZW5HdWFyZC5yZWdpc3RlclN5c3RlbUNhbGxiYWNrcyh0aGlzKSB7IHJlYXNvbiAtPgogICAgICAgICAgICBpZiAoc2NyZWVuR3VhcmQuaXNQcml2YXRlVGFiQWN0aXZlKCkpIHsKICAgICAgICAgICAgICAgIHNjcmVlbkd1YXJkLmxvY2tHdWFyZFBhZ2UocmVhc29uKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvblN0b3AoKSB7CiAgICAgICAgc2NyZWVuR3VhcmQudW5yZWdpc3RlclN5c3RlbUNhbGxiYWNrcyh0aGlzKQogICAgICAgIHN1cGVyLm9uU3RvcCgpCiAgICB9Cn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIFFyeXB0V2ViUm9vdCgKICAgIGFjdGl2aXR5OiBDb21wb25lbnRBY3Rpdml0eSwKICAgIHNjcmVlbkd1YXJkOiBBbm9ueW1pdHlTY3JlZW5HdWFyZCwKKSB7CiAgICB2YXIgY3VycmVudFVzZXIgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZihGaXJlYmFzZS5hdXRoLmN1cnJlbnRVc2VyKSB9CiAgICB2YXIgaGFzU3RhcnRlZE5hdmlnYXRpb24gYnkgcmVtZW1iZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mKGZhbHNlKSB9CgogICAgRGlzcG9zYWJsZUVmZmVjdChVbml0KSB7CiAgICAgICAgdmFsIGxpc3RlbmVyID0gRmlyZWJhc2VBdXRoLkF1dGhTdGF0ZUxpc3RlbmVyIHsgYXV0aCAtPgogICAgICAgICAgICBjdXJyZW50VXNlciA9IGF1dGguY3VycmVudFVzZXIKICAgICAgICB9CiAgICAgICAgRmlyZWJhc2UuYXV0aC5hZGRBdXRoU3RhdGVMaXN0ZW5lcihsaXN0ZW5lcikKICAgICAgICBvbkRpc3Bvc2UgeyBGaXJlYmFzZS5hdXRoLnJlbW92ZUF1dGhTdGF0ZUxpc3RlbmVyKGxpc3RlbmVyKSB9CiAgICB9CgogICAgdmFsIHVzZXIgPSBjdXJyZW50VXNlcgogICAgaWYgKCFoYXNTdGFydGVkTmF2aWdhdGlvbiAmJiB1c2VyID09IG51bGwpIHsKICAgICAgICBXZWxjb21lU2NyZWVuKAogICAgICAgICAgICBvblN0YXJ0TmF2aWdhdGlvbiA9IHsgaGFzU3RhcnRlZE5hdmlnYXRpb24gPSB0cnVlIH0sCiAgICAgICAgKQogICAgfSBlbHNlIHsKICAgICAgICB2YWwgdWlkID0gdXNlcj8udWlkCiAgICAgICAgdmFsIHNlc3Npb25LZXkgPSB1aWQgPzogImxvY2FsX3prX3Nlc3Npb24iCiAgICAgICAgdmFsIGNvbnRleHQgPSBMb2NhbENvbnRleHQuY3VycmVudAogICAgICAgIGtleShzZXNzaW9uS2V5KSB7CiAgICAgICAgICAgIHZhbCB2aWV3TW9kZWw6IEJyb3dzZXJWaWV3TW9kZWwgPSB2aWV3TW9kZWwoCiAgICAgICAgICAgICAgICBrZXkgPSBzZXNzaW9uS2V5LAogICAgICAgICAgICAgICAgZmFjdG9yeSA9IHZpZXdNb2RlbEZhY3RvcnkgewogICAgICAgICAgICAgICAgICAgIGluaXRpYWxpemVyIHsKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGFwcCA9IGNoZWNrTm90TnVsbCh0aGlzW0FQUExJQ0FUSU9OX0tFWV0pIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICJBUFBMSUNBVElPTl9LRVkgbWlzc2luZyBmcm9tIENyZWF0aW9uRXh0cmFzIgogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCByZXBvID0gaWYgKHVpZCAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgZGF0YWJhc2VJZCA9IGFwcC5nZXRTdHJpbmcoUi5zdHJpbmcuZmlyZXN0b3JlX2RhdGFiYXNlX2lkKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgVmF1bHRSZXBvc2l0b3J5KEZpcmViYXNlRmlyZXN0b3JlLmdldEluc3RhbmNlKGRhdGFiYXNlSWQpKQogICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgbnVsbAogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCB2YXVsdCA9IFplcm9Lbm93bGVkZ2VWYXVsdCgpCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBhZEJsb2NrID0gQWRCbG9ja0VuZ2luZSgpCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBjb29raWVNZ3IgPSBDb29raWVDb250YWluZXJNYW5hZ2VyKCkKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIG5ldHdvcmtHdWFyZCA9IFF1YW50dW1OZXR3b3JrR3VhcmQoKQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgbnVrZSA9IE51a2VQcm90b2NvbCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRleHQgPSBhcHAuYXBwbGljYXRpb25Db250ZXh0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29va2llQ29udGFpbmVyTWFuYWdlciA9IGNvb2tpZU1nciwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFkQmxvY2tFbmdpbmUgPSBhZEJsb2NrLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgemVyb0tub3dsZWRnZVZhdWx0ID0gdmF1bHQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBuZXR3b3JrR3VhcmQgPSBuZXR3b3JrR3VhcmQsCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgQnJvd3NlclZpZXdNb2RlbCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJlcG9zaXRvcnkgPSByZXBvLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbG9jYWxWYXVsdFN0b3JlID0gTG9jYWxWYXVsdFN0b3JlKGFwcC5hcHBsaWNhdGlvbkNvbnRleHQpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgemVyb0tub3dsZWRnZVZhdWx0ID0gdmF1bHQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhZEJsb2NrRW5naW5lID0gYWRCbG9jaywKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvb2tpZUNvbnRhaW5lck1hbmFnZXIgPSBjb29raWVNZ3IsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBuZXR3b3JrR3VhcmQgPSBuZXR3b3JrR3VhcmQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzY3JlZW5HdWFyZCA9IHNjcmVlbkd1YXJkLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbnVrZVByb3RvY29sID0gbnVrZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFwcENvbnRleHQgPSBhcHAuYXBwbGljYXRpb25Db250ZXh0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY3VycmVudFVzZXJJZCA9IHVpZCwKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICkKCiAgICAgICAgICAgIHZhbCB1aVN0YXRlIGJ5IHZpZXdNb2RlbC51aVN0YXRlLmNvbGxlY3RBc1N0YXRlV2l0aExpZmVjeWNsZSgpCiAgICAgICAgICAgIHZhbCBlbmZvcmNlV2luZG93U2hpZWxkID0gdWlTdGF0ZS5hY3RpdmVUYWIuaXNBbm9ueW1pdHlUYWIgJiYgdWlTdGF0ZS52YXVsdFByb2ZpbGUuc2NyZWVuU2hpZWxkRW5hYmxlZAogICAgICAgICAgICBMYXVuY2hlZEVmZmVjdChlbmZvcmNlV2luZG93U2hpZWxkLCB1aVN0YXRlLmFjdGl2ZVRhYi5pc0Fub255bWl0eVRhYikgewogICAgICAgICAgICAgICAgc2NyZWVuR3VhcmQuc2V0UHJpdmF0ZVRhYkFjdGl2ZSh1aVN0YXRlLmFjdGl2ZVRhYi5pc0Fub255bWl0eVRhYikKICAgICAgICAgICAgICAgIHNjcmVlbkd1YXJkLmFwcGx5QWN0aXZpdHlXaW5kb3dQcm90ZWN0aW9ucygKICAgICAgICAgICAgICAgICAgICBhY3Rpdml0eSA9IGFjdGl2aXR5LAogICAgICAgICAgICAgICAgICAgIGVuZm9yY2VNdWx0aUxheWVyUHJvdGVjdGlvbiA9IGVuZm9yY2VXaW5kb3dTaGllbGQsCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIHZhbCBsaWZlY3ljbGVPd25lciA9IExvY2FsTGlmZWN5Y2xlT3duZXIuY3VycmVudAogICAgICAgICAgICBEaXNwb3NhYmxlRWZmZWN0KGxpZmVjeWNsZU93bmVyLCB2aWV3TW9kZWwpIHsKICAgICAgICAgICAgICAgIHZhbCBvYnNlcnZlciA9IExpZmVjeWNsZUV2ZW50T2JzZXJ2ZXIgeyBfLCBldmVudCAtPgogICAgICAgICAgICAgICAgICAgIGlmIChldmVudCA9PSBMaWZlY3ljbGUuRXZlbnQuT05fU1RPUCkgewogICAgICAgICAgICAgICAgICAgICAgICB2aWV3TW9kZWwub25BcHBFbnRlcmVkQmFja2dyb3VuZCgpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgbGlmZWN5Y2xlT3duZXIubGlmZWN5Y2xlLmFkZE9ic2VydmVyKG9ic2VydmVyKQogICAgICAgICAgICAgICAgb25EaXNwb3NlIHsgbGlmZWN5Y2xlT3duZXIubGlmZWN5Y2xlLnJlbW92ZU9ic2VydmVyKG9ic2VydmVyKSB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIExhdW5jaGVkRWZmZWN0KHNlc3Npb25LZXkpIHsKICAgICAgICAgICAgICAgIHZhbCBhcHAgPSBjb250ZXh0LmFwcGxpY2F0aW9uQ29udGV4dCBhcz8gUXJ5cHRXZWJBcHBsaWNhdGlvbgogICAgICAgICAgICAgICAgYXBwPy5tZW1vcnlUcmltRXZlbnRzPy5jb2xsZWN0IHsgbGV2ZWwgLT4KICAgICAgICAgICAgICAgICAgICB2aWV3TW9kZWwub25UcmltTWVtb3J5KGxldmVsKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICBMYXVuY2hlZEVmZmVjdChzZXNzaW9uS2V5KSB7CiAgICAgICAgICAgICAgICB2YXIgbGFzdEhhbmRsZWQgPSAwTAogICAgICAgICAgICAgICAgUXVhbnR1bVNoaWVsZFNlcnZpY2UubnVrZVJlcXVlc3RlZEZyb21Ob3RpZmljYXRpb24uY29sbGVjdCB7IHRzIC0+CiAgICAgICAgICAgICAgICAgICAgaWYgKHRzID4gbGFzdEhhbmRsZWQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgbGFzdEhhbmRsZWQgPSB0cwogICAgICAgICAgICAgICAgICAgICAgICB2aWV3TW9kZWwuZXhlY3V0ZU51a2UoKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgQnJvd3NlclNjcmVlbih2aWV3TW9kZWwgPSB2aWV3TW9kZWwpCiAgICAgICAgfQogICAgfQp9Cg==
+package com.example
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.SystemBarStyle
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.platform.LocalContext
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleEventObserver
+import androidx.lifecycle.ViewModelProvider.AndroidViewModelFactory.Companion.APPLICATION_KEY
+import androidx.lifecycle.compose.LocalLifecycleOwner
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.viewmodel.compose.viewModel
+import androidx.lifecycle.viewmodel.initializer
+import androidx.lifecycle.viewmodel.viewModelFactory
+import com.example.auth.WelcomeScreen
+import com.example.crypto.QuantumNetworkGuard
+import com.example.crypto.ZeroKnowledgeVault
+import com.example.data.LocalVaultStore
+import com.example.data.VaultRepository
+import com.example.security.AdBlockEngine
+import com.example.security.AnonymityScreenGuard
+import com.example.security.CookieContainerManager
+import com.example.security.NukeProtocol
+import com.example.service.QuantumShieldService
+import com.example.ui.BrowserScreen
+import com.example.ui.BrowserViewModel
+import com.example.ui.theme.QryptWebTheme
+import com.google.firebase.Firebase
+import com.google.firebase.auth.FirebaseAuth
+import com.google.firebase.auth.auth
+import com.google.firebase.firestore.FirebaseFirestore
+
+class MainActivity : ComponentActivity() {
+
+    private val screenGuard by lazy { AnonymityScreenGuard(applicationContext) }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge(
+            statusBarStyle = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT),
+            navigationBarStyle = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT),
+        )
+        screenGuard.applyActivityWindowProtections(this, enforceMultiLayerProtection = false)
+
+        setContent {
+            QryptWebTheme {
+                QryptWebRoot(
+                    activity = this,
+                    screenGuard = screenGuard,
+                )
+            }
+        }
+    }
+
+    override fun onStart() {
+        super.onStart()
+        screenGuard.registerSystemCallbacks(this) { reason ->
+            if (screenGuard.isPrivateTabActive()) {
+                screenGuard.lockGuardPage(reason)
+            }
+        }
+    }
+
+    override fun onStop() {
+        screenGuard.unregisterSystemCallbacks(this)
+        super.onStop()
+    }
+}
+
+@Composable
+private fun QryptWebRoot(
+    activity: ComponentActivity,
+    screenGuard: AnonymityScreenGuard,
+) {
+    var currentUser by remember { mutableStateOf(Firebase.auth.currentUser) }
+    var hasStartedNavigation by rememberSaveable { mutableStateOf(false) }
+
+    DisposableEffect(Unit) {
+        val listener = FirebaseAuth.AuthStateListener { auth ->
+            currentUser = auth.currentUser
+        }
+        Firebase.auth.addAuthStateListener(listener)
+        onDispose { Firebase.auth.removeAuthStateListener(listener) }
+    }
+
+    val user = currentUser
+    if (!hasStartedNavigation && user == null) {
+        WelcomeScreen(
+            onStartNavigation = { hasStartedNavigation = true },
+        )
+    } else {
+        val uid = user?.uid
+        val sessionKey = uid ?: "local_zk_session"
+        val context = LocalContext.current
+        key(sessionKey) {
+            val viewModel: BrowserViewModel = viewModel(
+                key = sessionKey,
+                factory = viewModelFactory {
+                    initializer {
+                        val app = checkNotNull(this[APPLICATION_KEY]) {
+                            "APPLICATION_KEY missing from CreationExtras"
+                        }
+                        val repo = if (uid != null) {
+                            val databaseId = app.getString(R.string.firestore_database_id)
+                            VaultRepository(FirebaseFirestore.getInstance(databaseId))
+                        } else {
+                            null
+                        }
+                        val vault = ZeroKnowledgeVault()
+                        val adBlock = AdBlockEngine()
+                        val cookieMgr = CookieContainerManager()
+                        val networkGuard = QuantumNetworkGuard()
+                        val nuke = NukeProtocol(
+                            context = app.applicationContext,
+                            cookieContainerManager = cookieMgr,
+                            adBlockEngine = adBlock,
+                            zeroKnowledgeVault = vault,
+                            networkGuard = networkGuard,
+                        )
+                        BrowserViewModel(
+                            repository = repo,
+                            localVaultStore = LocalVaultStore(app.applicationContext),
+                            zeroKnowledgeVault = vault,
+                            adBlockEngine = adBlock,
+                            cookieContainerManager = cookieMgr,
+                            networkGuard = networkGuard,
+                            screenGuard = screenGuard,
+                            nukeProtocol = nuke,
+                            appContext = app.applicationContext,
+                            currentUserId = uid,
+                        )
+                    }
+                },
+            )
+
+            val uiState by viewModel.uiState.collectAsStateWithLifecycle()
+            val enforceWindowShield = uiState.activeTab.isAnonymityTab && uiState.vaultProfile.screenShieldEnabled
+            LaunchedEffect(enforceWindowShield, uiState.activeTab.isAnonymityTab) {
+                screenGuard.setPrivateTabActive(uiState.activeTab.isAnonymityTab)
+                screenGuard.applyActivityWindowProtections(
+                    activity = activity,
+                    enforceMultiLayerProtection = enforceWindowShield,
+                )
+            }
+
+            val lifecycleOwner = LocalLifecycleOwner.current
+            DisposableEffect(lifecycleOwner, viewModel) {
+                val observer = LifecycleEventObserver { _, event ->
+                    if (event == Lifecycle.Event.ON_STOP) {
+                        viewModel.onAppEnteredBackground()
+                    }
+                }
+                lifecycleOwner.lifecycle.addObserver(observer)
+                onDispose { lifecycleOwner.lifecycle.removeObserver(observer) }
+            }
+
+            LaunchedEffect(sessionKey) {
+                val app = context.applicationContext as? QryptWebApplication
+                app?.memoryTrimEvents?.collect { level ->
+                    viewModel.onTrimMemory(level)
+                }
+            }
+
+            LaunchedEffect(sessionKey) {
+                var lastHandled = 0L
+                QuantumShieldService.nukeRequestedFromNotification.collect { ts ->
+                    if (ts > lastHandled) {
+                        lastHandled = ts
+                        viewModel.executeNuke()
+                    }
+                }
+            }
+
+            BrowserScreen(viewModel = viewModel)
+        }
+    }
+}

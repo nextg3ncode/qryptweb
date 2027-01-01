@@ -1,1 +1,179 @@
-cGFja2FnZSBjb20uZXhhbXBsZS53YWxsZXQKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuZWRpdAppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuc3RyaW5nUHJlZmVyZW5jZXNLZXkKaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5wcmVmZXJlbmNlcy5wcmVmZXJlbmNlc0RhdGFTdG9yZQppbXBvcnQgY29tLmV4YW1wbGUuY3J5cHRvLlplcm9Lbm93bGVkZ2VWYXVsdAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuZmlyc3QKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lm1hcAppbXBvcnQgb3JnLmpzb24uSlNPTkFycmF5CmltcG9ydCBvcmcuanNvbi5KU09OT2JqZWN0Cgpwcml2YXRlIHZhbCBDb250ZXh0LndhbGxldFZhdWx0RGF0YVN0b3JlIGJ5IHByZWZlcmVuY2VzRGF0YVN0b3JlKG5hbWUgPSAicXJ5cHR3ZWJfd2ViM193YWxsZXRfdmF1bHQiKQoKLyoqCiAqIEVuY3J5cHRlZCBsb2NhbCB3YWxsZXQgc3RvcmUgYmFja2VkIGJ5IERhdGFTdG9yZSArIFplcm9Lbm93bGVkZ2VWYXVsdCAoQUVTLTI1Ni1HQ00pLgogKiBBbGwgbW5lbW9uaWNzLCBwcml2YXRlIGtleXMsIGFuZCBXSUZzIGFyZSBzdG9yZWQgZW5jcnlwdGVkIGF0IHJlc3QuCiAqLwpjbGFzcyBFbmNyeXB0ZWRXYWxsZXRTdG9yZSgKICAgIHByaXZhdGUgdmFsIGNvbnRleHQ6IENvbnRleHQsCiAgICBwcml2YXRlIHZhbCB6ZXJvS25vd2xlZGdlVmF1bHQ6IFplcm9Lbm93bGVkZ2VWYXVsdCwKKSB7CiAgICBwcml2YXRlIHZhbCBzdW1tYXJpZXNLZXkgPSBzdHJpbmdQcmVmZXJlbmNlc0tleSgid2FsbGV0c19zdW1tYXJ5X2VuYyIpCiAgICBwcml2YXRlIHZhbCBzdW1tYXJpZXNJdktleSA9IHN0cmluZ1ByZWZlcmVuY2VzS2V5KCJ3YWxsZXRzX3N1bW1hcnlfaXYiKQogICAgcHJpdmF0ZSB2YWwgc3VtbWFyaWVzU3VpdGVLZXkgPSBzdHJpbmdQcmVmZXJlbmNlc0tleSgid2FsbGV0c19zdW1tYXJ5X3N1aXRlIikKCiAgICBwcml2YXRlIHZhbCBhY3RpdmVXYWxsZXRJZEtleSA9IHN0cmluZ1ByZWZlcmVuY2VzS2V5KCJhY3RpdmVfd2FsbGV0X2lkIikKICAgIHByaXZhdGUgdmFsIGFjdGl2ZU5ldHdvcmtLZXkgPSBzdHJpbmdQcmVmZXJlbmNlc0tleSgiYWN0aXZlX25ldHdvcmtfbmFtZSIpCgogICAgZnVuIG9ic2VydmVXYWxsZXRzKCk6IEZsb3c8TGlzdDxXZWIzV2FsbGV0U3VtbWFyeT4+ID0gY29udGV4dC53YWxsZXRWYXVsdERhdGFTdG9yZS5kYXRhLm1hcCB7IHByZWZzIC0+CiAgICAgICAgdmFsIGNpcGhlciA9IHByZWZzW3N1bW1hcmllc0tleV0gPzogcmV0dXJuQG1hcCBlbXB0eUxpc3QoKQogICAgICAgIHZhbCBpdiA9IHByZWZzW3N1bW1hcmllc0l2S2V5XSA/OiByZXR1cm5AbWFwIGVtcHR5TGlzdCgpCiAgICAgICAgdmFsIHN1aXRlID0gcHJlZnNbc3VtbWFyaWVzU3VpdGVLZXldID86ICJQUS1IVy1BRVMyNTYtR0NNIgogICAgICAgIHZhbCBwbGFpbiA9IHplcm9Lbm93bGVkZ2VWYXVsdC5kZWNyeXB0U2VjcmV0UGF5bG9hZChjaXBoZXIsIGl2LCBzdWl0ZSkgPzogcmV0dXJuQG1hcCBlbXB0eUxpc3QoKQogICAgICAgIHBhcnNlU3VtbWFyaWVzKHBsYWluKQogICAgfQoKICAgIGZ1biBvYnNlcnZlQWN0aXZlV2FsbGV0SWQoKTogRmxvdzxTdHJpbmc/PiA9IGNvbnRleHQud2FsbGV0VmF1bHREYXRhU3RvcmUuZGF0YS5tYXAgeyBwcmVmcyAtPgogICAgICAgIHByZWZzW2FjdGl2ZVdhbGxldElkS2V5XQogICAgfQoKICAgIGZ1biBvYnNlcnZlQWN0aXZlTmV0d29yaygpOiBGbG93PENyeXB0b05ldHdvcms+ID0gY29udGV4dC53YWxsZXRWYXVsdERhdGFTdG9yZS5kYXRhLm1hcCB7IHByZWZzIC0+CiAgICAgICAgdmFsIG5hbWUgPSBwcmVmc1thY3RpdmVOZXR3b3JrS2V5XQogICAgICAgIHJ1bkNhdGNoaW5nIHsgaWYgKG5hbWUgIT0gbnVsbCkgQ3J5cHRvTmV0d29yay52YWx1ZU9mKG5hbWUpIGVsc2UgQ3J5cHRvTmV0d29yay5FVEhfU0VQT0xJQSB9CiAgICAgICAgICAgIC5nZXRPckRlZmF1bHQoQ3J5cHRvTmV0d29yay5FVEhfU0VQT0xJQSkKICAgIH0KCiAgICBzdXNwZW5kIGZ1biBzYXZlV2FsbGV0KHN1bW1hcnk6IFdlYjNXYWxsZXRTdW1tYXJ5LCBzZWNyZXRzOiBXYWxsZXRTZWNyZXRzRGVjcnlwdGVkKSB7CiAgICAgICAgdmFsIGN1cnJlbnQgPSBvYnNlcnZlV2FsbGV0cygpLmZpcnN0KCkuZmlsdGVyTm90IHsgaXQuaWQgPT0gc3VtbWFyeS5pZCB9ICsgc3VtbWFyeQogICAgICAgIHZhbCBzdW1tYXJpZXNKc29uID0gSlNPTkFycmF5KCkuYXBwbHkgewogICAgICAgICAgICBjdXJyZW50LmZvckVhY2ggeyB3IC0+CiAgICAgICAgICAgICAgICBwdXQoCiAgICAgICAgICAgICAgICAgICAgSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJpZCIsIHcuaWQpCiAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgibmFtZSIsIHcubmFtZSkKICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJzdGFuZGFyZCIsIHcuc3RhbmRhcmQubmFtZSkKICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJldm1BZGRyZXNzIiwgdy5ldm1BZGRyZXNzKQogICAgICAgICAgICAgICAgICAgICAgICBwdXQoImJ0Y01haW5uZXRBZGRyZXNzIiwgdy5idGNNYWlubmV0QWRkcmVzcykKICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJidGNUZXN0bmV0QWRkcmVzcyIsIHcuYnRjVGVzdG5ldEFkZHJlc3MpCiAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgicHFBbmNob3JGaW5nZXJwcmludCIsIHcucHFBbmNob3JGaW5nZXJwcmludCkKICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJjcmVhdGVkQXRNaWxsaXMiLCB3LmNyZWF0ZWRBdE1pbGxpcykKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9LnRvU3RyaW5nKCkKCiAgICAgICAgdmFsIHNlY3JldEpzb24gPSBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICBwdXQoIndhbGxldElkIiwgc2VjcmV0cy53YWxsZXRJZCkKICAgICAgICAgICAgcHV0KCJtbmVtb25pYyIsIHNlY3JldHMubW5lbW9uaWMpCiAgICAgICAgICAgIHB1dCgiZXZtUHJpdmF0ZUtleUhleCIsIHNlY3JldHMuZXZtUHJpdmF0ZUtleUhleCkKICAgICAgICAgICAgcHV0KCJidGNNYWlubmV0V2lmIiwgc2VjcmV0cy5idGNNYWlubmV0V2lmKQogICAgICAgICAgICBwdXQoImJ0Y1Rlc3RuZXRXaWYiLCBzZWNyZXRzLmJ0Y1Rlc3RuZXRXaWYpCiAgICAgICAgICAgIHB1dCgicHFTZWNyZXREaWdlc3QiLCBzZWNyZXRzLnBxU2VjcmV0RGlnZXN0KQogICAgICAgIH0udG9TdHJpbmcoKQoKICAgICAgICB2YWwgc3VtRW52ID0gemVyb0tub3dsZWRnZVZhdWx0LmVuY3J5cHRTZWNyZXRQYXlsb2FkKHN1bW1hcmllc0pzb24pCiAgICAgICAgdmFsIHNlY0VudiA9IHplcm9Lbm93bGVkZ2VWYXVsdC5lbmNyeXB0U2VjcmV0UGF5bG9hZChzZWNyZXRKc29uKQoKICAgICAgICBjb250ZXh0LndhbGxldFZhdWx0RGF0YVN0b3JlLmVkaXQgeyBwcmVmcyAtPgogICAgICAgICAgICBwcmVmc1tzdW1tYXJpZXNLZXldID0gc3VtRW52LmNpcGhlclBheWxvYWQKICAgICAgICAgICAgcHJlZnNbc3VtbWFyaWVzSXZLZXldID0gc3VtRW52Lml2CiAgICAgICAgICAgIHByZWZzW3N1bW1hcmllc1N1aXRlS2V5XSA9IHN1bUVudi5jaXBoZXJTdWl0ZQogICAgICAgICAgICBwcmVmc1tzZWNyZXRDaXBoZXJLZXkoc3VtbWFyeS5pZCldID0gc2VjRW52LmNpcGhlclBheWxvYWQKICAgICAgICAgICAgcHJlZnNbc2VjcmV0SXZLZXkoc3VtbWFyeS5pZCldID0gc2VjRW52Lml2CiAgICAgICAgICAgIHByZWZzW3NlY3JldFN1aXRlS2V5KHN1bW1hcnkuaWQpXSA9IHNlY0Vudi5jaXBoZXJTdWl0ZQogICAgICAgICAgICBwcmVmc1thY3RpdmVXYWxsZXRJZEtleV0gPSBzdW1tYXJ5LmlkCiAgICAgICAgfQogICAgfQoKICAgIHN1c3BlbmQgZnVuIGxvYWRTZWNyZXRzKHdhbGxldElkOiBTdHJpbmcpOiBXYWxsZXRTZWNyZXRzRGVjcnlwdGVkPyB7CiAgICAgICAgdmFsIHByZWZzID0gY29udGV4dC53YWxsZXRWYXVsdERhdGFTdG9yZS5kYXRhLmZpcnN0KCkKICAgICAgICB2YWwgY2lwaGVyID0gcHJlZnNbc2VjcmV0Q2lwaGVyS2V5KHdhbGxldElkKV0gPzogcmV0dXJuIG51bGwKICAgICAgICB2YWwgaXYgPSBwcmVmc1tzZWNyZXRJdktleSh3YWxsZXRJZCldID86IHJldHVybiBudWxsCiAgICAgICAgdmFsIHN1aXRlID0gcHJlZnNbc2VjcmV0U3VpdGVLZXkod2FsbGV0SWQpXSA/OiAiUFEtSFctQUVTMjU2LUdDTSIKICAgICAgICB2YWwgcGxhaW4gPSB6ZXJvS25vd2xlZGdlVmF1bHQuZGVjcnlwdFNlY3JldFBheWxvYWQoY2lwaGVyLCBpdiwgc3VpdGUpID86IHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgdmFsIG9iaiA9IEpTT05PYmplY3QocGxhaW4pCiAgICAgICAgICAgIFdhbGxldFNlY3JldHNEZWNyeXB0ZWQoCiAgICAgICAgICAgICAgICB3YWxsZXRJZCA9IG9iai5vcHRTdHJpbmcoIndhbGxldElkIiwgd2FsbGV0SWQpLAogICAgICAgICAgICAgICAgbW5lbW9uaWMgPSBvYmoub3B0U3RyaW5nKCJtbmVtb25pYyIsICIiKSwKICAgICAgICAgICAgICAgIGV2bVByaXZhdGVLZXlIZXggPSBvYmouZ2V0U3RyaW5nKCJldm1Qcml2YXRlS2V5SGV4IiksCiAgICAgICAgICAgICAgICBidGNNYWlubmV0V2lmID0gb2JqLm9wdFN0cmluZygiYnRjTWFpbm5ldFdpZiIsICIiKSwKICAgICAgICAgICAgICAgIGJ0Y1Rlc3RuZXRXaWYgPSBvYmoub3B0U3RyaW5nKCJidGNUZXN0bmV0V2lmIiwgIiIpLAogICAgICAgICAgICAgICAgcHFTZWNyZXREaWdlc3QgPSBvYmoub3B0U3RyaW5nKCJwcVNlY3JldERpZ2VzdCIsICIiKSwKICAgICAgICAgICAgKQogICAgICAgIH0uZ2V0T3JOdWxsKCkKICAgIH0KCiAgICBzdXNwZW5kIGZ1biBkZWxldGVXYWxsZXQod2FsbGV0SWQ6IFN0cmluZykgewogICAgICAgIHZhbCByZW1haW5pbmcgPSBvYnNlcnZlV2FsbGV0cygpLmZpcnN0KCkuZmlsdGVyTm90IHsgaXQuaWQgPT0gd2FsbGV0SWQgfQogICAgICAgIHZhbCBzdW1Kc29uID0gSlNPTkFycmF5KCkuYXBwbHkgewogICAgICAgICAgICByZW1haW5pbmcuZm9yRWFjaCB7IHcgLT4KICAgICAgICAgICAgICAgIHB1dCgKICAgICAgICAgICAgICAgICAgICBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgICAgICBwdXQoImlkIiwgdy5pZCkKICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJuYW1lIiwgdy5uYW1lKQogICAgICAgICAgICAgICAgICAgICAgICBwdXQoInN0YW5kYXJkIiwgdy5zdGFuZGFyZC5uYW1lKQogICAgICAgICAgICAgICAgICAgICAgICBwdXQoImV2bUFkZHJlc3MiLCB3LmV2bUFkZHJlc3MpCiAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgiYnRjTWFpbm5ldEFkZHJlc3MiLCB3LmJ0Y01haW5uZXRBZGRyZXNzKQogICAgICAgICAgICAgICAgICAgICAgICBwdXQoImJ0Y1Rlc3RuZXRBZGRyZXNzIiwgdy5idGNUZXN0bmV0QWRkcmVzcykKICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJwcUFuY2hvckZpbmdlcnByaW50Iiwgdy5wcUFuY2hvckZpbmdlcnByaW50KQogICAgICAgICAgICAgICAgICAgICAgICBwdXQoImNyZWF0ZWRBdE1pbGxpcyIsIHcuY3JlYXRlZEF0TWlsbGlzKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0udG9TdHJpbmcoKQogICAgICAgIHZhbCBzdW1FbnYgPSB6ZXJvS25vd2xlZGdlVmF1bHQuZW5jcnlwdFNlY3JldFBheWxvYWQoc3VtSnNvbikKCiAgICAgICAgY29udGV4dC53YWxsZXRWYXVsdERhdGFTdG9yZS5lZGl0IHsgcHJlZnMgLT4KICAgICAgICAgICAgcHJlZnNbc3VtbWFyaWVzS2V5XSA9IHN1bUVudi5jaXBoZXJQYXlsb2FkCiAgICAgICAgICAgIHByZWZzW3N1bW1hcmllc0l2S2V5XSA9IHN1bUVudi5pdgogICAgICAgICAgICBwcmVmc1tzdW1tYXJpZXNTdWl0ZUtleV0gPSBzdW1FbnYuY2lwaGVyU3VpdGUKICAgICAgICAgICAgcHJlZnMucmVtb3ZlKHNlY3JldENpcGhlcktleSh3YWxsZXRJZCkpCiAgICAgICAgICAgIHByZWZzLnJlbW92ZShzZWNyZXRJdktleSh3YWxsZXRJZCkpCiAgICAgICAgICAgIHByZWZzLnJlbW92ZShzZWNyZXRTdWl0ZUtleSh3YWxsZXRJZCkpCiAgICAgICAgICAgIGlmIChwcmVmc1thY3RpdmVXYWxsZXRJZEtleV0gPT0gd2FsbGV0SWQpIHsKICAgICAgICAgICAgICAgIHZhbCBuZXh0SWQgPSByZW1haW5pbmcuZmlyc3RPck51bGwoKT8uaWQKICAgICAgICAgICAgICAgIGlmIChuZXh0SWQgIT0gbnVsbCkgcHJlZnNbYWN0aXZlV2FsbGV0SWRLZXldID0gbmV4dElkCiAgICAgICAgICAgICAgICBlbHNlIHByZWZzLnJlbW92ZShhY3RpdmVXYWxsZXRJZEtleSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBzdXNwZW5kIGZ1biBzZXRBY3RpdmVXYWxsZXQod2FsbGV0SWQ6IFN0cmluZykgewogICAgICAgIGNvbnRleHQud2FsbGV0VmF1bHREYXRhU3RvcmUuZWRpdCB7IHByZWZzIC0+CiAgICAgICAgICAgIHByZWZzW2FjdGl2ZVdhbGxldElkS2V5XSA9IHdhbGxldElkCiAgICAgICAgfQogICAgfQoKICAgIHN1c3BlbmQgZnVuIHNldEFjdGl2ZU5ldHdvcmsobmV0d29yazogQ3J5cHRvTmV0d29yaykgewogICAgICAgIGNvbnRleHQud2FsbGV0VmF1bHREYXRhU3RvcmUuZWRpdCB7IHByZWZzIC0+CiAgICAgICAgICAgIHByZWZzW2FjdGl2ZU5ldHdvcmtLZXldID0gbmV0d29yay5uYW1lCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHBhcnNlU3VtbWFyaWVzKHBsYWluOiBTdHJpbmcpOiBMaXN0PFdlYjNXYWxsZXRTdW1tYXJ5PiA9IHJ1bkNhdGNoaW5nIHsKICAgICAgICB2YWwgYXJyID0gSlNPTkFycmF5KHBsYWluKQogICAgICAgIExpc3QoYXJyLmxlbmd0aCgpKSB7IGlkeCAtPgogICAgICAgICAgICB2YWwgb2JqID0gYXJyLmdldEpTT05PYmplY3QoaWR4KQogICAgICAgICAgICB2YWwgc3RkTmFtZSA9IG9iai5vcHRTdHJpbmcoInN0YW5kYXJkIiwgV2FsbGV0U3RhbmRhcmQuQklQNDRfRVZNXzEyLm5hbWUpCiAgICAgICAgICAgIHZhbCBzdGQgPSBydW5DYXRjaGluZyB7IFdhbGxldFN0YW5kYXJkLnZhbHVlT2Yoc3RkTmFtZSkgfS5nZXRPckRlZmF1bHQoV2FsbGV0U3RhbmRhcmQuQklQNDRfRVZNXzEyKQogICAgICAgICAgICBXZWIzV2FsbGV0U3VtbWFyeSgKICAgICAgICAgICAgICAgIGlkID0gb2JqLmdldFN0cmluZygiaWQiKSwKICAgICAgICAgICAgICAgIG5hbWUgPSBvYmoub3B0U3RyaW5nKCJuYW1lIiwgIldlYjMgV2FsbGV0IiksCiAgICAgICAgICAgICAgICBzdGFuZGFyZCA9IHN0ZCwKICAgICAgICAgICAgICAgIGV2bUFkZHJlc3MgPSBvYmouZ2V0U3RyaW5nKCJldm1BZGRyZXNzIiksCiAgICAgICAgICAgICAgICBidGNNYWlubmV0QWRkcmVzcyA9IG9iai5vcHRTdHJpbmcoImJ0Y01haW5uZXRBZGRyZXNzIiwgIiIpLAogICAgICAgICAgICAgICAgYnRjVGVzdG5ldEFkZHJlc3MgPSBvYmoub3B0U3RyaW5nKCJidGNUZXN0bmV0QWRkcmVzcyIsICIiKSwKICAgICAgICAgICAgICAgIHBxQW5jaG9yRmluZ2VycHJpbnQgPSBvYmoub3B0U3RyaW5nKCJwcUFuY2hvckZpbmdlcnByaW50IiwgIiIpLAogICAgICAgICAgICAgICAgY3JlYXRlZEF0TWlsbGlzID0gb2JqLm9wdExvbmcoImNyZWF0ZWRBdE1pbGxpcyIsIFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpKSwKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0uZ2V0T3JEZWZhdWx0KGVtcHR5TGlzdCgpKQoKICAgIHByaXZhdGUgZnVuIHNlY3JldENpcGhlcktleShpZDogU3RyaW5nKSA9IHN0cmluZ1ByZWZlcmVuY2VzS2V5KCJ3M19zZWNfY18kaWQiKQogICAgcHJpdmF0ZSBmdW4gc2VjcmV0SXZLZXkoaWQ6IFN0cmluZykgPSBzdHJpbmdQcmVmZXJlbmNlc0tleSgidzNfc2VjX2lfJGlkIikKICAgIHByaXZhdGUgZnVuIHNlY3JldFN1aXRlS2V5KGlkOiBTdHJpbmcpID0gc3RyaW5nUHJlZmVyZW5jZXNLZXkoInczX3NlY19zXyRpZCIpCn0K
+package com.example.wallet
+
+import android.content.Context
+import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.datastore.preferences.preferencesDataStore
+import com.example.crypto.ZeroKnowledgeVault
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.map
+import org.json.JSONArray
+import org.json.JSONObject
+
+private val Context.walletVaultDataStore by preferencesDataStore(name = "qryptweb_web3_wallet_vault")
+
+/**
+ * Encrypted local wallet store backed by DataStore + ZeroKnowledgeVault (AES-256-GCM).
+ * All mnemonics, private keys, and WIFs are stored encrypted at rest.
+ */
+class EncryptedWalletStore(
+    private val context: Context,
+    private val zeroKnowledgeVault: ZeroKnowledgeVault,
+) {
+    private val summariesKey = stringPreferencesKey("wallets_summary_enc")
+    private val summariesIvKey = stringPreferencesKey("wallets_summary_iv")
+    private val summariesSuiteKey = stringPreferencesKey("wallets_summary_suite")
+
+    private val activeWalletIdKey = stringPreferencesKey("active_wallet_id")
+    private val activeNetworkKey = stringPreferencesKey("active_network_name")
+
+    fun observeWallets(): Flow<List<Web3WalletSummary>> = context.walletVaultDataStore.data.map { prefs ->
+        val cipher = prefs[summariesKey] ?: return@map emptyList()
+        val iv = prefs[summariesIvKey] ?: return@map emptyList()
+        val suite = prefs[summariesSuiteKey] ?: "PQ-HW-AES256-GCM"
+        val plain = zeroKnowledgeVault.decryptSecretPayload(cipher, iv, suite) ?: return@map emptyList()
+        parseSummaries(plain)
+    }
+
+    fun observeActiveWalletId(): Flow<String?> = context.walletVaultDataStore.data.map { prefs ->
+        prefs[activeWalletIdKey]
+    }
+
+    fun observeActiveNetwork(): Flow<CryptoNetwork> = context.walletVaultDataStore.data.map { prefs ->
+        val name = prefs[activeNetworkKey]
+        runCatching { if (name != null) CryptoNetwork.valueOf(name) else CryptoNetwork.ETH_SEPOLIA }
+            .getOrDefault(CryptoNetwork.ETH_SEPOLIA)
+    }
+
+    suspend fun saveWallet(summary: Web3WalletSummary, secrets: WalletSecretsDecrypted) {
+        val current = observeWallets().first().filterNot { it.id == summary.id } + summary
+        val summariesJson = JSONArray().apply {
+            current.forEach { w ->
+                put(
+                    JSONObject().apply {
+                        put("id", w.id)
+                        put("name", w.name)
+                        put("standard", w.standard.name)
+                        put("evmAddress", w.evmAddress)
+                        put("btcMainnetAddress", w.btcMainnetAddress)
+                        put("btcTestnetAddress", w.btcTestnetAddress)
+                        put("pqAnchorFingerprint", w.pqAnchorFingerprint)
+                        put("createdAtMillis", w.createdAtMillis)
+                    }
+                )
+            }
+        }.toString()
+
+        val secretJson = JSONObject().apply {
+            put("walletId", secrets.walletId)
+            put("mnemonic", secrets.mnemonic)
+            put("evmPrivateKeyHex", secrets.evmPrivateKeyHex)
+            put("btcMainnetWif", secrets.btcMainnetWif)
+            put("btcTestnetWif", secrets.btcTestnetWif)
+            put("pqSecretDigest", secrets.pqSecretDigest)
+        }.toString()
+
+        val sumEnv = zeroKnowledgeVault.encryptSecretPayload(summariesJson)
+        val secEnv = zeroKnowledgeVault.encryptSecretPayload(secretJson)
+
+        context.walletVaultDataStore.edit { prefs ->
+            prefs[summariesKey] = sumEnv.cipherPayload
+            prefs[summariesIvKey] = sumEnv.iv
+            prefs[summariesSuiteKey] = sumEnv.cipherSuite
+            prefs[secretCipherKey(summary.id)] = secEnv.cipherPayload
+            prefs[secretIvKey(summary.id)] = secEnv.iv
+            prefs[secretSuiteKey(summary.id)] = secEnv.cipherSuite
+            prefs[activeWalletIdKey] = summary.id
+        }
+    }
+
+    suspend fun loadSecrets(walletId: String): WalletSecretsDecrypted? {
+        val prefs = context.walletVaultDataStore.data.first()
+        val cipher = prefs[secretCipherKey(walletId)] ?: return null
+        val iv = prefs[secretIvKey(walletId)] ?: return null
+        val suite = prefs[secretSuiteKey(walletId)] ?: "PQ-HW-AES256-GCM"
+        val plain = zeroKnowledgeVault.decryptSecretPayload(cipher, iv, suite) ?: return null
+        return runCatching {
+            val obj = JSONObject(plain)
+            WalletSecretsDecrypted(
+                walletId = obj.optString("walletId", walletId),
+                mnemonic = obj.optString("mnemonic", ""),
+                evmPrivateKeyHex = obj.getString("evmPrivateKeyHex"),
+                btcMainnetWif = obj.optString("btcMainnetWif", ""),
+                btcTestnetWif = obj.optString("btcTestnetWif", ""),
+                pqSecretDigest = obj.optString("pqSecretDigest", ""),
+            )
+        }.getOrNull()
+    }
+
+    suspend fun deleteWallet(walletId: String) {
+        val remaining = observeWallets().first().filterNot { it.id == walletId }
+        val sumJson = JSONArray().apply {
+            remaining.forEach { w ->
+                put(
+                    JSONObject().apply {
+                        put("id", w.id)
+                        put("name", w.name)
+                        put("standard", w.standard.name)
+                        put("evmAddress", w.evmAddress)
+                        put("btcMainnetAddress", w.btcMainnetAddress)
+                        put("btcTestnetAddress", w.btcTestnetAddress)
+                        put("pqAnchorFingerprint", w.pqAnchorFingerprint)
+                        put("createdAtMillis", w.createdAtMillis)
+                    }
+                )
+            }
+        }.toString()
+        val sumEnv = zeroKnowledgeVault.encryptSecretPayload(sumJson)
+
+        context.walletVaultDataStore.edit { prefs ->
+            prefs[summariesKey] = sumEnv.cipherPayload
+            prefs[summariesIvKey] = sumEnv.iv
+            prefs[summariesSuiteKey] = sumEnv.cipherSuite
+            prefs.remove(secretCipherKey(walletId))
+            prefs.remove(secretIvKey(walletId))
+            prefs.remove(secretSuiteKey(walletId))
+            if (prefs[activeWalletIdKey] == walletId) {
+                val nextId = remaining.firstOrNull()?.id
+                if (nextId != null) prefs[activeWalletIdKey] = nextId
+                else prefs.remove(activeWalletIdKey)
+            }
+        }
+    }
+
+    suspend fun setActiveWallet(walletId: String) {
+        context.walletVaultDataStore.edit { prefs ->
+            prefs[activeWalletIdKey] = walletId
+        }
+    }
+
+    suspend fun setActiveNetwork(network: CryptoNetwork) {
+        context.walletVaultDataStore.edit { prefs ->
+            prefs[activeNetworkKey] = network.name
+        }
+    }
+
+    private fun parseSummaries(plain: String): List<Web3WalletSummary> = runCatching {
+        val arr = JSONArray(plain)
+        List(arr.length()) { idx ->
+            val obj = arr.getJSONObject(idx)
+            val stdName = obj.optString("standard", WalletStandard.BIP44_EVM_12.name)
+            val std = runCatching { WalletStandard.valueOf(stdName) }.getOrDefault(WalletStandard.BIP44_EVM_12)
+            Web3WalletSummary(
+                id = obj.getString("id"),
+                name = obj.optString("name", "Web3 Wallet"),
+                standard = std,
+                evmAddress = obj.getString("evmAddress"),
+                btcMainnetAddress = obj.optString("btcMainnetAddress", ""),
+                btcTestnetAddress = obj.optString("btcTestnetAddress", ""),
+                pqAnchorFingerprint = obj.optString("pqAnchorFingerprint", ""),
+                createdAtMillis = obj.optLong("createdAtMillis", System.currentTimeMillis()),
+            )
+        }
+    }.getOrDefault(emptyList())
+
+    private fun secretCipherKey(id: String) = stringPreferencesKey("w3_sec_c_$id")
+    private fun secretIvKey(id: String) = stringPreferencesKey("w3_sec_i_$id")
+    private fun secretSuiteKey(id: String) = stringPreferencesKey("w3_sec_s_$id")
+}

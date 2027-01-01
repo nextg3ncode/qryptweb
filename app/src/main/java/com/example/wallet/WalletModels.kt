@@ -1,1 +1,322 @@
-cGFja2FnZSBjb20uZXhhbXBsZS53YWxsZXQKCmltcG9ydCBqYXZhLm1hdGguQmlnRGVjaW1hbAppbXBvcnQgamF2YS5tYXRoLkJpZ0ludGVnZXIKaW1wb3J0IGphdmEubWF0aC5Sb3VuZGluZ01vZGUKCmVudW0gY2xhc3MgV2FsbGV0U2VjdXJpdHlUaWVyKAogICAgdmFsIGxhYmVsOiBTdHJpbmcsCiAgICB2YWwgYmFkZ2U6IFN0cmluZywKICAgIHZhbCBzZWN1cml0eUxldmVsOiBJbnQsCikgewogICAgQ09NTU9OKAogICAgICAgIGxhYmVsID0gIkNvbW1vbiAvIFN0YW5kYXJkIiwKICAgICAgICBiYWRnZSA9ICJUSUVSIDEg4oCiIENPTU1PTiIsCiAgICAgICAgc2VjdXJpdHlMZXZlbCA9IDEsCiAgICApLAogICAgRU5IQU5DRUQoCiAgICAgICAgbGFiZWwgPSAiRW5oYW5jZWQgTW9kZXJuIiwKICAgICAgICBiYWRnZSA9ICJUSUVSIDIg4oCiIEVOSEFOQ0VEIiwKICAgICAgICBzZWN1cml0eUxldmVsID0gMiwKICAgICksCiAgICBBSVJfR0FQUEVEKAogICAgICAgIGxhYmVsID0gIkNvbGQgLyBBaXItR2FwcGVkIiwKICAgICAgICBiYWRnZSA9ICJUSUVSIDMg4oCiIEhBUkRFTkVEIiwKICAgICAgICBzZWN1cml0eUxldmVsID0gMywKICAgICksCiAgICBQT1NUX1FVQU5UVU1fSFlCUklEKAogICAgICAgIGxhYmVsID0gIlBvc3QtUXVhbnR1bSBIeWJyaWQiLAogICAgICAgIGJhZGdlID0gIlRJRVIgNCDigKIgUFEtTUFYIiwKICAgICAgICBzZWN1cml0eUxldmVsID0gNCwKICAgICksCn0KCi8qKgogKiBBbGwgc3VwcG9ydGVkIHdhbGxldCB0eXBlcyBvcmRlcmVkIHN0cmljdGx5IGZyb20gY29tbW9uIC8gbGVzcyBzZWN1cmUKICogdXAgdG8gYWlyLWdhcHBlZCBhbmQgcG9zdC1xdWFudHVtIGh5YnJpZCBzY2hlbWVzLgogKi8KZW51bSBjbGFzcyBXYWxsZXRTdGFuZGFyZCgKICAgIHZhbCBkaXNwbGF5TmFtZTogU3RyaW5nLAogICAgdmFsIHNob3J0Q29kZTogU3RyaW5nLAogICAgdmFsIGRlcml2YXRpb25QYXRoOiBTdHJpbmcsCiAgICB2YWwgd29yZENvdW50OiBJbnQsCiAgICB2YWwgdGllcjogV2FsbGV0U2VjdXJpdHlUaWVyLAogICAgdmFsIHNlY3VyaXR5UmFuazogSW50LAogICAgdmFsIGRlc2NyaXB0aW9uOiBTdHJpbmcsCiAgICB2YWwgc3VwcG9ydHNFdm06IEJvb2xlYW4gPSB0cnVlLAogICAgdmFsIHN1cHBvcnRzQnRjOiBCb29sZWFuID0gdHJ1ZSwKKSB7CiAgICBCSVA0NF9FVk1fMTIoCiAgICAgICAgZGlzcGxheU5hbWUgPSAiQklQLTQ0IFN0YW5kYXJkIEVWTSAoMTItd29yZCkiLAogICAgICAgIHNob3J0Q29kZSA9ICJCSVAtNDQiLAogICAgICAgIGRlcml2YXRpb25QYXRoID0gIm0vNDQnLzYwJy8wJy8wLzAiLAogICAgICAgIHdvcmRDb3VudCA9IDEyLAogICAgICAgIHRpZXIgPSBXYWxsZXRTZWN1cml0eVRpZXIuQ09NTU9OLAogICAgICAgIHNlY3VyaXR5UmFuayA9IDEsCiAgICAgICAgZGVzY3JpcHRpb24gPSAiV2lkZWx5IGNvbXBhdGlibGUgbGVnYWN5IG1uZW1vbmljIHdhbGxldCBmb3IgRXRoZXJldW0gJiBFVk0gY2hhaW5zLiBMZWFzdCByZXNpc3RhbnQgdG8gZW50cm9weSBsb3NzIG9yIHF1YW50dW0gdGhyZWF0cy4iLAogICAgKSwKICAgIEJJUDg0X05BVElWRV9TRUdXSVQoCiAgICAgICAgZGlzcGxheU5hbWUgPSAiQklQLTg0IE5hdGl2ZSBTZWdXaXQgKGJjMXEpIiwKICAgICAgICBzaG9ydENvZGUgPSAiQklQLTg0IiwKICAgICAgICBkZXJpdmF0aW9uUGF0aCA9ICJtLzg0Jy8wJy8wJy8wLzAiLAogICAgICAgIHdvcmRDb3VudCA9IDEyLAogICAgICAgIHRpZXIgPSBXYWxsZXRTZWN1cml0eVRpZXIuRU5IQU5DRUQsCiAgICAgICAgc2VjdXJpdHlSYW5rID0gMiwKICAgICAgICBkZXNjcmlwdGlvbiA9ICJNb2Rlcm4gQmVjaDMyIFNlZ1dpdCBkZXJpdmF0aW9uIHdpdGggbG93ZXIgQlRDIGZlZXMsIHN0cm9uZ2VyIGFkZHJlc3MgY2hlY2tzdW1zLCBhbmQgcGFpcmVkIEVWTSBzdXBwb3J0LiIsCiAgICApLAogICAgQklQODZfVEFQUk9PVCgKICAgICAgICBkaXNwbGF5TmFtZSA9ICJCSVAtODYgVGFwcm9vdCAoYmMxcCkiLAogICAgICAgIHNob3J0Q29kZSA9ICJCSVAtODYiLAogICAgICAgIGRlcml2YXRpb25QYXRoID0gIm0vODYnLzAnLzAnLzAvMCIsCiAgICAgICAgd29yZENvdW50ID0gMTIsCiAgICAgICAgdGllciA9IFdhbGxldFNlY3VyaXR5VGllci5FTkhBTkNFRCwKICAgICAgICBzZWN1cml0eVJhbmsgPSAzLAogICAgICAgIGRlc2NyaXB0aW9uID0gIlRhcHJvb3QtcmVhZHkga2V5IGhpZXJhcmNoeSB3aXRoIGltcHJvdmVkIHByaXZhY3kgY2hhcmFjdGVyaXN0aWNzIGFuZCBkdWFsLWNoYWluIEV0aGVyZXVtIGNvbXBhdGliaWxpdHkuIiwKICAgICksCiAgICBCSVAzOV9BSVJHQVBQRURfMjQoCiAgICAgICAgZGlzcGxheU5hbWUgPSAiQklQLTM5IEFpci1HYXBwZWQgQ29sZCAoMjQtd29yZCkiLAogICAgICAgIHNob3J0Q29kZSA9ICJDT0xELTI0IiwKICAgICAgICBkZXJpdmF0aW9uUGF0aCA9ICJtLzQ0Jy82MCcvMCcvMC8wIiwKICAgICAgICB3b3JkQ291bnQgPSAyNCwKICAgICAgICB0aWVyID0gV2FsbGV0U2VjdXJpdHlUaWVyLkFJUl9HQVBQRUQsCiAgICAgICAgc2VjdXJpdHlSYW5rID0gNCwKICAgICAgICBkZXNjcmlwdGlvbiA9ICIyNTYtYml0IGVudHJvcHkgMjQtd29yZCBjb2xkIHdhbGxldCBlbmdpbmVlcmVkIGZvciBvZmZsaW5lIHJhdyB0cmFuc2FjdGlvbiBzaWduaW5nIGFuZCBoaWdoLXZhbHVlIHN0b3JhZ2UuIiwKICAgICksCiAgICBQUV9NTEtFTV9IWUJSSUQoCiAgICAgICAgZGlzcGxheU5hbWUgPSAiUG9zdC1RdWFudHVtIE1MLUtFTS03NjggKyBTZWNwMjU2azEiLAogICAgICAgIHNob3J0Q29kZSA9ICJQUS1LRU0iLAogICAgICAgIGRlcml2YXRpb25QYXRoID0gIm0vNDQnLzYwJy85OScvMC8wIiwKICAgICAgICB3b3JkQ291bnQgPSAyNCwKICAgICAgICB0aWVyID0gV2FsbGV0U2VjdXJpdHlUaWVyLlBPU1RfUVVBTlRVTV9IWUJSSUQsCiAgICAgICAgc2VjdXJpdHlSYW5rID0gNSwKICAgICAgICBkZXNjcmlwdGlvbiA9ICJIeWJyaWQgY2xhc3NpY2FsIFNlY3AyNTZrMSB3YWxsZXQgYW5jaG9yZWQgd2l0aCBhIGxhdHRpY2UgTUwtS0VNLTc2OCBwb3N0LXF1YW50dW0gZmluZ2VycHJpbnQga2V5cGFpci4iLAogICAgKSwKICAgIFBRX0xBTVBPUlRfRFVBTCgKICAgICAgICBkaXNwbGF5TmFtZSA9ICJQb3N0LVF1YW50dW0gSGFzaC1EdWFsICsgRVZNIChNYXgpIiwKICAgICAgICBzaG9ydENvZGUgPSAiUFEtTUFYIiwKICAgICAgICBkZXJpdmF0aW9uUGF0aCA9ICJtLzQ0Jy82MCcvMTMzNycvMC8wIiwKICAgICAgICB3b3JkQ291bnQgPSAyNCwKICAgICAgICB0aWVyID0gV2FsbGV0U2VjdXJpdHlUaWVyLlBPU1RfUVVBTlRVTV9IWUJSSUQsCiAgICAgICAgc2VjdXJpdHlSYW5rID0gNiwKICAgICAgICBkZXNjcmlwdGlvbiA9ICJIaWdoZXN0IHNlY3VyaXR5IHRpZXI6IDI1Ni1iaXQgc2VlZCBib3VuZCB0byBTSEEtNTEyIGhhc2gtYmFzZWQgcXVhbnR1bSBhbmNob3IgKyBNTC1LRU0gaHlicmlkIGNvbW1pdG1lbnQuIiwKICAgICk7CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgdmFsIG9yZGVyZWRCeVNlY3VyaXR5OiBMaXN0PFdhbGxldFN0YW5kYXJkPiA9IGVudHJpZXMuc29ydGVkQnkgeyBpdC5zZWN1cml0eVJhbmsgfQogICAgfQp9CgplbnVtIGNsYXNzIENyeXB0b05ldHdvcmsoCiAgICB2YWwgZGlzcGxheU5hbWU6IFN0cmluZywKICAgIHZhbCBzaG9ydE5hbWU6IFN0cmluZywKICAgIHZhbCBzeW1ib2w6IFN0cmluZywKICAgIHZhbCBjaGFpbklkOiBMb25nPywKICAgIHZhbCBkZWNpbWFsczogSW50LAogICAgdmFsIGlzRXZtOiBCb29sZWFuLAogICAgdmFsIGlzVGVzdG5ldDogQm9vbGVhbiwKICAgIHZhbCBtaWNyb1VuaXRMYWJlbDogU3RyaW5nLAogICAgdmFsIGV4cGxvcmVyVHhCYXNlVXJsOiBTdHJpbmcsCiAgICB2YWwgZXhwbG9yZXJBZGRyZXNzQmFzZVVybDogU3RyaW5nLAogICAgdmFsIHJwY1VybHM6IExpc3Q8U3RyaW5nPiwKKSB7CiAgICBFVEhfTUFJTk5FVCgKICAgICAgICBkaXNwbGF5TmFtZSA9ICJFdGhlcmV1bSBNYWlubmV0IiwKICAgICAgICBzaG9ydE5hbWUgPSAiRVRIIE1haW4iLAogICAgICAgIHN5bWJvbCA9ICJFVEgiLAogICAgICAgIGNoYWluSWQgPSAxTCwKICAgICAgICBkZWNpbWFscyA9IDE4LAogICAgICAgIGlzRXZtID0gdHJ1ZSwKICAgICAgICBpc1Rlc3RuZXQgPSBmYWxzZSwKICAgICAgICBtaWNyb1VuaXRMYWJlbCA9ICJXZWkiLAogICAgICAgIGV4cGxvcmVyVHhCYXNlVXJsID0gImh0dHBzOi8vZXRoZXJzY2FuLmlvL3R4LyIsCiAgICAgICAgZXhwbG9yZXJBZGRyZXNzQmFzZVVybCA9ICJodHRwczovL2V0aGVyc2Nhbi5pby9hZGRyZXNzLyIsCiAgICAgICAgcnBjVXJscyA9IGxpc3RPZigKICAgICAgICAgICAgImh0dHBzOi8vZXRoZXJldW0tcnBjLnB1YmxpY25vZGUuY29tIiwKICAgICAgICAgICAgImh0dHBzOi8vY2xvdWRmbGFyZS1ldGguY29tIiwKICAgICAgICAgICAgImh0dHBzOi8vcnBjLmFua3IuY29tL2V0aCIsCiAgICAgICAgKSwKICAgICksCiAgICBFVEhfU0VQT0xJQSgKICAgICAgICBkaXNwbGF5TmFtZSA9ICJFdGhlcmV1bSBTZXBvbGlhIiwKICAgICAgICBzaG9ydE5hbWUgPSAiU2Vwb2xpYSIsCiAgICAgICAgc3ltYm9sID0gIkVUSCIsCiAgICAgICAgY2hhaW5JZCA9IDExMTU1MTExTCwKICAgICAgICBkZWNpbWFscyA9IDE4LAogICAgICAgIGlzRXZtID0gdHJ1ZSwKICAgICAgICBpc1Rlc3RuZXQgPSB0cnVlLAogICAgICAgIG1pY3JvVW5pdExhYmVsID0gIldlaSIsCiAgICAgICAgZXhwbG9yZXJUeEJhc2VVcmwgPSAiaHR0cHM6Ly9zZXBvbGlhLmV0aGVyc2Nhbi5pby90eC8iLAogICAgICAgIGV4cGxvcmVyQWRkcmVzc0Jhc2VVcmwgPSAiaHR0cHM6Ly9zZXBvbGlhLmV0aGVyc2Nhbi5pby9hZGRyZXNzLyIsCiAgICAgICAgcnBjVXJscyA9IGxpc3RPZigKICAgICAgICAgICAgImh0dHBzOi8vZXRoZXJldW0tc2Vwb2xpYS1ycGMucHVibGljbm9kZS5jb20iLAogICAgICAgICAgICAiaHR0cHM6Ly9ycGMuc2Vwb2xpYS5vcmciLAogICAgICAgICAgICAiaHR0cHM6Ly9ycGMyLnNlcG9saWEub3JnIiwKICAgICAgICApLAogICAgKSwKICAgIFBPTFlHT05fTUFJTk5FVCgKICAgICAgICBkaXNwbGF5TmFtZSA9ICJQb2x5Z29uIE1haW5uZXQiLAogICAgICAgIHNob3J0TmFtZSA9ICJQb2x5Z29uIiwKICAgICAgICBzeW1ib2wgPSAiTUFUSUMiLAogICAgICAgIGNoYWluSWQgPSAxMzdMLAogICAgICAgIGRlY2ltYWxzID0gMTgsCiAgICAgICAgaXNFdm0gPSB0cnVlLAogICAgICAgIGlzVGVzdG5ldCA9IGZhbHNlLAogICAgICAgIG1pY3JvVW5pdExhYmVsID0gIldlaSIsCiAgICAgICAgZXhwbG9yZXJUeEJhc2VVcmwgPSAiaHR0cHM6Ly9wb2x5Z29uc2Nhbi5jb20vdHgvIiwKICAgICAgICBleHBsb3JlckFkZHJlc3NCYXNlVXJsID0gImh0dHBzOi8vcG9seWdvbnNjYW4uY29tL2FkZHJlc3MvIiwKICAgICAgICBycGNVcmxzID0gbGlzdE9mKAogICAgICAgICAgICAiaHR0cHM6Ly9wb2x5Z29uLWJvci1ycGMucHVibGljbm9kZS5jb20iLAogICAgICAgICAgICAiaHR0cHM6Ly9wb2x5Z29uLXJwYy5jb20iLAogICAgICAgICksCiAgICApLAogICAgUE9MWUdPTl9BTU9ZKAogICAgICAgIGRpc3BsYXlOYW1lID0gIlBvbHlnb24gQW1veSIsCiAgICAgICAgc2hvcnROYW1lID0gIkFtb3kiLAogICAgICAgIHN5bWJvbCA9ICJQT0wiLAogICAgICAgIGNoYWluSWQgPSA4MDAwMkwsCiAgICAgICAgZGVjaW1hbHMgPSAxOCwKICAgICAgICBpc0V2bSA9IHRydWUsCiAgICAgICAgaXNUZXN0bmV0ID0gdHJ1ZSwKICAgICAgICBtaWNyb1VuaXRMYWJlbCA9ICJXZWkiLAogICAgICAgIGV4cGxvcmVyVHhCYXNlVXJsID0gImh0dHBzOi8vYW1veS5wb2x5Z29uc2Nhbi5jb20vdHgvIiwKICAgICAgICBleHBsb3JlckFkZHJlc3NCYXNlVXJsID0gImh0dHBzOi8vYW1veS5wb2x5Z29uc2Nhbi5jb20vYWRkcmVzcy8iLAogICAgICAgIHJwY1VybHMgPSBsaXN0T2YoCiAgICAgICAgICAgICJodHRwczovL3BvbHlnb24tYW1veS1ib3ItcnBjLnB1YmxpY25vZGUuY29tIiwKICAgICAgICAgICAgImh0dHBzOi8vcnBjLWFtb3kucG9seWdvbi50ZWNobm9sb2d5IiwKICAgICAgICApLAogICAgKSwKICAgIEJUQ19NQUlOTkVUKAogICAgICAgIGRpc3BsYXlOYW1lID0gIkJpdGNvaW4gTWFpbm5ldCIsCiAgICAgICAgc2hvcnROYW1lID0gIkJUQyBNYWluIiwKICAgICAgICBzeW1ib2wgPSAiQlRDIiwKICAgICAgICBjaGFpbklkID0gbnVsbCwKICAgICAgICBkZWNpbWFscyA9IDgsCiAgICAgICAgaXNFdm0gPSBmYWxzZSwKICAgICAgICBpc1Rlc3RuZXQgPSBmYWxzZSwKICAgICAgICBtaWNyb1VuaXRMYWJlbCA9ICJzYXRzIiwKICAgICAgICBleHBsb3JlclR4QmFzZVVybCA9ICJodHRwczovL21lbXBvb2wuc3BhY2UvdHgvIiwKICAgICAgICBleHBsb3JlckFkZHJlc3NCYXNlVXJsID0gImh0dHBzOi8vbWVtcG9vbC5zcGFjZS9hZGRyZXNzLyIsCiAgICAgICAgcnBjVXJscyA9IGxpc3RPZigiaHR0cHM6Ly9tZW1wb29sLnNwYWNlL2FwaSIpLAogICAgKSwKICAgIEJUQ19URVNUTkVUKAogICAgICAgIGRpc3BsYXlOYW1lID0gIkJpdGNvaW4gVGVzdG5ldCIsCiAgICAgICAgc2hvcnROYW1lID0gIkJUQyBUZXN0IiwKICAgICAgICBzeW1ib2wgPSAidEJUQyIsCiAgICAgICAgY2hhaW5JZCA9IG51bGwsCiAgICAgICAgZGVjaW1hbHMgPSA4LAogICAgICAgIGlzRXZtID0gZmFsc2UsCiAgICAgICAgaXNUZXN0bmV0ID0gdHJ1ZSwKICAgICAgICBtaWNyb1VuaXRMYWJlbCA9ICJzYXRzIiwKICAgICAgICBleHBsb3JlclR4QmFzZVVybCA9ICJodHRwczovL21lbXBvb2wuc3BhY2UvdGVzdG5ldC90eC8iLAogICAgICAgIGV4cGxvcmVyQWRkcmVzc0Jhc2VVcmwgPSAiaHR0cHM6Ly9tZW1wb29sLnNwYWNlL3Rlc3RuZXQvYWRkcmVzcy8iLAogICAgICAgIHJwY1VybHMgPSBsaXN0T2YoImh0dHBzOi8vbWVtcG9vbC5zcGFjZS90ZXN0bmV0L2FwaSIpLAogICAgKTsKCiAgICBmdW4gdHhFeHBsb3JlclVybCh0eElkOiBTdHJpbmcpOiBTdHJpbmcgPSAiJGV4cGxvcmVyVHhCYXNlVXJsJHt0eElkLnRyaW0oKX0iCgogICAgZnVuIGFkZHJlc3NFeHBsb3JlclVybChhZGRyZXNzOiBTdHJpbmcpOiBTdHJpbmcgPSAiJGV4cGxvcmVyQWRkcmVzc0Jhc2VVcmwke2FkZHJlc3MudHJpbSgpfSIKCiAgICBmdW4gemVyb0JhbGFuY2VGb3JtYXR0ZWQoKTogU3RyaW5nID0gZm9ybWF0RnVsbEJhbGFuY2UoQmlnSW50ZWdlci5aRVJPLCB0aGlzKQoKICAgIGZ1biBmb3JtYXRGdWxsQmFsYW5jZShhdG9taWNVbml0czogQmlnSW50ZWdlcik6IFN0cmluZyA9IGZvcm1hdEZ1bGxCYWxhbmNlKGF0b21pY1VuaXRzLCB0aGlzKQoKICAgIGZ1biBmb3JtYXRNaWNyb1VuaXRzKGF0b21pY1VuaXRzOiBCaWdJbnRlZ2VyKTogU3RyaW5nID0gZm9ybWF0TWljcm9Vbml0cyhhdG9taWNVbml0cywgdGhpcykKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBmdW4gZm9ybWF0RnVsbEJhbGFuY2UoYXRvbWljVW5pdHM6IEJpZ0ludGVnZXIsIG5ldHdvcms6IENyeXB0b05ldHdvcmspOiBTdHJpbmcgewogICAgICAgICAgICB2YWwgZGVjaW1hbCA9IEJpZ0RlY2ltYWwoYXRvbWljVW5pdHMpCiAgICAgICAgICAgICAgICAubW92ZVBvaW50TGVmdChuZXR3b3JrLmRlY2ltYWxzKQogICAgICAgICAgICAgICAgLnNldFNjYWxlKG5ldHdvcmsuZGVjaW1hbHMsIFJvdW5kaW5nTW9kZS5ET1dOKQogICAgICAgICAgICByZXR1cm4gIiR7ZGVjaW1hbC50b1BsYWluU3RyaW5nKCl9ICR7bmV0d29yay5zeW1ib2x9IgogICAgICAgIH0KCiAgICAgICAgZnVuIGZvcm1hdE1pY3JvVW5pdHMoYXRvbWljVW5pdHM6IEJpZ0ludGVnZXIsIG5ldHdvcms6IENyeXB0b05ldHdvcmspOiBTdHJpbmcgewogICAgICAgICAgICByZXR1cm4gaWYgKG5ldHdvcmsuaXNFdm0pIHsKICAgICAgICAgICAgICAgIHZhbCBnd2VpID0gQmlnRGVjaW1hbChhdG9taWNVbml0cykKICAgICAgICAgICAgICAgICAgICAubW92ZVBvaW50TGVmdCg5KQogICAgICAgICAgICAgICAgICAgIC5zZXRTY2FsZSg5LCBSb3VuZGluZ01vZGUuRE9XTikKICAgICAgICAgICAgICAgICAgICAudG9QbGFpblN0cmluZygpCiAgICAgICAgICAgICAgICAiJGd3ZWkgR3dlaSDigKIgJHthdG9taWNVbml0cy50b1N0cmluZygxMCl9IFdlaSIKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICIke2F0b21pY1VuaXRzLnRvU3RyaW5nKDEwKX0gc2F0b3NoaXMgKCR7bmV0d29yay5taWNyb1VuaXRMYWJlbH0pIgogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBmdW4gcGFyc2VBbW91bnRUb0F0b21pY1VuaXRzKGFtb3VudFRleHQ6IFN0cmluZywgbmV0d29yazogQ3J5cHRvTmV0d29yayk6IEJpZ0ludGVnZXI/IHsKICAgICAgICAgICAgdmFsIGNsZWFuZWQgPSBhbW91bnRUZXh0LnRyaW0oKS5yZXBsYWNlKCIsIiwgIiIpCiAgICAgICAgICAgIGlmIChjbGVhbmVkLmlzRW1wdHkoKSkgcmV0dXJuIG51bGwKICAgICAgICAgICAgdmFsIGJkID0gcnVuQ2F0Y2hpbmcgeyBCaWdEZWNpbWFsKGNsZWFuZWQpIH0uZ2V0T3JOdWxsKCkgPzogcmV0dXJuIG51bGwKICAgICAgICAgICAgaWYgKGJkIDw9IEJpZ0RlY2ltYWwuWkVSTykgcmV0dXJuIG51bGwKICAgICAgICAgICAgdmFsIHNjYWxlZCA9IGJkLm1vdmVQb2ludFJpZ2h0KG5ldHdvcmsuZGVjaW1hbHMpCiAgICAgICAgICAgIGlmIChzY2FsZWQuc3RyaXBUcmFpbGluZ1plcm9zKCkuc2NhbGUoKSA+IDApIHJldHVybiBudWxsCiAgICAgICAgICAgIHJldHVybiBzY2FsZWQudG9CaWdJbnRlZ2VyRXhhY3QoKQogICAgICAgIH0KICAgIH0KfQoKZGF0YSBjbGFzcyBXZWIzV2FsbGV0U3VtbWFyeSgKICAgIHZhbCBpZDogU3RyaW5nLAogICAgdmFsIG5hbWU6IFN0cmluZywKICAgIHZhbCBzdGFuZGFyZDogV2FsbGV0U3RhbmRhcmQsCiAgICB2YWwgZXZtQWRkcmVzczogU3RyaW5nLAogICAgdmFsIGJ0Y01haW5uZXRBZGRyZXNzOiBTdHJpbmcsCiAgICB2YWwgYnRjVGVzdG5ldEFkZHJlc3M6IFN0cmluZywKICAgIHZhbCBwcUFuY2hvckZpbmdlcnByaW50OiBTdHJpbmcgPSAiIiwKICAgIHZhbCBjcmVhdGVkQXRNaWxsaXM6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSwKKSB7CiAgICBmdW4gYWRkcmVzc0ZvcihuZXR3b3JrOiBDcnlwdG9OZXR3b3JrKTogU3RyaW5nID0gd2hlbiAobmV0d29yaykgewogICAgICAgIENyeXB0b05ldHdvcmsuQlRDX01BSU5ORVQgLT4gYnRjTWFpbm5ldEFkZHJlc3MKICAgICAgICBDcnlwdG9OZXR3b3JrLkJUQ19URVNUTkVUIC0+IGJ0Y1Rlc3RuZXRBZGRyZXNzCiAgICAgICAgZWxzZSAtPiBldm1BZGRyZXNzCiAgICB9Cn0KCmRhdGEgY2xhc3MgV2FsbGV0U2VjcmV0c0RlY3J5cHRlZCgKICAgIHZhbCB3YWxsZXRJZDogU3RyaW5nLAogICAgdmFsIG1uZW1vbmljOiBTdHJpbmcsCiAgICB2YWwgZXZtUHJpdmF0ZUtleUhleDogU3RyaW5nLAogICAgdmFsIGJ0Y01haW5uZXRXaWY6IFN0cmluZywKICAgIHZhbCBidGNUZXN0bmV0V2lmOiBTdHJpbmcsCiAgICB2YWwgcHFTZWNyZXREaWdlc3Q6IFN0cmluZyA9ICIiLAopCgplbnVtIGNsYXNzIFRyYW5zZmVyTGlmZWN5Y2xlUGhhc2UodmFsIGxhYmVsOiBTdHJpbmcpIHsKICAgIElETEUoIlJlYWR5IiksCiAgICBUWElEX0NSRUFURURfU0NIRURVTEVEKCJUWElEIEJyb2FkY2FzdCDigKIgVGltZXIgUnVubmluZyIpLAogICAgQ09OQ0xVREVEKCJUcmFuc2FjdGlvbiBDb25jbHVkZWQiKSwKICAgIENBTkNFTExFRCgiQ2FuY2VsbGVkIiksCiAgICBGQUlMRUQoIkJyb2FkY2FzdCBGYWlsZWQiKSwKfQoKZGF0YSBjbGFzcyBPZmZsaW5lUmF3VHhQYWNrYWdlKAogICAgdmFsIG5ldHdvcms6IENyeXB0b05ldHdvcmssCiAgICB2YWwgZnJvbUFkZHJlc3M6IFN0cmluZywKICAgIHZhbCB0b0FkZHJlc3M6IFN0cmluZywKICAgIHZhbCBhbW91bnREaXNwbGF5OiBTdHJpbmcsCiAgICB2YWwgYXRvbWljQW1vdW50OiBTdHJpbmcsCiAgICB2YWwgbm9uY2U6IExvbmcsCiAgICB2YWwgZ2FzTGltaXQ6IExvbmcsCiAgICB2YWwgZ2FzUHJpY2VXZWk6IFN0cmluZywKICAgIHZhbCB1bnNpZ25lZFBheWxvYWRIZXg6IFN0cmluZywKICAgIHZhbCBzaWduZWRSYXdUeEhleDogU3RyaW5nLAogICAgdmFsIHR4SWQ6IFN0cmluZywKICAgIHZhbCBjcmVhdGVkQXRNaWxsaXM6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSwKICAgIHZhbCB0aW1lclRvdGFsU2Vjb25kczogSW50ID0gMCwKICAgIHZhbCB0aW1lclJlbWFpbmluZ1NlY29uZHM6IEludCA9IDAsCiAgICB2YWwgcGhhc2U6IFRyYW5zZmVyTGlmZWN5Y2xlUGhhc2UgPSBUcmFuc2ZlckxpZmVjeWNsZVBoYXNlLklETEUsCiAgICB2YWwgc3RhdHVzTm90ZTogU3RyaW5nID0gIiIsCikKCmRhdGEgY2xhc3MgQ29tbW9uQnJvYWRjYXN0UmVzdWx0KAogICAgdmFsIGFjY2VwdGVkOiBCb29sZWFuLAogICAgdmFsIHR4SWQ6IFN0cmluZywKICAgIHZhbCBlbmRwb2ludEhvc3Q6IFN0cmluZywKICAgIHZhbCBtZXNzYWdlOiBTdHJpbmcsCikKCmZ1biBmb3JtYXRUeENvdW50ZG93bihzZWNvbmRzOiBJbnQpOiBTdHJpbmcgewogICAgdmFsIHNhZmUgPSBzZWNvbmRzLmNvZXJjZUF0TGVhc3QoMCkKICAgIHZhbCBtaW5zID0gc2FmZSAvIDYwCiAgICB2YWwgc2VjcyA9IHNhZmUgJSA2MAogICAgcmV0dXJuIGlmIChtaW5zID4gMCkgIiUwMmQ6JTAyZCIuZm9ybWF0KG1pbnMsIHNlY3MpIGVsc2UgIiR7c2Vjc31zIgp9Cg==
+package com.example.wallet
+
+import java.math.BigDecimal
+import java.math.BigInteger
+import java.math.RoundingMode
+
+enum class WalletSecurityTier(
+    val label: String,
+    val badge: String,
+    val securityLevel: Int,
+) {
+    COMMON(
+        label = "Common / Standard",
+        badge = "TIER 1 • COMMON",
+        securityLevel = 1,
+    ),
+    ENHANCED(
+        label = "Enhanced Modern",
+        badge = "TIER 2 • ENHANCED",
+        securityLevel = 2,
+    ),
+    AIR_GAPPED(
+        label = "Cold / Air-Gapped",
+        badge = "TIER 3 • HARDENED",
+        securityLevel = 3,
+    ),
+    POST_QUANTUM_HYBRID(
+        label = "Post-Quantum Hybrid",
+        badge = "TIER 4 • PQ-MAX",
+        securityLevel = 4,
+    ),
+}
+
+/**
+ * All supported wallet types ordered strictly from common / less secure
+ * up to air-gapped and post-quantum hybrid schemes.
+ */
+enum class WalletStandard(
+    val displayName: String,
+    val shortCode: String,
+    val derivationPath: String,
+    val wordCount: Int,
+    val tier: WalletSecurityTier,
+    val securityRank: Int,
+    val description: String,
+    val supportsEvm: Boolean = true,
+    val supportsBtc: Boolean = true,
+) {
+    BIP44_EVM_12(
+        displayName = "BIP-44 Standard EVM (12-word)",
+        shortCode = "BIP-44",
+        derivationPath = "m/44'/60'/0'/0/0",
+        wordCount = 12,
+        tier = WalletSecurityTier.COMMON,
+        securityRank = 1,
+        description = "Widely compatible legacy mnemonic wallet for Ethereum & EVM chains. Least resistant to entropy loss or quantum threats.",
+    ),
+    BIP84_NATIVE_SEGWIT(
+        displayName = "BIP-84 Native SegWit (bc1q)",
+        shortCode = "BIP-84",
+        derivationPath = "m/84'/0'/0'/0/0",
+        wordCount = 12,
+        tier = WalletSecurityTier.ENHANCED,
+        securityRank = 2,
+        description = "Modern Bech32 SegWit derivation with lower BTC fees, stronger address checksums, and paired EVM support.",
+    ),
+    BIP86_TAPROOT(
+        displayName = "BIP-86 Taproot (bc1p)",
+        shortCode = "BIP-86",
+        derivationPath = "m/86'/0'/0'/0/0",
+        wordCount = 12,
+        tier = WalletSecurityTier.ENHANCED,
+        securityRank = 3,
+        description = "Taproot-ready key hierarchy with improved privacy characteristics and dual-chain Ethereum compatibility.",
+    ),
+    BIP39_AIRGAPPED_24(
+        displayName = "BIP-39 Air-Gapped Cold (24-word)",
+        shortCode = "COLD-24",
+        derivationPath = "m/44'/60'/0'/0/0",
+        wordCount = 24,
+        tier = WalletSecurityTier.AIR_GAPPED,
+        securityRank = 4,
+        description = "256-bit entropy 24-word cold wallet engineered for offline raw transaction signing and high-value storage.",
+    ),
+    PQ_MLKEM_HYBRID(
+        displayName = "Post-Quantum ML-KEM-768 + Secp256k1",
+        shortCode = "PQ-KEM",
+        derivationPath = "m/44'/60'/99'/0/0",
+        wordCount = 24,
+        tier = WalletSecurityTier.POST_QUANTUM_HYBRID,
+        securityRank = 5,
+        description = "Hybrid classical Secp256k1 wallet anchored with a lattice ML-KEM-768 post-quantum fingerprint keypair.",
+    ),
+    PQ_LAMPORT_DUAL(
+        displayName = "Post-Quantum Hash-Dual + EVM (Max)",
+        shortCode = "PQ-MAX",
+        derivationPath = "m/44'/60'/1337'/0/0",
+        wordCount = 24,
+        tier = WalletSecurityTier.POST_QUANTUM_HYBRID,
+        securityRank = 6,
+        description = "Highest security tier: 256-bit seed bound to SHA-512 hash-based quantum anchor + ML-KEM hybrid commitment.",
+    );
+
+    companion object {
+        val orderedBySecurity: List<WalletStandard> = entries.sortedBy { it.securityRank }
+    }
+}
+
+enum class CryptoNetwork(
+    val displayName: String,
+    val shortName: String,
+    val symbol: String,
+    val chainId: Long?,
+    val decimals: Int,
+    val isEvm: Boolean,
+    val isTestnet: Boolean,
+    val microUnitLabel: String,
+    val explorerTxBaseUrl: String,
+    val explorerAddressBaseUrl: String,
+    val rpcUrls: List<String>,
+) {
+    ETH_MAINNET(
+        displayName = "Ethereum Mainnet",
+        shortName = "ETH Main",
+        symbol = "ETH",
+        chainId = 1L,
+        decimals = 18,
+        isEvm = true,
+        isTestnet = false,
+        microUnitLabel = "Wei",
+        explorerTxBaseUrl = "https://etherscan.io/tx/",
+        explorerAddressBaseUrl = "https://etherscan.io/address/",
+        rpcUrls = listOf(
+            "https://ethereum-rpc.publicnode.com",
+            "https://cloudflare-eth.com",
+            "https://rpc.ankr.com/eth",
+        ),
+    ),
+    ETH_SEPOLIA(
+        displayName = "Ethereum Sepolia",
+        shortName = "Sepolia",
+        symbol = "ETH",
+        chainId = 11155111L,
+        decimals = 18,
+        isEvm = true,
+        isTestnet = true,
+        microUnitLabel = "Wei",
+        explorerTxBaseUrl = "https://sepolia.etherscan.io/tx/",
+        explorerAddressBaseUrl = "https://sepolia.etherscan.io/address/",
+        rpcUrls = listOf(
+            "https://ethereum-sepolia-rpc.publicnode.com",
+            "https://rpc.sepolia.org",
+            "https://rpc2.sepolia.org",
+        ),
+    ),
+    POLYGON_MAINNET(
+        displayName = "Polygon Mainnet",
+        shortName = "Polygon",
+        symbol = "MATIC",
+        chainId = 137L,
+        decimals = 18,
+        isEvm = true,
+        isTestnet = false,
+        microUnitLabel = "Wei",
+        explorerTxBaseUrl = "https://polygonscan.com/tx/",
+        explorerAddressBaseUrl = "https://polygonscan.com/address/",
+        rpcUrls = listOf(
+            "https://polygon-bor-rpc.publicnode.com",
+            "https://polygon-rpc.com",
+        ),
+    ),
+    POLYGON_AMOY(
+        displayName = "Polygon Amoy",
+        shortName = "Amoy",
+        symbol = "POL",
+        chainId = 80002L,
+        decimals = 18,
+        isEvm = true,
+        isTestnet = true,
+        microUnitLabel = "Wei",
+        explorerTxBaseUrl = "https://amoy.polygonscan.com/tx/",
+        explorerAddressBaseUrl = "https://amoy.polygonscan.com/address/",
+        rpcUrls = listOf(
+            "https://polygon-amoy-bor-rpc.publicnode.com",
+            "https://rpc-amoy.polygon.technology",
+        ),
+    ),
+    BTC_MAINNET(
+        displayName = "Bitcoin Mainnet",
+        shortName = "BTC Main",
+        symbol = "BTC",
+        chainId = null,
+        decimals = 8,
+        isEvm = false,
+        isTestnet = false,
+        microUnitLabel = "sats",
+        explorerTxBaseUrl = "https://mempool.space/tx/",
+        explorerAddressBaseUrl = "https://mempool.space/address/",
+        rpcUrls = listOf("https://mempool.space/api"),
+    ),
+    BTC_TESTNET(
+        displayName = "Bitcoin Testnet",
+        shortName = "BTC Test",
+        symbol = "tBTC",
+        chainId = null,
+        decimals = 8,
+        isEvm = false,
+        isTestnet = true,
+        microUnitLabel = "sats",
+        explorerTxBaseUrl = "https://mempool.space/testnet/tx/",
+        explorerAddressBaseUrl = "https://mempool.space/testnet/address/",
+        rpcUrls = listOf("https://mempool.space/testnet/api"),
+    );
+
+    fun txExplorerUrl(txId: String): String = "$explorerTxBaseUrl${txId.trim()}"
+
+    fun addressExplorerUrl(address: String): String = "$explorerAddressBaseUrl${address.trim()}"
+
+    fun zeroBalanceFormatted(): String = formatFullBalance(BigInteger.ZERO, this)
+
+    fun formatFullBalance(atomicUnits: BigInteger): String = formatFullBalance(atomicUnits, this)
+
+    fun formatMicroUnits(atomicUnits: BigInteger): String = formatMicroUnits(atomicUnits, this)
+
+    companion object {
+        fun formatFullBalance(atomicUnits: BigInteger, network: CryptoNetwork): String {
+            val decimal = BigDecimal(atomicUnits)
+                .movePointLeft(network.decimals)
+                .setScale(network.decimals, RoundingMode.DOWN)
+            return "${decimal.toPlainString()} ${network.symbol}"
+        }
+
+        fun formatMicroUnits(atomicUnits: BigInteger, network: CryptoNetwork): String {
+            return if (network.isEvm) {
+                val gwei = BigDecimal(atomicUnits)
+                    .movePointLeft(9)
+                    .setScale(9, RoundingMode.DOWN)
+                    .toPlainString()
+                "$gwei Gwei • ${atomicUnits.toString(10)} Wei"
+            } else {
+                "${atomicUnits.toString(10)} satoshis (${network.microUnitLabel})"
+            }
+        }
+
+        fun parseAmountToAtomicUnits(amountText: String, network: CryptoNetwork): BigInteger? {
+            val cleaned = amountText.trim().replace(",", "")
+            if (cleaned.isEmpty()) return null
+            val bd = runCatching { BigDecimal(cleaned) }.getOrNull() ?: return null
+            if (bd <= BigDecimal.ZERO) return null
+            val scaled = bd.movePointRight(network.decimals)
+            if (scaled.stripTrailingZeros().scale() > 0) return null
+            return scaled.toBigIntegerExact()
+        }
+    }
+}
+
+data class Web3WalletSummary(
+    val id: String,
+    val name: String,
+    val standard: WalletStandard,
+    val evmAddress: String,
+    val btcMainnetAddress: String,
+    val btcTestnetAddress: String,
+    val pqAnchorFingerprint: String = "",
+    val createdAtMillis: Long = System.currentTimeMillis(),
+) {
+    fun addressFor(network: CryptoNetwork): String = when (network) {
+        CryptoNetwork.BTC_MAINNET -> btcMainnetAddress
+        CryptoNetwork.BTC_TESTNET -> btcTestnetAddress
+        else -> evmAddress
+    }
+}
+
+data class WalletSecretsDecrypted(
+    val walletId: String,
+    val mnemonic: String,
+    val evmPrivateKeyHex: String,
+    val btcMainnetWif: String,
+    val btcTestnetWif: String,
+    val pqSecretDigest: String = "",
+)
+
+enum class TransferLifecyclePhase(val label: String) {
+    IDLE("Ready"),
+    TXID_CREATED_SCHEDULED("TXID Broadcast • Timer Running"),
+    CONCLUDED("Transaction Concluded"),
+    CANCELLED("Cancelled"),
+    FAILED("Broadcast Failed"),
+}
+
+data class OfflineRawTxPackage(
+    val network: CryptoNetwork,
+    val fromAddress: String,
+    val toAddress: String,
+    val amountDisplay: String,
+    val atomicAmount: String,
+    val nonce: Long,
+    val gasLimit: Long,
+    val gasPriceWei: String,
+    val unsignedPayloadHex: String,
+    val signedRawTxHex: String,
+    val txId: String,
+    val createdAtMillis: Long = System.currentTimeMillis(),
+    val timerTotalSeconds: Int = 0,
+    val timerRemainingSeconds: Int = 0,
+    val phase: TransferLifecyclePhase = TransferLifecyclePhase.IDLE,
+    val statusNote: String = "",
+)
+
+data class CommonBroadcastResult(
+    val accepted: Boolean,
+    val txId: String,
+    val endpointHost: String,
+    val message: String,
+)
+
+fun formatTxCountdown(seconds: Int): String {
+    val safe = seconds.coerceAtLeast(0)
+    val mins = safe / 60
+    val secs = safe % 60
+    return if (mins > 0) "%02d:%02d".format(mins, secs) else "${secs}s"
+}

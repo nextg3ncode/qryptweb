@@ -1,1 +1,16 @@
-cGFja2FnZSBjb20uZXhhbXBsZQoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuKgppbXBvcnQgb3JnLmp1bml0LlRlc3QKCi8qKgogKiBFeGFtcGxlIGxvY2FsIHVuaXQgdGVzdCwgd2hpY2ggd2lsbCBleGVjdXRlIG9uIHRoZSBkZXZlbG9wbWVudCBtYWNoaW5lIChob3N0KS4KICoKICogU2VlIFt0ZXN0aW5nIGRvY3VtZW50YXRpb25dKGh0dHA6Ly9kLmFuZHJvaWQuY29tL3Rvb2xzL3Rlc3RpbmcpLgogKi8KY2xhc3MgRXhhbXBsZVVuaXRUZXN0IHsKICBAVGVzdAogIGZ1biBhZGRpdGlvbl9pc0NvcnJlY3QoKSB7CiAgICBhc3NlcnRFcXVhbHMoNCwgMiArIDIpCiAgfQp9Cg==
+package com.example
+
+import org.junit.Assert.*
+import org.junit.Test
+
+/**
+ * Example local unit test, which will execute on the development machine (host).
+ *
+ * See [testing documentation](http://d.android.com/tools/testing).
+ */
+class ExampleUnitTest {
+  @Test
+  fun addition_isCorrect() {
+    assertEquals(4, 2 + 2)
+  }
+}

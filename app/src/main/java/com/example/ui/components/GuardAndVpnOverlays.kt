@@ -1,1 +1,336 @@
-cGFja2FnZSBjb20uZXhhbXBsZS51aS5jb21wb25lbnRzCgppbXBvcnQgYW5kcm9pZC5hcHAuQWN0aXZpdHkKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dFdyYXBwZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5iYWNrZ3JvdW5kCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uYm9yZGVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uY2xpY2thYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkJveAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuRXhwZXJpbWVudGFsTGF5b3V0QXBpCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkZsb3dSb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlNwYWNlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4U2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2FmZURyYXdpbmdQYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQud2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQud2lkdGhJbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnJlbWVtYmVyU2Nyb2xsU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zaGFwZS5Sb3VuZGVkQ29ybmVyU2hhcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi50ZXh0LktleWJvYXJkT3B0aW9ucwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnZlcnRpY2FsU2Nyb2xsCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLkljb25zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLmZpbGxlZC5EZWxldGVTd2VlcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5maWxsZWQuRmluZ2VycHJpbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMuZmlsbGVkLkxvY2sKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMuZmlsbGVkLlNlY3VyaXR5CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLmZpbGxlZC5WaXNpYmlsaXR5T2ZmCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLmZpbGxlZC5XYXJuaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5CdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkJ1dHRvbkRlZmF1bHRzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5PdXRsaW5lZEJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuT3V0bGluZWRUZXh0RmllbGQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlN1cmZhY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsQ29udGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS50ZXN0VGFnCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnJlcy5zdHJpbmdSZXNvdXJjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmlucHV0LktleWJvYXJkVHlwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmlucHV0LlBhc3N3b3JkVmlzdWFsVHJhbnNmb3JtYXRpb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5zdHlsZS5UZXh0QWxpZ24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLmV4YW1wbGUuUgppbXBvcnQgY29tLmV4YW1wbGUuc2VjdXJpdHkuQW5vbnltaXR5U2NyZWVuR3VhcmQKaW1wb3J0IGNvbS5leGFtcGxlLnNlY3VyaXR5LlNjcmVlbkd1YXJkU3RhdHVzCmltcG9ydCBjb20uZXhhbXBsZS51aS50aGVtZS5DeWJlclBhbmVsCmltcG9ydCBjb20uZXhhbXBsZS51aS50aGVtZS5EZWVwQ3JpbXNvbkNvbnRhaW5lcgppbXBvcnQgY29tLmV4YW1wbGUudWkudGhlbWUuRGVlcFZpb2xldENvbnRhaW5lcgppbXBvcnQgY29tLmV4YW1wbGUudWkudGhlbWUuRWxlY3RyaWNDeWFuCmltcG9ydCBjb20uZXhhbXBsZS51aS50aGVtZS5JY2VUZXh0UHJpbWFyeQppbXBvcnQgY29tLmV4YW1wbGUudWkudGhlbWUuSWNlVGV4dFNlY29uZGFyeQppbXBvcnQgY29tLmV4YW1wbGUudWkudGhlbWUuTnVrZUNyaW1zb24KaW1wb3J0IGNvbS5leGFtcGxlLnVpLnRoZW1lLlBsYXNtYVZpb2xldAppbXBvcnQgY29tLmV4YW1wbGUudWkudGhlbWUuUXVhbnR1bUVtZXJhbGQKaW1wb3J0IGNvbS5leGFtcGxlLnVpLnRoZW1lLlZvaWRPYnNpZGlhbgoKcHJpdmF0ZSB0YWlscmVjIGZ1biBDb250ZXh0Py5maW5kQWN0aXZpdHlGb3JHdWFyZCgpOiBBY3Rpdml0eT8gPSB3aGVuICh0aGlzKSB7CiAgICBpcyBBY3Rpdml0eSAtPiB0aGlzCiAgICBpcyBDb250ZXh0V3JhcHBlciAtPiBiYXNlQ29udGV4dC5maW5kQWN0aXZpdHlGb3JHdWFyZCgpCiAgICBlbHNlIC0+IG51bGwKfQoKLyoqCiAqIEZ1bGwtc2NyZWVuIG9wYXF1ZSBHdWFyZCBQYWdlIExvY2sgQ3VydGFpbi4KICogT2JzY3VyZXMgYWxsIHRhYiBjb250ZW50cyB3aGVuZXZlciBzY3JlZW4gY2FwdHVyZSwgc2NyZWVuIHJlY29yZGluZywgZXh0ZXJuYWwgZGlzcGxheXMsCiAqIGZvY3VzIGxvc3MsIG9yIG1hbnVhbCB0YWIgbG9ja2luZyBvY2N1cnMgc28gb25seSB0aGUgdmVyaWZpZWQgb3duZXIgY2FuIHZpZXcgY29udGVudC4KICovCkBPcHRJbihFeHBlcmltZW50YWxMYXlvdXRBcGk6OmNsYXNzKQpAQ29tcG9zYWJsZQpmdW4gR3VhcmRQYWdlTG9ja092ZXJsYXkoCiAgICBndWFyZFN0YXR1czogU2NyZWVuR3VhcmRTdGF0dXMsCiAgICBzY3JlZW5HdWFyZDogQW5vbnltaXR5U2NyZWVuR3VhcmQsCiAgICBoYXNDdXN0b21HdWFyZFBpbjogQm9vbGVhbiwKICAgIG9uVW5sb2NrV2l0aFBpbjogKFN0cmluZykgLT4gQm9vbGVhbiwKICAgIG9uT3duZXJWZXJpZmllZFVubG9jazogKCkgLT4gQm9vbGVhbiwKICAgIG9uTnVrZVNlc3Npb246ICgpIC0+IFVuaXQsCikgewogICAgdmFsIGNvbnRleHQgPSBMb2NhbENvbnRleHQuY3VycmVudAogICAgdmFsIGFjdGl2aXR5ID0gcmVtZW1iZXIoY29udGV4dCkgeyBjb250ZXh0LmZpbmRBY3Rpdml0eUZvckd1YXJkKCkgfQogICAgdmFsIGhhc0RldmljZVNlY3VyaXR5ID0gcmVtZW1iZXIoY29udGV4dCkgewogICAgICAgIHNjcmVlbkd1YXJkLmNhblVzZUJpb21ldHJpY09yRGV2aWNlQ3JlZGVudGlhbChjb250ZXh0KQogICAgfQogICAgdmFyIHBpbklucHV0IGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoIiIpIH0KICAgIHZhciBmZWVkYmFja01lc3NhZ2UgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZjxTdHJpbmc/PihudWxsKSB9CgogICAgQm94KAogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgLmZpbGxNYXhTaXplKCkKICAgICAgICAgICAgLmJhY2tncm91bmQoVm9pZE9ic2lkaWFuKQogICAgICAgICAgICAuc2FmZURyYXdpbmdQYWRkaW5nKCkKICAgICAgICAgICAgLnBhZGRpbmcoMjAuZHApLAogICAgICAgIGNvbnRlbnRBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyLAogICAgKSB7CiAgICAgICAgQ29sdW1uKAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAud2lkdGhJbihtYXggPSA1MDAuZHApCiAgICAgICAgICAgICAgICAudmVydGljYWxTY3JvbGwocmVtZW1iZXJTY3JvbGxTdGF0ZSgpKSwKICAgICAgICAgICAgaG9yaXpvbnRhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJIb3Jpem9udGFsbHksCiAgICAgICAgICAgIHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSgxNC5kcCksCiAgICAgICAgKSB7CiAgICAgICAgICAgIFN1cmZhY2UoCiAgICAgICAgICAgICAgICBjb2xvciA9IERlZXBWaW9sZXRDb250YWluZXIuY29weShhbHBoYSA9IDAuN2YpLAogICAgICAgICAgICAgICAgc2hhcGUgPSBSb3VuZGVkQ29ybmVyU2hhcGUoNTApLAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5ib3JkZXIoMS5kcCwgUGxhc21hVmlvbGV0LCBSb3VuZGVkQ29ybmVyU2hhcGUoNTApKSwKICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICBSb3coCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5wYWRkaW5nKGhvcml6b250YWwgPSAxNC5kcCwgdmVydGljYWwgPSA4LmRwKSwKICAgICAgICAgICAgICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5LAogICAgICAgICAgICAgICAgICAgIGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApLAogICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgSWNvbigKICAgICAgICAgICAgICAgICAgICAgICAgaW1hZ2VWZWN0b3IgPSBJY29ucy5GaWxsZWQuVmlzaWJpbGl0eU9mZiwKICAgICAgICAgICAgICAgICAgICAgICAgY29udGVudERlc2NyaXB0aW9uID0gbnVsbCwKICAgICAgICAgICAgICAgICAgICAgICAgdGludCA9IFBsYXNtYVZpb2xldCwKICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5zaXplKDE4LmRwKSwKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAgICAgdGV4dCA9ICIke2d1YXJkU3RhdHVzLmFjdGl2ZUxheWVyQ291bnR9IFNDUkVFTiBQUk9URUNUSU9OIExBWUVSUyBBUk1FRCIsCiAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsTWVkaXVtLAogICAgICAgICAgICAgICAgICAgICAgICBjb2xvciA9IFBsYXNtYVZpb2xldCwKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIEljb24oCiAgICAgICAgICAgICAgICBpbWFnZVZlY3RvciA9IEljb25zLkZpbGxlZC5Mb2NrLAogICAgICAgICAgICAgICAgY29udGVudERlc2NyaXB0aW9uID0gbnVsbCwKICAgICAgICAgICAgICAgIHRpbnQgPSBFbGVjdHJpY0N5YW4sCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnNpemUoNTQuZHApLAogICAgICAgICAgICApCgogICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgdGV4dCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmd1YXJkX2xvY2tfdGl0bGUpLAogICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuaGVhZGxpbmVNZWRpdW0sCiAgICAgICAgICAgICAgICBjb2xvciA9IEljZVRleHRQcmltYXJ5LAogICAgICAgICAgICAgICAgdGV4dEFsaWduID0gVGV4dEFsaWduLkNlbnRlciwKICAgICAgICAgICAgKQoKICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgIHRleHQgPSBndWFyZFN0YXR1cy5sb2NrUmVhc29uID86IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmd1YXJkX2xvY2tfc3VidGl0bGUpLAogICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keU1lZGl1bSwKICAgICAgICAgICAgICAgIGNvbG9yID0gaWYgKGd1YXJkU3RhdHVzLmV4dGVybmFsRGlzcGxheURldGVjdGVkIHx8IGd1YXJkU3RhdHVzLnNjcmVlblJlY29yZGluZ0RldGVjdGVkKSB7CiAgICAgICAgICAgICAgICAgICAgTnVrZUNyaW1zb24KICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgSWNlVGV4dFNlY29uZGFyeQogICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgIHRleHRBbGlnbiA9IFRleHRBbGlnbi5DZW50ZXIsCiAgICAgICAgICAgICkKCiAgICAgICAgICAgIC8vIEFjdGl2ZSBPUy1MZXZlbCBQcm90ZWN0aW9uIE1hdHJpeAogICAgICAgICAgICBGbG93Um93KAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwKICAgICAgICAgICAgICAgIGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDYuZHAsIEFsaWdubWVudC5DZW50ZXJIb3Jpem9udGFsbHkpLAogICAgICAgICAgICAgICAgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDYuZHApLAogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIEd1YXJkTGF5ZXJQaWxsKCJGTEFHX1NFQ1VSRSIsIGd1YXJkU3RhdHVzLmZsYWdTZWN1cmVBY3RpdmUpCiAgICAgICAgICAgICAgICBHdWFyZExheWVyUGlsbCgiT1ZFUkxBWVMgQkxPQ0tFRCIsIGd1YXJkU3RhdHVzLmhpZGVPdmVybGF5V2luZG93c0FjdGl2ZSkKICAgICAgICAgICAgICAgIEd1YXJkTGF5ZXJQaWxsKCJSRUNFTlRTIFNFQUxFRCIsIGd1YXJkU3RhdHVzLnJlY2VudHNIaWRkZW5BY3RpdmUpCiAgICAgICAgICAgICAgICBHdWFyZExheWVyUGlsbCgiVEFQSkFDSyBGSUxURVIiLCBndWFyZFN0YXR1cy50b3VjaE9ic2N1cmVGaWx0ZXJBY3RpdmUpCiAgICAgICAgICAgICAgICBHdWFyZExheWVyUGlsbCgiRElTUExBWSBTRU5USU5FTCIsICFndWFyZFN0YXR1cy5leHRlcm5hbERpc3BsYXlEZXRlY3RlZCkKICAgICAgICAgICAgICAgIEd1YXJkTGF5ZXJQaWxsKCJSRUNPUkQgR1VBUkQiLCAhZ3VhcmRTdGF0dXMuc2NyZWVuUmVjb3JkaW5nRGV0ZWN0ZWQpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGlmIChndWFyZFN0YXR1cy5leHRlcm5hbERpc3BsYXlEZXRlY3RlZCB8fCBndWFyZFN0YXR1cy5zY3JlZW5SZWNvcmRpbmdEZXRlY3RlZCkgewogICAgICAgICAgICAgICAgU3VyZmFjZSgKICAgICAgICAgICAgICAgICAgICBjb2xvciA9IERlZXBDcmltc29uQ29udGFpbmVyLAogICAgICAgICAgICAgICAgICAgIHNoYXBlID0gTWF0ZXJpYWxUaGVtZS5zaGFwZXMubWVkaXVtLAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICAgICAgICAgICAgIC5ib3JkZXIoMS5kcCwgTnVrZUNyaW1zb24sIE1hdGVyaWFsVGhlbWUuc2hhcGVzLm1lZGl1bSksCiAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICBSb3coCiAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZygxMi5kcCksCiAgICAgICAgICAgICAgICAgICAgICAgIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHksCiAgICAgICAgICAgICAgICAgICAgICAgIGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDEwLmRwKSwKICAgICAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICAgICAgSWNvbigKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGltYWdlVmVjdG9yID0gSWNvbnMuRmlsbGVkLldhcm5pbmcsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb250ZW50RGVzY3JpcHRpb24gPSBudWxsLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGludCA9IE51a2VDcmltc29uLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5zaXplKDIwLmRwKSwKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGV4dCA9IGlmIChndWFyZFN0YXR1cy5zY3JlZW5SZWNvcmRpbmdEZXRlY3RlZCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJFeHRlcm5hbCBzY3JlZW4gcmVjb3JkaW5nIGlzIGFjdGl2ZS4gU3RvcCByZWNvcmRpbmcgdG8gdmlldyB0YWIgY29udGVudC4iCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJFeHRlcm5hbCBvciB2aXJ0dWFsIHNjcmVlbnNoYXJlIGRpc3BsYXkgY29ubmVjdGVkOiAke2d1YXJkU3RhdHVzLmV4dGVybmFsRGlzcGxheU5hbWVzLmpvaW5Ub1N0cmluZygpfS4iCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keU1lZGl1bSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gSWNlVGV4dFByaW1hcnksCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGZlZWRiYWNrTWVzc2FnZT8ubGV0IHsgbXNnIC0+CiAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgIHRleHQgPSBtc2csCiAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkubGFiZWxNZWRpdW0sCiAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBOdWtlQ3JpbXNvbiwKICAgICAgICAgICAgICAgICAgICB0ZXh0QWxpZ24gPSBUZXh0QWxpZ24uQ2VudGVyLAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CgogICAgICAgICAgICBpZiAoaGFzQ3VzdG9tR3VhcmRQaW4pIHsKICAgICAgICAgICAgICAgIE91dGxpbmVkVGV4dEZpZWxkKAogICAgICAgICAgICAgICAgICAgIHZhbHVlID0gcGluSW5wdXQsCiAgICAgICAgICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsgcGluSW5wdXQgPSBpdCB9LAogICAgICAgICAgICAgICAgICAgIGxhYmVsID0geyBUZXh0KCJPd25lciBHdWFyZCBQSU4iKSB9LAogICAgICAgICAgICAgICAgICAgIHZpc3VhbFRyYW5zZm9ybWF0aW9uID0gUGFzc3dvcmRWaXN1YWxUcmFuc2Zvcm1hdGlvbigpLAogICAgICAgICAgICAgICAgICAgIGtleWJvYXJkT3B0aW9ucyA9IEtleWJvYXJkT3B0aW9ucyhrZXlib2FyZFR5cGUgPSBLZXlib2FyZFR5cGUuTnVtYmVyUGFzc3dvcmQpLAogICAgICAgICAgICAgICAgICAgIHNpbmdsZUxpbmUgPSB0cnVlLAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICAgICAgICAgICAgIC50ZXN0VGFnKCJndWFyZF9waW5faW5wdXQiKSwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIEJ1dHRvbigKICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAgICAgICAgICAgICAgICB2YWwgb2sgPSBvblVubG9ja1dpdGhQaW4ocGluSW5wdXQpCiAgICAgICAgICAgICAgICAgICAgICAgIGlmICghb2spIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZlZWRiYWNrTWVzc2FnZSA9ICJJbnZhbGlkIEd1YXJkIFBJTiBvciBleHRlcm5hbCBjYXB0dXJlIHN0aWxsIGFjdGl2ZSIKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBwaW5JbnB1dCA9ICIiCiAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICBjb2xvcnMgPSBCdXR0b25EZWZhdWx0cy5idXR0b25Db2xvcnMoCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRhaW5lckNvbG9yID0gRWxlY3RyaWNDeWFuLAogICAgICAgICAgICAgICAgICAgICAgICBjb250ZW50Q29sb3IgPSBWb2lkT2JzaWRpYW4sCiAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAgICAgICAgICAgICAuaGVpZ2h0KDUwLmRwKQogICAgICAgICAgICAgICAgICAgICAgICAudGVzdFRhZygiZ3VhcmRfcGluX3VubG9ja19idXR0b24iKSwKICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAgIEljb24oSWNvbnMuRmlsbGVkLkxvY2ssIGNvbnRlbnREZXNjcmlwdGlvbiA9IG51bGwsIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZSgxOC5kcCkpCiAgICAgICAgICAgICAgICAgICAgU3BhY2VyKE1vZGlmaWVyLndpZHRoKDguZHApKQogICAgICAgICAgICAgICAgICAgIFRleHQoIlZFUklGWSBHVUFSRCBQSU4iKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICBpZiAoaGFzRGV2aWNlU2VjdXJpdHkgJiYgYWN0aXZpdHkgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgQnV0dG9uKAogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHNjcmVlbkd1YXJkLmF1dGhlbnRpY2F0ZU93bmVyKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgYWN0aXZpdHkgPSBhY3Rpdml0eSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uU3VjY2VzcyA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgdW5zZWFsZWQgPSBvbk93bmVyVmVyaWZpZWRVbmxvY2soKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmICghdW5zZWFsZWQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZmVlZGJhY2tNZXNzYWdlID0gIlN0b3AgZXh0ZXJuYWwgc2NyZWVuIHJlY29yZGluZyBvciBzY3JlZW5zaGFyZSBmaXJzdCIKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25FcnJvciA9IHsgZXJyIC0+IGZlZWRiYWNrTWVzc2FnZSA9IGVyciB9LAogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICBjb2xvcnMgPSBCdXR0b25EZWZhdWx0cy5idXR0b25Db2xvcnMoCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRhaW5lckNvbG9yID0gUXVhbnR1bUVtZXJhbGQsCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRlbnRDb2xvciA9IFZvaWRPYnNpZGlhbiwKICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICAgICAgICAgICAgIC5oZWlnaHQoNTIuZHApCiAgICAgICAgICAgICAgICAgICAgICAgIC50ZXN0VGFnKCJndWFyZF9iaW9tZXRyaWNfdW5sb2NrX2J1dHRvbiIpLAogICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgSWNvbihJY29ucy5GaWxsZWQuRmluZ2VycHJpbnQsIGNvbnRlbnREZXNjcmlwdGlvbiA9IG51bGwsIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZSgyMC5kcCkpCiAgICAgICAgICAgICAgICAgICAgU3BhY2VyKE1vZGlmaWVyLndpZHRoKDguZHApKQogICAgICAgICAgICAgICAgICAgIFRleHQoc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuZ3VhcmRfdW5sb2NrX293bmVyKSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSBlbHNlIGlmICghaGFzQ3VzdG9tR3VhcmRQaW4pIHsKICAgICAgICAgICAgICAgIEJ1dHRvbigKICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAgICAgICAgICAgICAgICB2YWwgdW5zZWFsZWQgPSBvbk93bmVyVmVyaWZpZWRVbmxvY2soKQogICAgICAgICAgICAgICAgICAgICAgICBpZiAoIXVuc2VhbGVkKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmZWVkYmFja01lc3NhZ2UgPSAiRXh0ZXJuYWwgc2NyZWVuIHJlY29yZGluZyBvciBzY3JlZW5zaGFyZSBpcyBzdGlsbCBhY3RpdmUiCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgIGNvbG9ycyA9IEJ1dHRvbkRlZmF1bHRzLmJ1dHRvbkNvbG9ycygKICAgICAgICAgICAgICAgICAgICAgICAgY29udGFpbmVyQ29sb3IgPSBFbGVjdHJpY0N5YW4sCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRlbnRDb2xvciA9IFZvaWRPYnNpZGlhbiwKICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICAgICAgICAgICAgIC5oZWlnaHQoNTAuZHApCiAgICAgICAgICAgICAgICAgICAgICAgIC50ZXN0VGFnKCJndWFyZF9vd25lcl92ZXJpZnlfYnV0dG9uIiksCiAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICBJY29uKEljb25zLkZpbGxlZC5TZWN1cml0eSwgY29udGVudERlc2NyaXB0aW9uID0gbnVsbCwgbW9kaWZpZXIgPSBNb2RpZmllci5zaXplKDE4LmRwKSkKICAgICAgICAgICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIud2lkdGgoOC5kcCkpCiAgICAgICAgICAgICAgICAgICAgVGV4dCgiT1dORVIgVkVSSUZZICYgVU5TRUFMIFRBQiIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIE91dGxpbmVkQnV0dG9uKAogICAgICAgICAgICAgICAgb25DbGljayA9IG9uTnVrZVNlc3Npb24sCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICAgICAgICAgLnRlc3RUYWcoImd1YXJkX251a2VfYnV0dG9uIiksCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgSWNvbihJY29ucy5GaWxsZWQuRGVsZXRlU3dlZXAsIGNvbnRlbnREZXNjcmlwdGlvbiA9IG51bGwsIHRpbnQgPSBOdWtlQ3JpbXNvbiwgbW9kaWZpZXIgPSBNb2RpZmllci5zaXplKDE4LmRwKSkKICAgICAgICAgICAgICAgIFNwYWNlcihNb2RpZmllci53aWR0aCg4LmRwKSkKICAgICAgICAgICAgICAgIFRleHQoIk5VS0UgQUxMIExPR1MgJiBUQUJTIiwgY29sb3IgPSBOdWtlQ3JpbXNvbikKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gR3VhcmRMYXllclBpbGwoCiAgICBsYWJlbDogU3RyaW5nLAogICAgaXNBY3RpdmU6IEJvb2xlYW4sCikgewogICAgdmFsIGFjY2VudCA9IGlmIChpc0FjdGl2ZSkgUXVhbnR1bUVtZXJhbGQgZWxzZSBOdWtlQ3JpbXNvbgogICAgU3VyZmFjZSgKICAgICAgICBjb2xvciA9IEN5YmVyUGFuZWwsCiAgICAgICAgc2hhcGUgPSBSb3VuZGVkQ29ybmVyU2hhcGUoOC5kcCksCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5ib3JkZXIoMS5kcCwgYWNjZW50LmNvcHkoYWxwaGEgPSAwLjU1ZiksIFJvdW5kZWRDb3JuZXJTaGFwZSg4LmRwKSksCiAgICApIHsKICAgICAgICBUZXh0KAogICAgICAgICAgICB0ZXh0ID0gaWYgKGlzQWN0aXZlKSAiJGxhYmVsOiBPTiIgZWxzZSAiJGxhYmVsOiBBTEVSVCIsCiAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsU21hbGwsCiAgICAgICAgICAgIGNvbG9yID0gYWNjZW50LAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDguZHAsIHZlcnRpY2FsID0gNS5kcCksCiAgICAgICAgKQogICAgfQp9Cg==
+package com.example.ui.components
+
+import android.app.Activity
+import android.content.Context
+import android.content.ContextWrapper
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.safeDrawingPadding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.DeleteSweep
+import androidx.compose.material.icons.filled.Fingerprint
+import androidx.compose.material.icons.filled.Lock
+import androidx.compose.material.icons.filled.Security
+import androidx.compose.material.icons.filled.VisibilityOff
+import androidx.compose.material.icons.filled.Warning
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.input.PasswordVisualTransformation
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import com.example.R
+import com.example.security.AnonymityScreenGuard
+import com.example.security.ScreenGuardStatus
+import com.example.ui.theme.CyberPanel
+import com.example.ui.theme.DeepCrimsonContainer
+import com.example.ui.theme.DeepVioletContainer
+import com.example.ui.theme.ElectricCyan
+import com.example.ui.theme.IceTextPrimary
+import com.example.ui.theme.IceTextSecondary
+import com.example.ui.theme.NukeCrimson
+import com.example.ui.theme.PlasmaViolet
+import com.example.ui.theme.QuantumEmerald
+import com.example.ui.theme.VoidObsidian
+
+private tailrec fun Context?.findActivityForGuard(): Activity? = when (this) {
+    is Activity -> this
+    is ContextWrapper -> baseContext.findActivityForGuard()
+    else -> null
+}
+
+/**
+ * Full-screen opaque Guard Page Lock Curtain.
+ * Obscures all tab contents whenever screen capture, screen recording, external displays,
+ * focus loss, or manual tab locking occurs so only the verified owner can view content.
+ */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+fun GuardPageLockOverlay(
+    guardStatus: ScreenGuardStatus,
+    screenGuard: AnonymityScreenGuard,
+    hasCustomGuardPin: Boolean,
+    onUnlockWithPin: (String) -> Boolean,
+    onOwnerVerifiedUnlock: () -> Boolean,
+    onNukeSession: () -> Unit,
+) {
+    val context = LocalContext.current
+    val activity = remember(context) { context.findActivityForGuard() }
+    val hasDeviceSecurity = remember(context) {
+        screenGuard.canUseBiometricOrDeviceCredential(context)
+    }
+    var pinInput by remember { mutableStateOf("") }
+    var feedbackMessage by remember { mutableStateOf<String?>(null) }
+
+    Box(
+        modifier = Modifier
+            .fillMaxSize()
+            .background(VoidObsidian)
+            .safeDrawingPadding()
+            .padding(20.dp),
+        contentAlignment = Alignment.Center,
+    ) {
+        Column(
+            modifier = Modifier
+                .widthIn(max = 500.dp)
+                .verticalScroll(rememberScrollState()),
+            horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(14.dp),
+        ) {
+            Surface(
+                color = DeepVioletContainer.copy(alpha = 0.7f),
+                shape = RoundedCornerShape(50),
+                modifier = Modifier.border(1.dp, PlasmaViolet, RoundedCornerShape(50)),
+            ) {
+                Row(
+                    modifier = Modifier.padding(horizontal = 14.dp, vertical = 8.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                ) {
+                    Icon(
+                        imageVector = Icons.Filled.VisibilityOff,
+                        contentDescription = null,
+                        tint = PlasmaViolet,
+                        modifier = Modifier.size(18.dp),
+                    )
+                    Text(
+                        text = "${guardStatus.activeLayerCount} SCREEN PROTECTION LAYERS ARMED",
+                        style = MaterialTheme.typography.labelMedium,
+                        color = PlasmaViolet,
+                    )
+                }
+            }
+
+            Icon(
+                imageVector = Icons.Filled.Lock,
+                contentDescription = null,
+                tint = ElectricCyan,
+                modifier = Modifier.size(54.dp),
+            )
+
+            Text(
+                text = stringResource(R.string.guard_lock_title),
+                style = MaterialTheme.typography.headlineMedium,
+                color = IceTextPrimary,
+                textAlign = TextAlign.Center,
+            )
+
+            Text(
+                text = guardStatus.lockReason ?: stringResource(R.string.guard_lock_subtitle),
+                style = MaterialTheme.typography.bodyMedium,
+                color = if (guardStatus.externalDisplayDetected || guardStatus.screenRecordingDetected) {
+                    NukeCrimson
+                } else {
+                    IceTextSecondary
+                },
+                textAlign = TextAlign.Center,
+            )
+
+            // Active OS-Level Protection Matrix
+            FlowRow(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally),
+                verticalArrangement = Arrangement.spacedBy(6.dp),
+            ) {
+                GuardLayerPill("FLAG_SECURE", guardStatus.flagSecureActive)
+                GuardLayerPill("OVERLAYS BLOCKED", guardStatus.hideOverlayWindowsActive)
+                GuardLayerPill("RECENTS SEALED", guardStatus.recentsHiddenActive)
+                GuardLayerPill("TAPJACK FILTER", guardStatus.touchObscureFilterActive)
+                GuardLayerPill("DISPLAY SENTINEL", !guardStatus.externalDisplayDetected)
+                GuardLayerPill("RECORD GUARD", !guardStatus.screenRecordingDetected)
+            }
+
+            if (guardStatus.externalDisplayDetected || guardStatus.screenRecordingDetected) {
+                Surface(
+                    color = DeepCrimsonContainer,
+                    shape = MaterialTheme.shapes.medium,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .border(1.dp, NukeCrimson, MaterialTheme.shapes.medium),
+                ) {
+                    Row(
+                        modifier = Modifier.padding(12.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(10.dp),
+                    ) {
+                        Icon(
+                            imageVector = Icons.Filled.Warning,
+                            contentDescription = null,
+                            tint = NukeCrimson,
+                            modifier = Modifier.size(20.dp),
+                        )
+                        Text(
+                            text = if (guardStatus.screenRecordingDetected) {
+                                "External screen recording is active. Stop recording to view tab content."
+                            } else {
+                                "External or virtual screenshare display connected: ${guardStatus.externalDisplayNames.joinToString()}."
+                            },
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = IceTextPrimary,
+                        )
+                    }
+                }
+            }
+
+            feedbackMessage?.let { msg ->
+                Text(
+                    text = msg,
+                    style = MaterialTheme.typography.labelMedium,
+                    color = NukeCrimson,
+                    textAlign = TextAlign.Center,
+                )
+            }
+
+            if (hasCustomGuardPin) {
+                OutlinedTextField(
+                    value = pinInput,
+                    onValueChange = { pinInput = it },
+                    label = { Text("Owner Guard PIN") },
+                    visualTransformation = PasswordVisualTransformation(),
+                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.NumberPassword),
+                    singleLine = true,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("guard_pin_input"),
+                )
+                Button(
+                    onClick = {
+                        val ok = onUnlockWithPin(pinInput)
+                        if (!ok) {
+                            feedbackMessage = "Invalid Guard PIN or external capture still active"
+                        }
+                        pinInput = ""
+                    },
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = ElectricCyan,
+                        contentColor = VoidObsidian,
+                    ),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(50.dp)
+                        .testTag("guard_pin_unlock_button"),
+                ) {
+                    Icon(Icons.Filled.Lock, contentDescription = null, modifier = Modifier.size(18.dp))
+                    Spacer(Modifier.width(8.dp))
+                    Text("VERIFY GUARD PIN")
+                }
+            }
+
+            if (hasDeviceSecurity && activity != null) {
+                Button(
+                    onClick = {
+                        screenGuard.authenticateOwner(
+                            activity = activity,
+                            onSuccess = {
+                                val unsealed = onOwnerVerifiedUnlock()
+                                if (!unsealed) {
+                                    feedbackMessage = "Stop external screen recording or screenshare first"
+                                }
+                            },
+                            onError = { err -> feedbackMessage = err },
+                        )
+                    },
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = QuantumEmerald,
+                        contentColor = VoidObsidian,
+                    ),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(52.dp)
+                        .testTag("guard_biometric_unlock_button"),
+                ) {
+                    Icon(Icons.Filled.Fingerprint, contentDescription = null, modifier = Modifier.size(20.dp))
+                    Spacer(Modifier.width(8.dp))
+                    Text(stringResource(R.string.guard_unlock_owner))
+                }
+            } else if (!hasCustomGuardPin) {
+                Button(
+                    onClick = {
+                        val unsealed = onOwnerVerifiedUnlock()
+                        if (!unsealed) {
+                            feedbackMessage = "External screen recording or screenshare is still active"
+                        }
+                    },
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = ElectricCyan,
+                        contentColor = VoidObsidian,
+                    ),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(50.dp)
+                        .testTag("guard_owner_verify_button"),
+                ) {
+                    Icon(Icons.Filled.Security, contentDescription = null, modifier = Modifier.size(18.dp))
+                    Spacer(Modifier.width(8.dp))
+                    Text("OWNER VERIFY & UNSEAL TAB")
+                }
+            }
+
+            OutlinedButton(
+                onClick = onNukeSession,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .testTag("guard_nuke_button"),
+            ) {
+                Icon(Icons.Filled.DeleteSweep, contentDescription = null, tint = NukeCrimson, modifier = Modifier.size(18.dp))
+                Spacer(Modifier.width(8.dp))
+                Text("NUKE ALL LOGS & TABS", color = NukeCrimson)
+            }
+        }
+    }
+}
+
+@Composable
+private fun GuardLayerPill(
+    label: String,
+    isActive: Boolean,
+) {
+    val accent = if (isActive) QuantumEmerald else NukeCrimson
+    Surface(
+        color = CyberPanel,
+        shape = RoundedCornerShape(8.dp),
+        modifier = Modifier.border(1.dp, accent.copy(alpha = 0.55f), RoundedCornerShape(8.dp)),
+    ) {
+        Text(
+            text = if (isActive) "$label: ON" else "$label: ALERT",
+            style = MaterialTheme.typography.labelSmall,
+            color = accent,
+            modifier = Modifier.padding(horizontal = 8.dp, vertical = 5.dp),
+        )
+    }
+}

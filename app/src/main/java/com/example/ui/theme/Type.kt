@@ -1,1 +1,94 @@
-cGFja2FnZSBjb20uZXhhbXBsZS51aS50aGVtZQoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlR5cG9ncmFwaHkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5UZXh0U3R5bGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRGYW1pbHkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRXZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5zcAppbXBvcnQgY29tLmV4YW1wbGUuUgoKdmFsIE9yYml0cm9uRm9udEZhbWlseSA9IEZvbnRGYW1pbHkoCiAgICBGb250KFIuZm9udC5vcmJpdHJvbiwgRm9udFdlaWdodC5Ob3JtYWwpLAogICAgRm9udChSLmZvbnQub3JiaXRyb24sIEZvbnRXZWlnaHQuTWVkaXVtKSwKICAgIEZvbnQoUi5mb250Lm9yYml0cm9uLCBGb250V2VpZ2h0LkJvbGQpLAopCgp2YWwgU3BhY2VHcm90ZXNrRm9udEZhbWlseSA9IEZvbnRGYW1pbHkoCiAgICBGb250KFIuZm9udC5zcGFjZV9ncm90ZXNrLCBGb250V2VpZ2h0Lk5vcm1hbCksCiAgICBGb250KFIuZm9udC5zcGFjZV9ncm90ZXNrLCBGb250V2VpZ2h0Lk1lZGl1bSksCiAgICBGb250KFIuZm9udC5zcGFjZV9ncm90ZXNrLCBGb250V2VpZ2h0LlNlbWlCb2xkKSwKICAgIEZvbnQoUi5mb250LnNwYWNlX2dyb3Rlc2ssIEZvbnRXZWlnaHQuQm9sZCksCikKCnZhbCBKZXRCcmFpbnNNb25vRm9udEZhbWlseSA9IEZvbnRGYW1pbHkoCiAgICBGb250KFIuZm9udC5qZXRicmFpbnNfbW9ubywgRm9udFdlaWdodC5Ob3JtYWwpLAogICAgRm9udChSLmZvbnQuamV0YnJhaW5zX21vbm8sIEZvbnRXZWlnaHQuTWVkaXVtKSwKICAgIEZvbnQoUi5mb250LmpldGJyYWluc19tb25vLCBGb250V2VpZ2h0LkJvbGQpLAopCgp2YWwgUXJ5cHRUeXBvZ3JhcGh5ID0gVHlwb2dyYXBoeSgKICAgIGRpc3BsYXlMYXJnZSA9IFRleHRTdHlsZSgKICAgICAgICBmb250RmFtaWx5ID0gT3JiaXRyb25Gb250RmFtaWx5LAogICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0LkJvbGQsCiAgICAgICAgZm9udFNpemUgPSAzMi5zcCwKICAgICAgICBsaW5lSGVpZ2h0ID0gMzguc3AsCiAgICAgICAgbGV0dGVyU3BhY2luZyA9IDEuMi5zcCwKICAgICksCiAgICBoZWFkbGluZU1lZGl1bSA9IFRleHRTdHlsZSgKICAgICAgICBmb250RmFtaWx5ID0gT3JiaXRyb25Gb250RmFtaWx5LAogICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0LkJvbGQsCiAgICAgICAgZm9udFNpemUgPSAyMi5zcCwKICAgICAgICBsaW5lSGVpZ2h0ID0gMjguc3AsCiAgICAgICAgbGV0dGVyU3BhY2luZyA9IDAuOC5zcCwKICAgICksCiAgICB0aXRsZUxhcmdlID0gVGV4dFN0eWxlKAogICAgICAgIGZvbnRGYW1pbHkgPSBPcmJpdHJvbkZvbnRGYW1pbHksCiAgICAgICAgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuTWVkaXVtLAogICAgICAgIGZvbnRTaXplID0gMTguc3AsCiAgICAgICAgbGluZUhlaWdodCA9IDI0LnNwLAogICAgICAgIGxldHRlclNwYWNpbmcgPSAwLjYuc3AsCiAgICApLAogICAgdGl0bGVNZWRpdW0gPSBUZXh0U3R5bGUoCiAgICAgICAgZm9udEZhbWlseSA9IFNwYWNlR3JvdGVza0ZvbnRGYW1pbHksCiAgICAgICAgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuU2VtaUJvbGQsCiAgICAgICAgZm9udFNpemUgPSAxNS5zcCwKICAgICAgICBsaW5lSGVpZ2h0ID0gMjAuc3AsCiAgICAgICAgbGV0dGVyU3BhY2luZyA9IDAuMi5zcCwKICAgICksCiAgICBib2R5TGFyZ2UgPSBUZXh0U3R5bGUoCiAgICAgICAgZm9udEZhbWlseSA9IFNwYWNlR3JvdGVza0ZvbnRGYW1pbHksCiAgICAgICAgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuTm9ybWFsLAogICAgICAgIGZvbnRTaXplID0gMTUuc3AsCiAgICAgICAgbGluZUhlaWdodCA9IDIyLnNwLAogICAgICAgIGxldHRlclNwYWNpbmcgPSAwLjIuc3AsCiAgICApLAogICAgYm9keU1lZGl1bSA9IFRleHRTdHlsZSgKICAgICAgICBmb250RmFtaWx5ID0gU3BhY2VHcm90ZXNrRm9udEZhbWlseSwKICAgICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5Ob3JtYWwsCiAgICAgICAgZm9udFNpemUgPSAxMy5zcCwKICAgICAgICBsaW5lSGVpZ2h0ID0gMTguc3AsCiAgICAgICAgbGV0dGVyU3BhY2luZyA9IDAuMi5zcCwKICAgICksCiAgICBsYWJlbExhcmdlID0gVGV4dFN0eWxlKAogICAgICAgIGZvbnRGYW1pbHkgPSBTcGFjZUdyb3Rlc2tGb250RmFtaWx5LAogICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0LlNlbWlCb2xkLAogICAgICAgIGZvbnRTaXplID0gMTMuc3AsCiAgICAgICAgbGluZUhlaWdodCA9IDE4LnNwLAogICAgICAgIGxldHRlclNwYWNpbmcgPSAwLjQuc3AsCiAgICApLAogICAgbGFiZWxNZWRpdW0gPSBUZXh0U3R5bGUoCiAgICAgICAgZm9udEZhbWlseSA9IEpldEJyYWluc01vbm9Gb250RmFtaWx5LAogICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0Lk1lZGl1bSwKICAgICAgICBmb250U2l6ZSA9IDExLnNwLAogICAgICAgIGxpbmVIZWlnaHQgPSAxNS5zcCwKICAgICAgICBsZXR0ZXJTcGFjaW5nID0gMC40LnNwLAogICAgKSwKICAgIGxhYmVsU21hbGwgPSBUZXh0U3R5bGUoCiAgICAgICAgZm9udEZhbWlseSA9IEpldEJyYWluc01vbm9Gb250RmFtaWx5LAogICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0Lk5vcm1hbCwKICAgICAgICBmb250U2l6ZSA9IDEwLnNwLAogICAgICAgIGxpbmVIZWlnaHQgPSAxNC5zcCwKICAgICAgICBsZXR0ZXJTcGFjaW5nID0gMC41LnNwLAogICAgKSwKKQo=
+package com.example.ui.theme
+
+import androidx.compose.material3.Typography
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.Font
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.sp
+import com.example.R
+
+val OrbitronFontFamily = FontFamily(
+    Font(R.font.orbitron, FontWeight.Normal),
+    Font(R.font.orbitron, FontWeight.Medium),
+    Font(R.font.orbitron, FontWeight.Bold),
+)
+
+val SpaceGroteskFontFamily = FontFamily(
+    Font(R.font.space_grotesk, FontWeight.Normal),
+    Font(R.font.space_grotesk, FontWeight.Medium),
+    Font(R.font.space_grotesk, FontWeight.SemiBold),
+    Font(R.font.space_grotesk, FontWeight.Bold),
+)
+
+val JetBrainsMonoFontFamily = FontFamily(
+    Font(R.font.jetbrains_mono, FontWeight.Normal),
+    Font(R.font.jetbrains_mono, FontWeight.Medium),
+    Font(R.font.jetbrains_mono, FontWeight.Bold),
+)
+
+val QryptTypography = Typography(
+    displayLarge = TextStyle(
+        fontFamily = OrbitronFontFamily,
+        fontWeight = FontWeight.Bold,
+        fontSize = 32.sp,
+        lineHeight = 38.sp,
+        letterSpacing = 1.2.sp,
+    ),
+    headlineMedium = TextStyle(
+        fontFamily = OrbitronFontFamily,
+        fontWeight = FontWeight.Bold,
+        fontSize = 22.sp,
+        lineHeight = 28.sp,
+        letterSpacing = 0.8.sp,
+    ),
+    titleLarge = TextStyle(
+        fontFamily = OrbitronFontFamily,
+        fontWeight = FontWeight.Medium,
+        fontSize = 18.sp,
+        lineHeight = 24.sp,
+        letterSpacing = 0.6.sp,
+    ),
+    titleMedium = TextStyle(
+        fontFamily = SpaceGroteskFontFamily,
+        fontWeight = FontWeight.SemiBold,
+        fontSize = 15.sp,
+        lineHeight = 20.sp,
+        letterSpacing = 0.2.sp,
+    ),
+    bodyLarge = TextStyle(
+        fontFamily = SpaceGroteskFontFamily,
+        fontWeight = FontWeight.Normal,
+        fontSize = 15.sp,
+        lineHeight = 22.sp,
+        letterSpacing = 0.2.sp,
+    ),
+    bodyMedium = TextStyle(
+        fontFamily = SpaceGroteskFontFamily,
+        fontWeight = FontWeight.Normal,
+        fontSize = 13.sp,
+        lineHeight = 18.sp,
+        letterSpacing = 0.2.sp,
+    ),
+    labelLarge = TextStyle(
+        fontFamily = SpaceGroteskFontFamily,
+        fontWeight = FontWeight.SemiBold,
+        fontSize = 13.sp,
+        lineHeight = 18.sp,
+        letterSpacing = 0.4.sp,
+    ),
+    labelMedium = TextStyle(
+        fontFamily = JetBrainsMonoFontFamily,
+        fontWeight = FontWeight.Medium,
+        fontSize = 11.sp,
+        lineHeight = 15.sp,
+        letterSpacing = 0.4.sp,
+    ),
+    labelSmall = TextStyle(
+        fontFamily = JetBrainsMonoFontFamily,
+        fontWeight = FontWeight.Normal,
+        fontSize = 10.sp,
+        lineHeight = 14.sp,
+        letterSpacing = 0.5.sp,
+    ),
+)
