@@ -9,7 +9,7 @@ concurrency:
 
 jobs:
   build-signed-apk:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
       - name: Checkout Repository
@@ -62,35 +62,75 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Configure Preinstalled Android SDK (Fast, Node 24 Clean)
+      - name: Configure Android SDK (Native, Fast & Resilient)
+        shell: bash
         run: |
+          set -e
           echo "================================================================"
-          echo "[STEP 2] Configuring Android SDK"
+          echo "[STEP 2] Configuring Android SDK (bypassing broken setup-android@v3)"
           echo "================================================================"
-          SDK_PATH="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
-          if [ ! -d "$SDK_PATH" ]; then
-            echo "[ERROR] Android SDK directory not found at $SDK_PATH"
-            exit 1
+
+          SDK_PATH=""
+          for CANDIDATE in "${ANDROID_SDK_ROOT:-}" "${ANDROID_HOME:-}" "/usr/local/lib/android/sdk" "/opt/android-sdk"; do
+            if [ -n "$CANDIDATE" ] && [ -d "$CANDIDATE" ]; then
+              SDK_PATH="$CANDIDATE"
+              break
+            fi
+          done
+
+          if [ -z "$SDK_PATH" ]; then
+            echo "[WARN] No preinstalled Android SDK found -> downloading cmdline-tools to $HOME/android-sdk..."
+            SDK_PATH="$HOME/android-sdk"
+            mkdir -p "$SDK_PATH/cmdline-tools"
+            curl -fsSL "https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip" -o /tmp/cmdtools.zip
+            unzip -q -o /tmp/cmdtools.zip -d "$SDK_PATH/cmdline-tools"
+            rm -rf "$SDK_PATH/cmdline-tools/latest"
+            mv "$SDK_PATH/cmdline-tools/cmdline-tools" "$SDK_PATH/cmdline-tools/latest"
+            rm -f /tmp/cmdtools.zip
           fi
+
+          echo "[INFO] Android SDK root: $SDK_PATH"
           echo "ANDROID_HOME=$SDK_PATH" >> "$GITHUB_ENV"
           echo "ANDROID_SDK_ROOT=$SDK_PATH" >> "$GITHUB_ENV"
-          echo "[INFO] Using Android SDK at: $SDK_PATH"
+          echo "$SDK_PATH/platform-tools" >> "$GITHUB_PATH"
+
+          # Pre-seed standard Android SDK license hashes so Gradle never fails on license prompts
+          mkdir -p "$SDK_PATH/licenses"
+          printf "\n24333f8a63b6825ea9c5514f83c2829b004d1fee\n8933bad161af4178b1185d1a37fbf41ea5269c55\nd56f5187479451eabf01fb78af6dfcb131a6481e\n" > "$SDK_PATH/licenses/android-sdk-license"
+          printf "\n84831b9409646a918e30573bab4c9c91346d8abd\n" > "$SDK_PATH/licenses/android-sdk-preview-license"
 
           SDKMGR="$(command -v sdkmanager || find "$SDK_PATH/cmdline-tools" -name sdkmanager -type f 2>/dev/null | sort -V | tail -n 1 || true)"
           if [ -n "$SDKMGR" ]; then
-            echo "[INFO] Using sdkmanager: $SDKMGR"
-            yes | "$SDKMGR" --licenses >/dev/null 2>&1 || true
+            chmod +x "$SDKMGR"
+            echo "[INFO] Found sdkmanager: $SDKMGR"
+            echo "$(dirname "$SDKMGR")" >> "$GITHUB_PATH"
+            echo "[INFO] Accepting Android SDK licenses..."
+            { yes || true; } | "$SDKMGR" --sdk_root="$SDK_PATH" --licenses || echo "[WARN] sdkmanager --licenses exited non-zero; pre-seeded hashes remain active."
+          else
+            echo "[WARN] sdkmanager binary not found; relying on preinstalled SDK packages and license hashes."
           fi
+
+          echo "[INFO] Preinstalled build-tools:"
+          ls -1 "$SDK_PATH/build-tools" 2>/dev/null || echo "(none)"
+          echo "[INFO] Preinstalled platforms:"
+          ls -1 "$SDK_PATH/platforms" 2>/dev/null || echo "(none)"
 
           BUILD_TOOLS_DIR="$(find "$SDK_PATH/build-tools" -mindepth 1 -maxdepth 1 -type d 2>/dev/null | sort -V | tail -n 1 || true)"
           if [ -z "$BUILD_TOOLS_DIR" ] || [ ! -x "$BUILD_TOOLS_DIR/apksigner" ]; then
             if [ -n "$SDKMGR" ]; then
-              echo "[INFO] Installing build-tools;35.0.0..."
-              yes | "$SDKMGR" "build-tools;35.0.0" "platform-tools" >/dev/null 2>&1 || true
+              echo "[INFO] Installing platform-tools + build-tools;35.0.0 + platforms;android-35..."
+              { yes || true; } | "$SDKMGR" --sdk_root="$SDK_PATH" "platform-tools" "build-tools;35.0.0" "platforms;android-35" ||               { yes || true; } | "$SDKMGR" --sdk_root="$SDK_PATH" "platform-tools" "build-tools;34.0.0" "platforms;android-34"
             fi
             BUILD_TOOLS_DIR="$(find "$SDK_PATH/build-tools" -mindepth 1 -maxdepth 1 -type d 2>/dev/null | sort -V | tail -n 1 || true)"
           fi
-          echo "[INFO] Available build-tools: ${BUILD_TOOLS_DIR:-none}"
+
+          if [ -z "$BUILD_TOOLS_DIR" ] || [ ! -x "$BUILD_TOOLS_DIR/apksigner" ]; then
+            echo "[ERROR] apksigner could not be located in $SDK_PATH/build-tools after SDK setup."
+            exit 1
+          fi
+          echo "$BUILD_TOOLS_DIR" >> "$GITHUB_PATH"
+          echo "[SUCCESS] Android SDK ready! Using build-tools: $BUILD_TOOLS_DIR"
+          "$BUILD_TOOLS_DIR/apksigner" --version || true
 
       - name: Build Android APK (Release with Debug Fallback)
         run: |
