@@ -151,18 +151,83 @@ jobs:
             GRADLEW_PATH="$(find . -maxdepth 4 -name gradlew -type f -not -path "*/.git/*" | sort | head -n 1 || true)"
           fi
 
-          if [ -z "$GRADLEW_PATH" ]; then
-            echo "[ERROR] No gradlew script found anywhere in repository (checked depth 4)."
-            echo "[INFO] Top-level repository contents:"
-            ls -la
-            find . -maxdepth 2 -not -path "*/.git/*" | sort
-            exit 1
-          fi
+          GRADLE_CMD=""
+          BUILD_DIR=""
 
-          BUILD_DIR="$(dirname "$GRADLEW_PATH")"
-          echo "[INFO] Found Gradle project in: $BUILD_DIR"
-          cd "$BUILD_DIR"
-          chmod +x gradlew
+          if [ -n "$GRADLEW_PATH" ]; then
+            BUILD_DIR="$(dirname "$GRADLEW_PATH")"
+            echo "[INFO] Found gradlew in: $BUILD_DIR"
+            cd "$BUILD_DIR"
+            chmod +x gradlew
+            GRADLE_CMD="./gradlew"
+          else
+            echo "[WARN] No gradlew script found -> checking for Gradle project files..."
+            SETTINGS_FILE="$(find . -maxdepth 4 \( -name 'settings.gradle.kts' -o -name 'settings.gradle' -o -name 'build.gradle.kts' -o -name 'build.gradle' \) -not -path '*/.git/*' | sort | head -n 1 || true)"
+            if [ -z "$SETTINGS_FILE" ]; then
+              echo "[ERROR] No gradlew or Gradle build files found anywhere in repository."
+              ls -la
+              exit 1
+            fi
+
+            BUILD_DIR="$(dirname "$SETTINGS_FILE")"
+            echo "[INFO] Found Gradle project in: $BUILD_DIR (via $SETTINGS_FILE)"
+            cd "$BUILD_DIR"
+
+            # Inspect AGP version from libs.versions.toml or build.gradle(.kts) to pick a compatible Gradle version
+            AGP_VER="$(node -e '
+              const fs = require("fs");
+              const files = ["gradle/libs.versions.toml", "build.gradle.kts", "build.gradle"];
+              for (const f of files) {
+                if (!fs.existsSync(f)) continue;
+                const txt = fs.readFileSync(f, "utf8");
+                const m1 = txt.match(/^\s*agp\s*=\s*["\x27]([0-9]+\.[0-9]+[^"\x27]*)["\x27]/m);
+                if (m1) { console.log(m1[1]); break; }
+                const m2 = txt.match(/com\.android\.application["\x27]?\s*(?:version\s*)?["\x27]?([0-9]+\.[0-9]+\.[0-9]+)/);
+                if (m2) { console.log(m2[1]); break; }
+              }
+            ' 2>/dev/null || true)"
+            echo "[INFO] Detected AGP version: ${AGP_VER:-unknown}"
+
+            DESIRED_GRADLE="8.11.1"
+            case "$AGP_VER" in
+              9.*) DESIRED_GRADLE="9.1.0" ;;
+              8.1[0-9]*|8.9.*) DESIRED_GRADLE="8.13" ;;
+              8.7.*|8.8.*) DESIRED_GRADLE="8.11.1" ;;
+              8.4.*|8.5.*|8.6.*) DESIRED_GRADLE="8.7" ;;
+              8.[0-3].*) DESIRED_GRADLE="8.4" ;;
+            esac
+
+            if command -v gradle >/dev/null 2>&1; then
+              SYS_GRADLE_VER="$(gradle --version 2>/dev/null | awk '/^Gradle /{print $2; exit}' || true)"
+              echo "[INFO] Preinstalled system Gradle version: ${SYS_GRADLE_VER:-unknown}"
+              GRADLE_CMD="gradle"
+            fi
+
+            # Download the matching Gradle distribution when system gradle is missing or clearly too old
+            NEED_DOWNLOAD="false"
+            if [ -z "$GRADLE_CMD" ]; then
+              NEED_DOWNLOAD="true"
+            elif [ -n "$AGP_VER" ]; then
+              SYS_MAJOR="$(echo "$SYS_GRADLE_VER" | cut -d. -f1)"
+              REQ_MAJOR="$(echo "$DESIRED_GRADLE" | cut -d. -f1)"
+              SYS_MINOR="$(echo "$SYS_GRADLE_VER" | cut -d. -f2)"
+              REQ_MINOR="$(echo "$DESIRED_GRADLE" | cut -d. -f2)"
+              if [ "${SYS_MAJOR:-0}" -lt "${REQ_MAJOR:-0}" ] || { [ "${SYS_MAJOR:-0}" -eq "${REQ_MAJOR:-0}" ] && [ "${SYS_MINOR:-0}" -lt "${REQ_MINOR:-0}" ]; }; then
+                NEED_DOWNLOAD="true"
+              fi
+            fi
+
+            if [ "$NEED_DOWNLOAD" = "true" ]; then
+              echo "[INFO] Downloading compatible Gradle $DESIRED_GRADLE..."
+              curl -fsSL "https://services.gradle.org/distributions/gradle-${DESIRED_GRADLE}-bin.zip" -o /tmp/gradle.zip
+              rm -rf /tmp/gradle-dist
+              mkdir -p /tmp/gradle-dist
+              unzip -q -o /tmp/gradle.zip -d /tmp/gradle-dist
+              rm -f /tmp/gradle.zip
+              GRADLE_CMD="/tmp/gradle-dist/gradle-${DESIRED_GRADLE}/bin/gradle"
+              echo "[INFO] Using downloaded Gradle: $GRADLE_CMD"
+            fi
+          fi
 
           SDK_PATH="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
           if [ ! -f "local.properties" ]; then
@@ -170,12 +235,12 @@ jobs:
             echo "[INFO] Created local.properties pointing to $SDK_PATH"
           fi
 
-          echo "[INFO] Running ./gradlew assembleRelease --no-daemon..."
-          if ./gradlew assembleRelease --no-daemon --stacktrace; then
+          echo "[INFO] Running $GRADLE_CMD assembleRelease --no-daemon..."
+          if "$GRADLE_CMD" assembleRelease --no-daemon --stacktrace; then
             echo "[SUCCESS] Release APK build completed."
           else
             echo "[WARN] assembleRelease failed -> attempting assembleDebug fallback so an installable APK can still be signed."
-            ./gradlew assembleDebug --no-daemon --stacktrace
+            "$GRADLE_CMD" assembleDebug --no-daemon --stacktrace
           fi
 
       - name: Prepare Signing Keys & Force-Sign APK (Raw Human-Readable Logs)
