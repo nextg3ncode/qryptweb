@@ -101,12 +101,16 @@ fun onGoogleSignInClicked(
         onAuthError("Unable to launch Google Sign-In without an Activity context")
         return
     }
-    val clientId = try {
-        context.getString(R.string.default_web_client_id)
-    } catch (_: Exception) {
+    val clientIdResourceId = context.resources.getIdentifier(
+        "default_web_client_id",
+        "string",
+        context.packageName,
+    )
+    if (clientIdResourceId == 0) {
         onAuthError("Google Sign-In configuration missing: default_web_client_id not found")
         return
     }
+    val clientId = context.getString(clientIdResourceId)
     val signInOption = GetSignInWithGoogleOption.Builder(serverClientId = clientId).build()
     val request = GetCredentialRequest.Builder()
         .addCredentialOption(signInOption)
@@ -172,7 +176,7 @@ fun WelcomeScreen(
     )
 
     val previewPainter = if (LocalInspectionMode.current) {
-        painterResource(R.drawable.img_quantum_nexus_1798750656118)
+        painterResource(R.drawable.quantum_nexus_banner)
     } else {
         null
     }
@@ -243,7 +247,7 @@ fun WelcomeScreen(
                 )
 
                 AsyncImage(
-                    model = R.drawable.img_quantum_nexus_1798750656118,
+                    model = R.drawable.quantum_nexus_banner,
                     contentDescription = "QryptWeb quantum defense banner",
                     placeholder = previewPainter,
                     error = previewPainter,

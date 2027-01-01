@@ -96,7 +96,7 @@ fun QuantumHomeDashboard(
 ) {
     var searchQuery by remember { mutableStateOf("") }
     val previewPainter = if (LocalInspectionMode.current) {
-        painterResource(R.drawable.img_quantum_nexus_1798750656118)
+        painterResource(R.drawable.quantum_nexus_banner)
     } else {
         null
     }
@@ -121,7 +121,7 @@ fun QuantumHomeDashboard(
                     .border(1.dp, CyberBorder, MaterialTheme.shapes.large),
             ) {
                 AsyncImage(
-                    model = R.drawable.img_quantum_nexus_1798750656118,
+                    model = R.drawable.quantum_nexus_banner,
                     contentDescription = "Quantum Nexus privacy horizon",
                     placeholder = previewPainter,
                     error = previewPainter,
